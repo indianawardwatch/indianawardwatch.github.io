@@ -1,0 +1,10 @@
+report_page_year,year,ccn,hospital,county,psychiatric_beds,psychiatric_discharges,psychiatric_patient_days,psychiatric_charges,substance_abuse_beds,substance_abuse_discharges,substance_abuse_patient_days,substance_abuse_charges,outpatient_mental_disorder_encounters,ccn_checked,ccn_as_typed_in_report,year_as_typed_in_report,read_by,blank_report,file
+2015,2015,150115,MEMORIAL HOSPITAL & HEALTH CARE CENTER (JASPER),DUBOIS,19,564,3820,4356652,0,0,0,0,1453,yes,,,text,,2015_Memorial_Hospital_and_Health_Care_Center_Jasper_150115_HSR.pdf
+2016,2016,150115,MEMORIAL HOSPITAL & HEALTH CARE CENTER (JASPER),DUBOIS,19,462,2944,3947447,0,0,0,0,399,yes,,,text,,2016_Memorial_Hospital_and_Health_Care_Center_Jasper_150115_HSR.pdf
+2017,2017,150115,MEMORIAL HOSPITAL & HEALTH CARE CENTER (JASPER),DUBOIS,19,466,3019,4283643,0,0,0,0,0,yes,,,text,,2017_Memorial_Hospital_and_Health_Care_Center_Jasper_150115_HSR.pdf
+2018,2018,150115,MEMORIAL HOSPITAL AND HEALTH CARE CENTER,DUBOIS,19,454,2731,4465524,0,0,0,0,0,yes,,,text,,2018-Memorial-Jasper-150115-HSR.pdf
+2019,2019,150115,MEMORIAL HOSPITAL AND HEALTH CARE CENTER,Dubois,19,551,2838,378840,0,0,0,0,0,yes,,,text,,2019-Memorial-Hospital-and-Health-Care-Center-150115-HSR.pdf
+2020,2020,150115,,DUBOIS,0,0,0,0,0,0,0,0,0,yes,,,OCR,yes,2020-Memorial-Hospital-Jasper-150115-HSR.pdf
+2021,2021,150115,,DUBOIS,0,0,0,0,0,0,0,0,0,yes,,,OCR,yes,2021-Memorial-Hospital-Jasper-150115-HSR.pdf
+2022,2022,150115,,DUBOIS,0,0,0,0,0,0,0,0,0,yes,,,OCR,yes,2022-Memorial-Hospital-Jasper-150115-HSR.pdf
+2023,2023,150115,,DUBOIS,0,0,0,0,0,0,0,0,0,yes,,,OCR,yes,2023-Memorial-Hospital-Jasper-150115-HSR.pdf

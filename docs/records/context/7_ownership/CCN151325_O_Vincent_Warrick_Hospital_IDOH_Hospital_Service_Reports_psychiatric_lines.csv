@@ -1,0 +1,11 @@
+report_page_year,year,ccn,hospital,county,psychiatric_beds,psychiatric_discharges,psychiatric_patient_days,psychiatric_charges,substance_abuse_beds,substance_abuse_discharges,substance_abuse_patient_days,substance_abuse_charges,outpatient_mental_disorder_encounters,ccn_checked,ccn_as_typed_in_report,year_as_typed_in_report,read_by,blank_report,file
+2014,2014,151325,ST. MARY'S WARRICK HOSPITAL,Warrick,10,302,3477,4681495,0,0,0,0,192,yes,,,text,,2014_St_Marys_Warrick_Hospital_151325_HSR.pdf
+2015,2015,151325,ST. MARY'S WARRICK HOSPITAL,Warrick,10,272,3577,5042866,0,0,0,0,223,yes,,,text,,2015_St_Marys_Warrick_Hospital_151325_HSR.pdf
+2016,2016,151325,ST. MARY'S WARRICK HOSPITAL,Warrick,10,244,3574,5304843,0,0,0,0,74,yes,,,text,,2016_St_Marys_Warrick_Hospital_151325_HSR.pdf
+2018,2018,151325,ST. VINCENT WARRICK HOSPITAL,Warrick,10,226,3449,5642256,0,0,0,0,0,yes,,,text,,2018-St-Vincent-Warrick-Hospital-151325-HSR.pdf
+2019,2019,151325,ST. VINCENT WARRICK HOSPITAL,Warrick,10,214,3330,5670096,0,0,0,0,0,yes,,,text,,2019-St-Vincent-Warrick-Hospital-151325-HSR.pdf
+2020,2020,151325,ST. VINCENT WARRICK HOSPITAL,Warrick,10,170,2902,5333876,0,0,0,0,0,yes,,,text,,2020-St-Vincent-Warrick-Hospital-151325-HSR.pdf
+2021,2021,151325,ST. VINCENT WARRICK HOSPITAL,Warrick,0,130,2434,4771375,0,0,0,0,0,yes,,,text,,2021-St.-Vincent-Warrick-151325-HSR.pdf
+2022,2022,151325,o7 ViNCENT WARRICK HOSPITAL,Warrick,0,126,1951,4097100,0,0,0,0,0,yes,,,OCR,,2022-St.-Vincent-Warrick-151325-HSR.pdf
+2023,2023,151325,,Warrick,10,121,1812,3919356,0,0,0,0,0,yes,,,OCR,,2023-St.-Vincent-Warrick-151325-HSR.pdf
+2024,2024,151325,o> VINCENT WARRICK HOSPITAL,Warrick,10,169,2799,6355508,0,0,0,0,,yes,,,OCR,,2024-ST-VINCENT-WARRICK-151325-HSR.pdf

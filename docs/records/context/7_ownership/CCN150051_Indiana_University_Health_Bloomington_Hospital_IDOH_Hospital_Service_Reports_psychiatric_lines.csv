@@ -1,0 +1,12 @@
+report_page_year,year,ccn,hospital,county,psychiatric_beds,psychiatric_discharges,psychiatric_patient_days,psychiatric_charges,substance_abuse_beds,substance_abuse_discharges,substance_abuse_patient_days,substance_abuse_charges,outpatient_mental_disorder_encounters,ccn_checked,ccn_as_typed_in_report,year_as_typed_in_report,read_by,blank_report,file
+2014,2014,150051,INDIANA UNIVERSITY HEALTH BLOOMINGTON HOSPITAL,Monroe,30,1616,7189,10719692,0,0,0,0,4090,yes,,,text,,2014_Indiana_University_Health_Bloomington_Hospital_150051_HSR.pdf
+2015,2015,150051,INDIANA UNIVERSITY HEALTH BLOOMINGTON HOSPITAL,Monroe,26,1335,4793,7236009,0,855,4215,7352406,24850,yes,,,text,,2015_Indiana_University_Health_Bloomington_Hospital_150051_HSR.pdf
+2016,2016,150051,INDIANA UNIVERSITY HEALTH BLOOMINGTON HOSPITAL,Monroe,0,1405,4852,7976546,0,779,3424,19758826,23804,yes,,,text,,2016_Indiana_University_Health_Bloomington_Hospital_150051_HSR.pdf
+2017,2017,150051,INDIANA UNIVERSITY HEALTH BLOOMINGTON HOSPITAL,Monroe,28,1650,5852,10218950,0,796,3510,24320637,25919,yes,,,text,,2017_Indiana_University_Health_Bloomington_Hospital_150051_HSR.pdf
+2018,2018,150051,INDIANA UNIVERSITY HEALTH BLOOMINGTON HOSPITAL,Monroe,28,1945,6367,13649148,0,893,4066,29721269,28311,yes,,,text,,2018-Indiana-University-Health-Bloomington-Hospital-150051-HSR.pdf
+2019,2019,150051,INDIANA UNIVERSITY HEALTH BLOOMINGTON HOSPITAL,Monroe,28,1548,5237,11882670,0,843,4135,30526020,31969,yes,,,text,,2019-IU-Health-Bloomington-Hospital-150051-HSR.pdf
+2020,2020,150051,INDIANA UNIVERSITY HEALTH BLOOMINGTON HOSPITAL,Monroe,0,1250,4712,10374630,0,811,4387,35923078,21413,yes,,,text,,2020-IU-Health-Bloomington-150051-HSR.pdf
+2021,2021,150051,INDIANA UNIVERSITY HEALTH BLOOMINGTON HOSPITAL,Monroe,0,1052,1616,4070630,0,89,1307,3195045,26388,yes,,,OCR,,2021-IU-Health-Bloomington-150051-HSR.pdf
+2022,2022,150051,,Monroe,24,979,5131,13166476,0,0,0,0,5696,yes,,,OCR,,2022-IU-Health-Bloomington-150051-HSR.pdf
+2023,2023,150051,INDIANA UNIVERSITY HEALTH BLOOMINGTON HOSPITAL,Monroe,0,1000,3795,9986804,0,0,0,0,321,yes,,,text,,2023-IU-BLOOMINGTON-150051-HSR.pdf
+2024,2024,150051,INDIANA UNIVERSITY HEALTH BLOOMINGTON HOSPITAL,Monroe,0,894,1898,5447294,0,0,0,0,91,yes,,,text,,2024-Indiana-University-Health-Bloomington-Hospital-Service-SF49476.pdf

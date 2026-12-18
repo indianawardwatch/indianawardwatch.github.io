@@ -1,0 +1,12 @@
+report_page_year,year,ccn,hospital,county,psychiatric_beds,psychiatric_discharges,psychiatric_patient_days,psychiatric_charges,substance_abuse_beds,substance_abuse_discharges,substance_abuse_patient_days,substance_abuse_charges,outpatient_mental_disorder_encounters,ccn_checked,ccn_as_typed_in_report,year_as_typed_in_report,read_by,blank_report,file
+2014,2014,150169,"COMMUNITY HOSPITAL OF INDIANA, INC. - NORTH",Marion,18,348,3122,5819546,0,0,0,0,2066,yes,,,text,,2014_Community_Hospital_North_150169_HSR.pdf
+2015,2015,150169,"COMMUNITY HOSPITAL OF INDIANA, INC. - NORTH",Marion,18,302,2681,5511746,0,0,0,0,1436,yes,,,text,,2015_Community_Hospital_North_150169_HSR.pdf
+2016,2016,150169,"COMMUNITY HOSPITAL OF INDIANA, INC. - NORTH",Marion,19,272,2508,5063544,0,0,0,0,0,yes,,,text,,2016_Community_Hospital_North_150169_HSR.pdf
+2017,2017,150169,COMMUNITY HOSPITAL NORTH,Marion,18,373,3441,7203137,0,0,0,0,0,yes,,,text,,2017_Community_Hospital_North_150169_HSR.pdf
+2018,2018,150169,COMMUNITY HOSPITAL NORTH,Marion,18,370,3733,8063020,0,0,0,0,0,yes,,,text,,2018-Community-Hospital-North-150169-HSR.pdf
+2019,2019,150169,COMMUNITY HOSPITAL NORTH,Marion,18,481,5142,11626060,0,0,0,0,0,yes,,,text,,2019-Community-Hospital-North-150169-HSR.pdf
+2020,2020,150169,COMMUNITY HOSPITAL NORTH,Marion,18,395,4029,9393692,0,0,0,0,0,yes,,,text,,2020-Community-North-150169-HSR.pdf
+2021,2021,150169,,Marion,18,377,4186,10013686,,,,,0,yes,,,OCR,,2021-Community-North-150169-HSR.pdf
+2022,2022,150169,,Marion,21,394,4452,11809431,0,0,0,0,0,yes,,,OCR,,2022-Community-North-150169-HSR.pdf
+2023,2023,150169,COMMUNITY HOSPITAL NORTH,Marion,18,419,4713,12868552,0,0,0,0,0,yes,,,text,,2023-COMMUNITY-HOSPITAL-NORTH-150169-HSR.pdf
+2024,2024,150169,COMMUNITY HOSPITAL NORTH,Marion,18,390,4564,12891264,0,0,0,0,0,yes,,,text,,2024-Community-Hospital-North-Service-SF49476.pdf

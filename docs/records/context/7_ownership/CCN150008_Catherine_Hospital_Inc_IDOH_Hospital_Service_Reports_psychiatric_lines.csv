@@ -1,0 +1,11 @@
+report_page_year,year,ccn,hospital,county,psychiatric_beds,psychiatric_discharges,psychiatric_patient_days,psychiatric_charges,substance_abuse_beds,substance_abuse_discharges,substance_abuse_patient_days,substance_abuse_charges,outpatient_mental_disorder_encounters,ccn_checked,ccn_as_typed_in_report,year_as_typed_in_report,read_by,blank_report,file
+2014,2014,150008,"ST. CATHERINE HOSPITAL, INC.",Lake,23,1079,4917,11997550,0,0,0,0,914,yes,,,text,,2014_St_Catherine_Hospital_150008_HSR.pdf
+2015,2015,150008,"ST. CATHERINE HOSPITAL, INC.",Lake,23,1250,7299,19974735,0,0,0,0,2493,yes,,,text,,2015_St_Catherine_Hospital_150008_HSR.pdf
+2017,2017,150008,"ST. CATHERINE HOSPITAL, INC.",Lake,39,1824,10971,33662014,0,0,0,0,0,yes,,,text,,2017_St_Catherine_Hospital_150008_HSR.pdf
+2018,2018,150008,"ST. CATHERINE HOSPITAL, INC.",Lake,39,1878,11162,36227126,0,0,0,0,0,yes,,,text,,2018-St-Catherine-Hospital-150008-HSR.pdf
+2019,2019,150008,"ST. CATHERINE HOSPITAL, INC.",Lake,39,1922,11706,41155350,0,0,0,0,0,yes,,,text,,2019-St-Catherine-Hospital-150008-HSR.pdf
+2020,2020,150008,"ST. CATHERINE HOSPITAL, INC.",Lake,39,1927,11583,44995910,0,0,0,0,0,yes,,,text,,2020-St-Catherine-Hospital-150008-HSR.pdf
+2021,2021,150008,"ST. CATHERINE HOSPITAL, INC.",Lake,39,1945,12125,51966360,0,0,0,0,0,yes,,,text,,2021-St.-Catherine-150008-HSR.pdf
+2022,2022,150008,"¢7 CATHERINE HOSPITAL, INC.",Lake,63,1908,11466,51049845,0,0,0,0,0,yes,,,OCR,,2022-St-Catherine-150008-HSR.pdf
+2023,2023,150008,,Lake,63,2102,11188,52315800,0,0,0,0,0,yes,,,OCR,,2023-St.-Catherine-150008-HSR.pdf
+2024,2024,150008,"¢+ CATHERINE HOSPITAL, INC.",Lake,63,2159,11083,55688500,0,0,0,0,,yes,,,OCR,,2024-ST-CATHERINE-150008-HSR.pdf

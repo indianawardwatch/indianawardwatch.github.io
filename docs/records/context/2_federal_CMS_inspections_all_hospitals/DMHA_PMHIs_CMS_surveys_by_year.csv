@@ -1,0 +1,211 @@
+CCN,Facility,Year,Survey events,Complaint survey events,Condition-level citations
+154005,River Bend Hospital,2011,2,0,0
+154005,River Bend Hospital,2014,2,0,0
+154005,River Bend Hospital,2018,2,0,1
+154005,River Bend Hospital,2023,1,1,1
+154009,Hamilton Center,2014,2,0,4
+154009,Hamilton Center,2016,1,1,0
+154009,Hamilton Center,2018,2,0,3
+154009,Hamilton Center,2020,1,1,0
+154009,Hamilton Center,2021,3,1,1
+154009,Hamilton Center,2022,2,2,0
+154009,Hamilton Center,2023,1,1,0
+154009,Hamilton Center,2024,2,0,1
+154011,INcompass Healthcare,2012,2,0,0
+154011,INcompass Healthcare,2016,2,0,2
+154011,INcompass Healthcare,2019,2,0,1
+154011,INcompass Healthcare,2022,2,0,1
+154011,INcompass Healthcare,2023,1,1,0
+154011,INcompass Healthcare,2025,2,0,1
+154014,Bowen Center Inpatient Unit,2011,2,0,0
+154014,Bowen Center Inpatient Unit,2013,1,1,0
+154014,Bowen Center Inpatient Unit,2014,2,0,0
+154014,Bowen Center Inpatient Unit,2015,1,1,0
+154014,Bowen Center Inpatient Unit,2018,2,0,3
+154014,Bowen Center Inpatient Unit,2021,2,0,1
+154014,Bowen Center Inpatient Unit,2024,2,0,1
+154020,Strawhun Center (Regional Health Systems),2012,2,0,0
+154020,Strawhun Center (Regional Health Systems),2013,1,1,0
+154020,Strawhun Center (Regional Health Systems),2015,3,1,4
+154020,Strawhun Center (Regional Health Systems),2018,1,1,0
+154020,Strawhun Center (Regional Health Systems),2019,2,0,0
+154020,Strawhun Center (Regional Health Systems),2020,3,2,0
+154020,Strawhun Center (Regional Health Systems),2021,1,1,0
+154020,Strawhun Center (Regional Health Systems),2022,2,0,1
+154020,Strawhun Center (Regional Health Systems),2023,1,1,0
+154024,Valle Vista Health System,2013,2,2,0
+154024,Valle Vista Health System,2014,1,1,0
+154024,Valle Vista Health System,2017,3,1,2
+154024,Valle Vista Health System,2018,2,2,0
+154024,Valle Vista Health System,2019,2,2,0
+154024,Valle Vista Health System,2021,2,2,0
+154024,Valle Vista Health System,2022,2,2,0
+154024,Valle Vista Health System,2023,3,3,0
+154024,Valle Vista Health System,2024,5,5,1
+154024,Valle Vista Health System,2025,1,1,1
+154024,Valle Vista Health System,2026,2,2,0
+154031,Oaklawn Psychiatric Center,2011,2,0,0
+154031,Oaklawn Psychiatric Center,2016,1,1,0
+154031,Oaklawn Psychiatric Center,2017,2,0,3
+154031,Oaklawn Psychiatric Center,2018,1,1,0
+154031,Oaklawn Psychiatric Center,2019,3,1,2
+154031,Oaklawn Psychiatric Center,2022,2,0,1
+154031,Oaklawn Psychiatric Center,2023,1,1,0
+154034,Community Fairbanks Recovery Center,2010,2,0,0
+154041,Bloomington Meadows Hospital,2011,1,0,0
+154041,Bloomington Meadows Hospital,2016,2,0,3
+154041,Bloomington Meadows Hospital,2017,1,1,0
+154041,Bloomington Meadows Hospital,2018,4,2,3
+154041,Bloomington Meadows Hospital,2019,6,6,1
+154041,Bloomington Meadows Hospital,2020,4,4,0
+154041,Bloomington Meadows Hospital,2021,3,3,0
+154041,Bloomington Meadows Hospital,2024,1,1,0
+154047,Michiana Behavioral Health Center,2015,1,1,0
+154047,Michiana Behavioral Health Center,2025,1,1,1
+154050,Samara Hospital (Northeastern Center),2011,3,1,0
+154050,Samara Hospital (Northeastern Center),2014,2,0,0
+154050,Samara Hospital (Northeastern Center),2018,2,0,4
+154050,Samara Hospital (Northeastern Center),2021,3,1,1
+154050,Samara Hospital (Northeastern Center),2023,2,0,1
+154050,Samara Hospital (Northeastern Center),2024,2,2,0
+154051,Wellstone Regional Hospital,2011,1,1,0
+154051,Wellstone Regional Hospital,2012,1,1,0
+154051,Wellstone Regional Hospital,2013,2,2,0
+154051,Wellstone Regional Hospital,2016,2,2,0
+154051,Wellstone Regional Hospital,2017,3,3,0
+154051,Wellstone Regional Hospital,2018,3,3,0
+154051,Wellstone Regional Hospital,2019,2,2,0
+154051,Wellstone Regional Hospital,2021,3,3,1
+154051,Wellstone Regional Hospital,2023,1,1,0
+154051,Wellstone Regional Hospital,2026,1,1,0
+154052,Porter-Starke Services,2010,2,1,0
+154052,Porter-Starke Services,2013,3,1,0
+154052,Porter-Starke Services,2015,1,1,0
+154052,Porter-Starke Services,2016,3,1,6
+154052,Porter-Starke Services,2017,1,0,0
+154052,Porter-Starke Services,2018,1,1,0
+154052,Porter-Starke Services,2019,3,1,1
+154052,Porter-Starke Services,2020,1,0,0
+154052,Porter-Starke Services,2022,2,0,0
+154054,Harsha Behavioral Center,2012,1,1,0
+154054,Harsha Behavioral Center,2015,2,2,0
+154054,Harsha Behavioral Center,2016,1,1,0
+154054,Harsha Behavioral Center,2017,1,1,0
+154054,Harsha Behavioral Center,2018,2,2,0
+154054,Harsha Behavioral Center,2019,1,1,0
+154054,Harsha Behavioral Center,2020,2,2,0
+154054,Harsha Behavioral Center,2021,2,2,0
+154054,Harsha Behavioral Center,2022,3,3,0
+154054,Harsha Behavioral Center,2023,1,1,0
+154054,Harsha Behavioral Center,2024,2,2,0
+154054,Harsha Behavioral Center,2025,2,2,0
+154054,Harsha Behavioral Center,2026,3,3,0
+154055,Brentwood Springs,2010,1,0,0
+154055,Brentwood Springs,2018,2,0,1
+154055,Brentwood Springs,2020,3,3,1
+154055,Brentwood Springs,2022,1,1,0
+154055,Brentwood Springs,2025,1,1,0
+154055,Brentwood Springs,2026,1,1,1
+154057,Options Behavioral Health Hospital (closed Oct 2025),2012,1,1,0
+154057,Options Behavioral Health Hospital (closed Oct 2025),2014,2,2,1
+154057,Options Behavioral Health Hospital (closed Oct 2025),2015,7,5,4
+154057,Options Behavioral Health Hospital (closed Oct 2025),2016,1,1,0
+154057,Options Behavioral Health Hospital (closed Oct 2025),2017,3,1,1
+154057,Options Behavioral Health Hospital (closed Oct 2025),2018,1,1,0
+154057,Options Behavioral Health Hospital (closed Oct 2025),2019,5,5,0
+154057,Options Behavioral Health Hospital (closed Oct 2025),2020,5,5,1
+154057,Options Behavioral Health Hospital (closed Oct 2025),2021,3,3,0
+154057,Options Behavioral Health Hospital (closed Oct 2025),2022,2,2,0
+154057,Options Behavioral Health Hospital (closed Oct 2025),2023,1,1,0
+154057,Options Behavioral Health Hospital (closed Oct 2025),2024,8,8,2
+154057,Options Behavioral Health Hospital (closed Oct 2025),2025,3,3,2
+154058,Doctors Neuropsychiatric Hospital,2012,1,1,0
+154058,Doctors Neuropsychiatric Hospital,2013,1,1,1
+154058,Doctors Neuropsychiatric Hospital,2014,5,2,4
+154058,Doctors Neuropsychiatric Hospital,2015,4,2,2
+154058,Doctors Neuropsychiatric Hospital,2016,3,3,0
+154058,Doctors Neuropsychiatric Hospital,2017,2,2,0
+154058,Doctors Neuropsychiatric Hospital,2018,3,3,0
+154058,Doctors Neuropsychiatric Hospital,2019,5,5,1
+154058,Doctors Neuropsychiatric Hospital,2020,3,3,0
+154058,Doctors Neuropsychiatric Hospital,2021,3,3,0
+154058,Doctors Neuropsychiatric Hospital,2022,2,2,0
+154058,Doctors Neuropsychiatric Hospital,2023,1,1,0
+154058,Doctors Neuropsychiatric Hospital,2024,1,1,0
+154058,Doctors Neuropsychiatric Hospital,2025,5,5,1
+154058,Doctors Neuropsychiatric Hospital,2026,5,5,0
+154059,Sycamore Springs,2014,1,1,0
+154059,Sycamore Springs,2018,2,0,2
+154059,Sycamore Springs,2021,1,1,0
+154059,Sycamore Springs,2023,1,1,0
+154059,Sycamore Springs,2024,4,4,2
+154059,Sycamore Springs,2025,1,1,1
+154060,Park Center (Carew St.),2018,1,1,1
+154060,Park Center (Carew St.),2022,1,1,0
+154061,Medical Behavioral Hospital of Mishawaka,2015,3,3,0
+154061,Medical Behavioral Hospital of Mishawaka,2017,4,4,0
+154061,Medical Behavioral Hospital of Mishawaka,2018,3,3,0
+154061,Medical Behavioral Hospital of Mishawaka,2019,5,5,1
+154061,Medical Behavioral Hospital of Mishawaka,2020,4,4,0
+154061,Medical Behavioral Hospital of Mishawaka,2021,1,1,0
+154061,Medical Behavioral Hospital of Mishawaka,2022,4,4,0
+154061,Medical Behavioral Hospital of Mishawaka,2023,9,9,2
+154061,Medical Behavioral Hospital of Mishawaka,2024,5,5,1
+154061,Medical Behavioral Hospital of Mishawaka,2025,10,10,2
+154061,Medical Behavioral Hospital of Mishawaka,2026,2,2,0
+154062,Assurance Health Northeast,2016,2,2,0
+154062,Assurance Health Northeast,2017,4,4,4
+154062,Assurance Health Northeast,2018,2,2,1
+154063,NeuroPsychiatric Hospital of Indianapolis,2016,8,8,2
+154063,NeuroPsychiatric Hospital of Indianapolis,2017,11,9,2
+154063,NeuroPsychiatric Hospital of Indianapolis,2018,11,11,1
+154063,NeuroPsychiatric Hospital of Indianapolis,2019,9,9,1
+154063,NeuroPsychiatric Hospital of Indianapolis,2020,7,7,2
+154063,NeuroPsychiatric Hospital of Indianapolis,2021,5,5,1
+154063,NeuroPsychiatric Hospital of Indianapolis,2022,10,10,0
+154063,NeuroPsychiatric Hospital of Indianapolis,2023,10,10,2
+154063,NeuroPsychiatric Hospital of Indianapolis,2024,10,10,2
+154063,NeuroPsychiatric Hospital of Indianapolis,2025,8,8,1
+154063,NeuroPsychiatric Hospital of Indianapolis,2026,4,4,1
+154064,Assurance Health Psychiatric Hospital,2017,4,4,2
+154064,Assurance Health Psychiatric Hospital,2018,5,5,0
+154064,Assurance Health Psychiatric Hospital,2019,1,1,0
+154064,Assurance Health Psychiatric Hospital,2020,7,7,1
+154064,Assurance Health Psychiatric Hospital,2021,8,8,0
+154064,Assurance Health Psychiatric Hospital,2022,7,7,0
+154064,Assurance Health Psychiatric Hospital,2023,11,11,0
+154064,Assurance Health Psychiatric Hospital,2024,7,7,4
+154064,Assurance Health Psychiatric Hospital,2025,8,8,2
+154064,Assurance Health Psychiatric Hospital,2026,3,3,1
+154065,NeuroBehavioral Hospital,2018,1,1,0
+154065,NeuroBehavioral Hospital,2019,2,2,0
+154065,NeuroBehavioral Hospital,2020,7,7,0
+154065,NeuroBehavioral Hospital,2021,10,10,0
+154065,NeuroBehavioral Hospital,2022,11,11,1
+154065,NeuroBehavioral Hospital,2023,15,15,4
+154065,NeuroBehavioral Hospital,2024,18,18,3
+154065,NeuroBehavioral Hospital,2025,6,6,2
+154065,NeuroBehavioral Hospital,2026,7,7,0
+154066,Brightwell Behavioral Health,2020,3,3,0
+154066,Brightwell Behavioral Health,2021,2,2,0
+154066,Brightwell Behavioral Health,2022,1,1,0
+154066,Brightwell Behavioral Health,2023,1,1,1
+154066,Brightwell Behavioral Health,2024,1,1,0
+154066,Brightwell Behavioral Health,2025,2,2,1
+154067,Hendricks Behavioral Hospital,2021,2,2,0
+154067,Hendricks Behavioral Hospital,2022,2,2,0
+154067,Hendricks Behavioral Hospital,2023,4,4,0
+154067,Hendricks Behavioral Hospital,2024,4,4,0
+154067,Hendricks Behavioral Hospital,2025,2,2,1
+154067,Hendricks Behavioral Hospital,2026,2,2,0
+154068,Medical Behavioral Hospital of Indianapolis,2022,1,1,1
+154068,Medical Behavioral Hospital of Indianapolis,2023,7,7,1
+154068,Medical Behavioral Hospital of Indianapolis,2024,13,13,2
+154068,Medical Behavioral Hospital of Indianapolis,2025,7,7,4
+154068,Medical Behavioral Hospital of Indianapolis,2026,6,6,1
+154070,Maple Heights Behavioral Health,2024,4,4,0
+154070,Maple Heights Behavioral Health,2025,6,6,2
+154070,Maple Heights Behavioral Health,2026,1,1,0
+154071,Ethan Crossing Addiction Campus of Indianapolis,2024,1,1,1
+154071,Ethan Crossing Addiction Campus of Indianapolis,2025,1,1,0
+154071,Ethan Crossing Addiction Campus of Indianapolis,2026,1,1,0

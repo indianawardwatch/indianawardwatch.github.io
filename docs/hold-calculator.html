@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="description" content="Check how long an Indiana emergency psychiatric hold lasted against the time limits in Indiana Code 12-26-5-1.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hold length calculator – Indiana Ward Watch</title>
+<link rel="icon" href="assets/logo.svg">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header><div class="hwrap">
+  <a href="index.html"><img src="assets/logo.svg" alt="Indiana Ward Watch logo"></a>
+  <div class="brand">Indiana Ward Watch</div>
+  <nav><a href="index.html">Facilities</a><a href="facility.html?id=context">Statewide</a><a href="search.html">Search</a><a href="resources.html">Resources</a><a href="about.html">About</a></nav>
+</div></header>
+<main>
+<p class="meta noprint"><a href="resources.html">&larr; Resources</a></p>
+<h1>Hold length calculator</h1>
+<p>Compare the dates of an emergency detention in Indiana with the time limits in Indiana Code 12-26-5-1. Everything runs in your browser; nothing you enter is sent or saved.</p>
+
+<form id="hc-form" class="hc-form" onsubmit="return false">
+  <fieldset><legend>Admission</legend>
+    <label>Date <input type="date" id="hc-adm-d"></label>
+    <label>Time <input type="time" id="hc-adm-t"></label>
+  </fieldset>
+  <fieldset><legend>Discharge</legend>
+    <label class="hc-check"><input type="checkbox" id="hc-still"> Still being held</label>
+    <span id="hc-dis">
+      <label>Date <input type="date" id="hc-dis-d"></label>
+      <label>Time <input type="time" id="hc-dis-t"></label>
+    </span>
+  </fieldset>
+  <details>
+    <summary>Optional: dates from the court paperwork</summary>
+    <fieldset><legend>Application for detention filed with the court</legend>
+      <label>Date <input type="date" id="hc-fil-d"></label>
+      <label>Time <input type="time" id="hc-fil-t"></label>
+    </fieldset>
+    <fieldset><legend>Court approved the application</legend>
+      <label>Date <input type="date" id="hc-app-d"></label>
+      <label>Time <input type="time" id="hc-app-t"></label>
+    </fieldset>
+    <fieldset><legend>Final hearing held</legend>
+      <label>Date <input type="date" id="hc-hear-d"></label>
+      <label>Time <input type="time" id="hc-hear-t"></label>
+    </fieldset>
+  </details>
+</form>
+
+<div id="hc-out" aria-live="polite"><p class="meta">Enter at least an admission date.</p></div>
+
+<h2>How this is counted</h2>
+<ul>
+  <li>Time on Saturdays, Sundays, and Indiana legal holidays (IC 1-1-9-1) is not counted. Holidays include New Year's Day, Martin Luther King Jr. Day, Lincoln's Birthday, Washington's Birthday, Good Friday, primary and general election days, Memorial Day, Independence Day, Labor Day, Columbus Day, Veterans Day, Thanksgiving, and Christmas.</li>
+  <li>If you were admitted after midnight and before 8:00 a.m., the clock starts at 8:00 a.m.</li>
+  <li>Courts and facilities may count some hours differently. Treat the results as a starting point, and confirm them with an attorney.</li>
+</ul>
+
+<h2>The law</h2>
+<blockquote><p>“An individual may be detained in a facility for not more than forty-eight (48) hours from the time of admission, excluding Saturdays, Sundays, and legal holidays, unless the facility files an application for detention, on a form prepared by the office of judicial administration, with a court of competent jurisdiction within the forty-eight (48) hour period. If the facility timely files an application for detention, the individual may be detained for not more than seventy-two (72) hours from the time of admission, excluding Saturdays, Sundays, and legal holidays, unless the court approves the application for detention. If the court approves the application for detention, the individual may be held for not more than fourteen (14) days, from the time of admission, excluding Saturdays, Sundays, and legal holidays, pending a final hearing under section 11 of this chapter. If a patient is admitted to a facility after midnight and before 8:00 a.m., the time periods described in this subsection begin to run at 8:00 a.m.”</p>
+<p class="meta">Indiana Code 12-26-5-1(b)</p></blockquote>
+<p class="meta">Not legal advice.</p>
+</main>
+<footer>Original content &copy; Indiana Ward Watch, <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener" target="_blank">CC BY 4.0</a> &middot; Code MIT &middot; <a href="about.html">About &amp; corrections</a> &middot; Last updated December 18, 2026</footer>
+<script src="assets/holdcalc.js"></script>
+</body>
+</html>

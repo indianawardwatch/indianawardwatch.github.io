@@ -1,0 +1,11 @@
+report_page_year,year,ccn,hospital,county,psychiatric_beds,psychiatric_discharges,psychiatric_patient_days,psychiatric_charges,substance_abuse_beds,substance_abuse_discharges,substance_abuse_patient_days,substance_abuse_charges,outpatient_mental_disorder_encounters,ccn_checked,ccn_as_typed_in_report,year_as_typed_in_report,read_by,blank_report,file
+2014,2014,150018,ELKHART GENERAL HOSPITAL,Elkhart,10,95,541,1019106,0,0,0,0,2128,yes,,,text,,2014_Elkhart_General_Hospital_150018_HSR.pdf
+2015,2015,150018,ELKHART GENERAL HOSPITAL,Elkhart,10,380,2190,4293583,0,0,0,0,1448,yes,,,text,,2015_Elkhart_General_Hospital_150018_HSR.pdf
+2016,2016,150018,ELKHART GENERAL HOSPITAL,Elkhart,10,512,2866,5133265,0,0,0,0,0,yes,,,text,,2016_Elkhart_General_Hospital_150018_HSR.pdf
+2017,2017,150018,ELKHART GENERAL HOSPITAL,Elkhart,10,576,2664,4956624,0,0,0,0,0,yes,,,text,,2017_Elkhart_General_Hospital_150018_HSR.pdf
+2018,2018,150018,ELKHART GENERAL HOSPITAL,Elkhart,10,535,3040,5682847,0,0,0,0,0,yes,,,text,,2018-Elkhart-150018-HSR.pdf
+2019,2019,150018,ELKHART GENERAL HOSPITAL,Elkhart,10,566,3092,6124124,0,0,0,0,0,yes,,,text,,2019-Elkhart-General-Hospital-150018-HSR.pdf
+2020,2020,150018,ELKHART GENERAL HOSPITAL,Elkhart,10,383,2029,4066551,0,0,0,0,0,yes,,,text,,2020-Elkhart-General-Hospital-150018-HSR.pdf
+2021,2021,150018,ELKHART GENERAL HOSPITAL,Elkhart,10,455,2361,4817274,0,0,0,0,0,yes,,,text,,2021-Elkhart-General-150018-HSR.pdf
+2022,2022,150018,ey KHART GENERAL HOSPITAL,Elkhart,10,504,2870,6557950,0,0,0,0,0,yes,,,OCR,,2022-Elkhart-General-150018-HSR.pdf
+2023,2023,150018,57 K HART GENERAL HOSPITAL,Elkhart,12,592,2744,6640480,0,0,0,0,,yes,,2024,OCR,,2023-ELKHART-GENERAL-150018-HSR.pdf

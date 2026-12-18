@@ -1,0 +1,12 @@
+report_page_year,year,ccn,hospital,county,psychiatric_beds,psychiatric_discharges,psychiatric_patient_days,psychiatric_charges,substance_abuse_beds,substance_abuse_discharges,substance_abuse_patient_days,substance_abuse_charges,outpatient_mental_disorder_encounters,ccn_checked,ccn_as_typed_in_report,year_as_typed_in_report,read_by,blank_report,file
+2014,2014,150112,COLUMBUS REGIONAL HOSPITAL,Bartholomew,18,895,4984,10930243,0,0,0,0,2565,yes,,,text,,2014_Columbus_Regional_Hospital_150112_HSR.pdf
+2015,2015,150112,COLUMBUS REGIONAL HOSPITAL,Bartholomew,18,926,4993,11689782,0,0,0,0,814,yes,,,text,,2015-Columbus-Regional-Hospital-150112-HSR.pdf
+2016,2016,150112,COLUMBUS REGIONAL HOSPITAL,Bartholomew,18,958,5099,12514689,0,0,0,0,0,yes,,,text,,2016_Columbus_Regional_Hospital_150112_HSR.pdf
+2017,2017,150112,COLUMBUS REGIONAL HOSPITAL,Bartholomew,17,924,5201,13079099,0,0,0,0,0,yes,,,text,,2017_Columbus_Regional_Hospital_150112_HSR.pdf
+2018,2018,150112,COLUMBUS REGIONAL HOSPITAL,IN,17,972,4812,12903578,0,0,0,0,0,yes,,,text,,2018-Columbus-Regional-Hospital-150112-HSR.pdf
+2019,2019,150112,COLUMBUS REGIONAL HOSPITAL,Bartholomew,17,871,4717,12631279,0,0,0,0,0,yes,,,text,,2019-Columbus-Regional-Hospital-150112-HSR.pdf
+2020,2020,150112,COLUMBUS REGIONAL HEALTH,Bartholomew,19,873,4424,13016645,0,0,0,0,0,yes,,,text,,2020-Columbus-Regional-Health-150112-HSR.pdf
+2021,2021,150112,COLUMBUS REGIONAL HEALTH,IN,17,921,4471,13654351,0,0,0,0,0,yes,,,text,,2021-Columbus-Regional-150112-HSR.pdf
+2022,2022,150112,(or UMBUS REGIONAL HEALTH,Bartholomew,17,814,4432,14414117,0,0,0,0,0,yes,,,OCR,,2022-Columbus-Regional-Hospital-150112-HSR.pdf
+2023,2023,150112,COLUMBUS REGIONAL HEALTH,IN,0,869,4271,14408985,0,0,0,0,0,yes,,,text,,2023-COLUMBUS-REGIONAL-150112-HSR.pdf
+2024,2024,150112,COLUMBUS REGIONAL HEALTH,Bartholomew,0,834,0,13666568,0,0,0,0,0,yes,,,text,,2024-Columbus-Regional-Health-Service-SF49476.pdf

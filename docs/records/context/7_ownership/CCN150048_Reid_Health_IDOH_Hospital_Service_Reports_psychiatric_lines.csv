@@ -1,0 +1,11 @@
+report_page_year,year,ccn,hospital,county,psychiatric_beds,psychiatric_discharges,psychiatric_patient_days,psychiatric_charges,substance_abuse_beds,substance_abuse_discharges,substance_abuse_patient_days,substance_abuse_charges,outpatient_mental_disorder_encounters,ccn_checked,ccn_as_typed_in_report,year_as_typed_in_report,read_by,blank_report,file
+2015,2015,150048,"REID HOSPITAL & HEALTH CARE SERVICES, INC.",Wayne,4,300,1783,2061236,0,0,0,0,4365,yes,,,text,,2015_Reid_Hospital_150048_HSR.pdf
+2016,2016,150048,"REID HOSPITAL & HEALTH CARE SERVICES, INC.",Wayne,4,264,1457,1739271,0,0,0,0,0,yes,,,text,,2016_Reid_Hospital_150048_HSR.pdf
+2017,2017,150048,"REID HOSPITAL & HEALTH CARE SERVICES, INC.",Wayne,4,216,1360,2045155,0,0,0,0,0,yes,,,text,,2017_Reid_Hospital_and_Health_Care_Services_150048_HSR.pdf
+2018,2018,150048,REID HEALTH,Wayne,4,64,1440,2795290,0,0,0,0,0,yes,,,text,,2018-Reid-150048-HSR.pdf
+2019,2019,150048,REID HEALTH,Wayne,4,92,1430,3249968,0,0,0,0,0,yes,,,text,,2019-Reid-Health-150048-HSR.pdf
+2020,2020,150048,REID HEALTH,Indiana,44,936,12035,17167663,0,0,0,0,0,yes,,,text,,2020-Reid-Health-150048-HSR.pdf
+2021,2021,150048,REID HEALTH,Indiana,44,1015,10758,14546617,0,0,0,0,0,yes,,,text,,2021-Reid-Health-150048-HSR.pdf
+2022,2022,150048,RED HEALTH,Wayne,44,1167,8022,10769644,0,0,0,0,0,yes,,,OCR,,2022-Reid-Health-150048-HSR.pdf
+2023,2023,150048,REID HEALTH,Wayne,4,391,1134,2812618,0,0,0,0,0,yes,,,text,,2023-REID-HEALTH-150048-HSR.pdf
+2024,2024,150048,REID HEALTH,Wayne,6,320,1394,3160703,0,0,0,0,0,yes,,,text,,2024-Reid-Health-Service-SF49476.pdf

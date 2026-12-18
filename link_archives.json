@@ -1,0 +1,209 @@
+{
+ "_about": "Extra links shown next to external sources: 'archived' = latest Wayback Machine (Internet Archive) snapshot; 'free' = legal open-access copy listed by OpenAlex (e.g. PubMed Central). Checked 2026-12-16 via archive.org/wayback/available and api.openalex.org. Only sources with a match are listed.",
+ "links": {
+  "https://atf.gov/file/58791/download": {
+   "archived": "https://web.archive.org/web/20260120232601/https://atf.gov/file/58791/download"
+  },
+  "https://caselaw.findlaw.com/court/in-supreme-court/1330267.html": {
+   "archived": "https://web.archive.org/web/20250517072324/https://caselaw.findlaw.com/court/in-supreme-court/1330267.html"
+  },
+  "https://clearinghouse.net/case/18395/": {
+   "archived": "https://web.archive.org/web/20230602220709/https://clearinghouse.net/case/18395/"
+  },
+  "https://clearinghouse.net/case/749/": {
+   "archived": "https://web.archive.org/web/20220815195251/https://clearinghouse.net/case/749/"
+  },
+  "https://digitalassets.jointcommission.org/api/public/content/4035922bcc2f41bd83fbc1f55764a7b4?v=bf31f43b": {
+   "archived": "https://web.archive.org/web/20261206234707/https://digitalassets.jointcommission.org/api/public/content/4035922bcc2f41bd83fbc1f55764a7b4?v=bf31f43b"
+  },
+  "https://doi.org/10.1007/s10597-023-01097-y": {
+   "free": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9930032/"
+  },
+  "https://doi.org/10.1176/appi.ps.20230411": {
+   "free": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12035848/"
+  },
+  "https://drugfreetippecanoe.blogspot.com/2012/02/new-psychiatric-hospital-fills-local.html": {
+   "archived": "https://web.archive.org/web/20231124041718/https://drugfreetippecanoe.blogspot.com/2012/02/new-psychiatric-hospital-fills-local.html"
+  },
+  "https://iar.iga.in.gov/": {
+   "archived": "https://web.archive.org/web/20261211144534/https://iar.iga.in.gov/"
+  },
+  "https://iga.in.gov/laws/": {
+   "archived": "https://web.archive.org/web/20260504165557/https://iga.in.gov/laws/"
+  },
+  "https://in.gov/idoi/medical-malpractice/filing-a-medical-malpractice-complaint/": {
+   "archived": "https://web.archive.org/web/20260817224922/https://in.gov/idoi/medical-malpractice/filing-a-medical-malpractice-complaint/"
+  },
+  "https://jasonfoundation.com/about-us/our-support/affiliates/lifepoint/": {
+   "archived": "https://web.archive.org/web/20260810023049/https://jasonfoundation.com/about-us/our-support/affiliates/lifepoint/"
+  },
+  "https://law.justia.com/cases/federal/district-courts/FSupp2/236/211/2336578/": {
+   "archived": "https://web.archive.org/web/20170909195445/https://law.justia.com/cases/federal/district-courts/FSupp2/236/211/2336578/"
+  },
+  "https://libertystreeteconomics.newyorkfed.org/2025/10/a-danger-to-self-and-others-consequences-of-involuntary-hospitalization/": {
+   "archived": "https://web.archive.org/web/20261009021538/https://libertystreeteconomics.newyorkfed.org/2025/10/a-danger-to-self-and-others-consequences-of-involuntary-hospitalization/"
+  },
+  "https://mdedge.com/psychiatry/article/52572/its-time-stop-strip-searching-psychiatric-patients": {
+   "archived": "https://web.archive.org/web/20221204075059/https://mdedge.com/psychiatry/article/52572/its-time-stop-strip-searching-psychiatric-patients"
+  },
+  "https://mindsitenews.org/2025/08/29/chicago-police-make-growing-use-of-forced-hospitalization/": {
+   "archived": "https://web.archive.org/web/20251024213547/https://mindsitenews.org/2025/08/29/chicago-police-make-growing-use-of-forced-hospitalization/"
+  },
+  "https://mirrorindy.org/acadia-healthcare-options-behavioral-health-lawrence-sex-abuse-allegations-explained/": {
+   "archived": "https://web.archive.org/web/20260226191824/https://mirrorindy.org/acadia-healthcare-options-behavioral-health-lawrence-sex-abuse-allegations-explained/"
+  },
+  "https://mirrorindy.org/options-behavioral-health-closing-acadia-healthcare-abuse-allegations/": {
+   "archived": "https://web.archive.org/web/20250912132541/https://mirrorindy.org/options-behavioral-health-closing-acadia-healthcare-abuse-allegations/"
+  },
+  "https://mirrorindy.org/out-of-options/": {
+   "archived": "https://web.archive.org/web/20260928121353/https://mirrorindy.org/out-of-options/"
+  },
+  "https://nami-wci.org/": {
+   "archived": "https://web.archive.org/web/20260217152242/https://nami-wci.org/"
+  },
+  "https://nami-wci.org/about-nami-west-central-indiana/sponsors/": {
+   "archived": "https://web.archive.org/web/20260217152253/https://nami-wci.org/about-nami-west-central-indiana/sponsors/"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC5710249": {
+   "archived": "https://web.archive.org/web/20261212000634/https://pmc.ncbi.nlm.nih.gov/articles/PMC5710249"
+  },
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC6998976": {
+   "archived": "https://web.archive.org/web/20260818114651/https://pmc.ncbi.nlm.nih.gov/articles/PMC6998976"
+  },
+  "https://psychnews.psychiatryonline.org/doi/10.1176/appi.pn.2021.10.9": {
+   "archived": "https://web.archive.org/web/20231027030407/https://psychnews.psychiatryonline.org/doi/10.1176/appi.pn.2021.10.9"
+  },
+  "https://rules.incourts.gov/Content/trial/default.htm": {
+   "archived": "https://web.archive.org/web/20261114044657/https://rules.incourts.gov/Content/trial/default.htm"
+  },
+  "https://vera.org/publications/911-analysis": {
+   "archived": "https://web.archive.org/web/20261021000653/https://vera.org/publications/911-analysis"
+  },
+  "https://vera.org/publications/crisis-response-services-for-people-with-mental-illnesses-or-intellectual-and-developmental-disabilities": {
+   "archived": "https://web.archive.org/web/20261206065323/https://vera.org/publications/crisis-response-services-for-people-with-mental-illnesses-or-intellectual-and-developmental-disabilities"
+  },
+  "https://www.ada.gov/": {
+   "archived": "https://web.archive.org/web/20261215190827/https://www.ada.gov/"
+  },
+  "https://www.bazelon.org/wp-content/uploads/2017/03/3-10-09Sampson.pdf": {
+   "archived": "https://web.archive.org/web/20240702180531/https://www.bazelon.org/wp-content/uploads/2017/03/3-10-09Sampson.pdf"
+  },
+  "https://www.beckersbehavioralhealth.com/patient-safety/neuropsychiatric-hospitals-indiana-facilities-have-faced-400-allegations-since-2022-6-notes/": {
+   "archived": "https://web.archive.org/web/20261014043530/https://www.beckersbehavioralhealth.com/patient-safety/neuropsychiatric-hospitals-indiana-facilities-have-faced-400-allegations-since-2022-6-notes/"
+  },
+  "https://www.cms.gov/Regulations-and-Guidance/Guidance/Manuals/downloads/som107ap_v_emerg.pdf": {
+   "archived": "https://web.archive.org/web/20261205132104/https://www.cms.gov/Regulations-and-Guidance/Guidance/Manuals/downloads/som107ap_v_emerg.pdf"
+  },
+  "https://www.cms.gov/medicare/health-safety-standards/certification-compliance/hospitals": {
+   "archived": "https://web.archive.org/web/20261108132525/https://www.cms.gov/medicare/health-safety-standards/certification-compliance/hospitals"
+  },
+  "https://www.govinfo.gov/app/details/USREPORTS-532/USREPORTS-532-67": {
+   "archived": "https://web.archive.org/web/20261002024102/https://www.govinfo.gov/app/details/USREPORTS-532/USREPORTS-532-67"
+  },
+  "https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/access/index.html": {
+   "archived": "https://web.archive.org/web/20260327234142/https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/access/index.html"
+  },
+  "https://www.in.gov/idoi/2614.htm": {
+   "archived": "https://web.archive.org/web/20210718002505/https://www.in.gov/idoi/2614.htm"
+  },
+  "https://www.in.gov/medicaid/providers/clinical-services/substance-use-disorder-treatment": {
+   "archived": "https://web.archive.org/web/20260623055408/https://www.in.gov/medicaid/providers/clinical-services/substance-use-disorder-treatment"
+  },
+  "https://www.lifepointhealth.net/news/2023/02/07/lifepoint-health-acquires-majority-ownership-interest-in-springstone": {
+   "archived": "https://web.archive.org/web/20261216031755/https://www.lifepointhealth.net/news/2023/02/07/lifepoint-health-acquires-majority-ownership-interest-in-springstone"
+  },
+  "https://www.nami.org/research/publications-reports/public-policy-reports/divert-to-what-community-services-that-enhance-diversion/": {
+   "archived": "https://web.archive.org/web/20260307214653/https://www.nami.org/research/publications-reports/public-policy-reports/divert-to-what-community-services-that-enhance-diversion/"
+  },
+  "https://www.namiindiana.org/programs/criminal-justice/cit-1": {
+   "archived": "https://web.archive.org/web/20260716081403/https://www.namiindiana.org/programs/criminal-justice/cit-1"
+  },
+  "https://www.ndrn.org/resource/a-moral-obligation-to-reform-mental-health-care/": {
+   "archived": "https://web.archive.org/web/20260418011411/https://www.ndrn.org/resource/a-moral-obligation-to-reform-mental-health-care/"
+  },
+  "https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr1158.pdf": {
+   "archived": "https://web.archive.org/web/20261009184039/https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr1158.pdf"
+  },
+  "https://www.nytimes.com/2024/09/01/business/acadia-psychiatric-patients-trapped.html": {
+   "archived": "https://web.archive.org/web/20261116184029/https://www.nytimes.com/2024/09/01/business/acadia-psychiatric-patients-trapped.html"
+  },
+  "https://www.nytimes.com/2024/09/09/insider/acadia-healthcare.html": {
+   "archived": "https://web.archive.org/web/20251028073342/https://www.nytimes.com/2024/09/09/insider/acadia-healthcare.html"
+  },
+  "https://www.propublica.org/article/psychiatric-hospitals-emtala-mental-health-profit": {
+   "archived": "https://web.archive.org/web/20260812171007/https://www.propublica.org/article/psychiatric-hospitals-emtala-mental-health-profit"
+  },
+  "https://www.propublica.org/article/psychiatric-hospitals-emtala-violations-mental-health": {
+   "archived": "https://web.archive.org/web/20261107153219/https://www.propublica.org/article/psychiatric-hospitals-emtala-violations-mental-health"
+  },
+  "https://www.purdue.edu/caps/crisis.php": {
+   "archived": "https://web.archive.org/web/20260816223022/https://www.purdue.edu/caps/crisis.php"
+  },
+  "https://www.purdue.edu/preprofessional/Documents/PreHealth%20Volunteer%20Research%20Opps.pdf": {
+   "archived": "https://web.archive.org/web/20251215025513/https://www.purdue.edu/preprofessional/Documents/PreHealth%20Volunteer%20Research%20Opps.pdf"
+  },
+  "https://www.qualitycheck.org/": {
+   "archived": "https://web.archive.org/web/20240429102119/https://www.qualitycheck.org/"
+  },
+  "https://www.sec.gov/Archives/edgar/data/1411494/000119312521016405/d118102dex991.htm": {
+   "archived": "https://web.archive.org/web/20261213054147/https://www.sec.gov/Archives/edgar/data/1411494/000119312521016405/d118102dex991.htm"
+  },
+  "https://www.splcenter.org/sites/default/files/com_special_report_baker_act_costly_and_cruel.pdf": {
+   "archived": "https://web.archive.org/web/20241231222000/https://www.splcenter.org/sites/default/files/com_special_report_baker_act_costly_and_cruel.pdf"
+  },
+  "https://www.sycamorespringshealth.com/about-us/mission-vision-values": {
+   "archived": "https://web.archive.org/web/20260718213928/https://www.sycamorespringshealth.com/about-us/mission-vision-values"
+  },
+  "https://www.sycamorespringshealth.com/about-us/photo-gallery": {
+   "archived": "https://web.archive.org/web/20260718215421/https://www.sycamorespringshealth.com/about-us/photo-gallery"
+  },
+  "https://www.sycamorespringshealth.com/child-adolescent": {
+   "archived": "https://web.archive.org/web/20260718210824/https://www.sycamorespringshealth.com/child-adolescent"
+  },
+  "https://www.sycamorespringshealth.com/mental-health": {
+   "archived": "https://web.archive.org/web/20260718210446/https://www.sycamorespringshealth.com/mental-health"
+  },
+  "https://www.sycamorespringshealth.com/outpatient-treatment": {
+   "archived": "https://web.archive.org/web/20260718211551/https://www.sycamorespringshealth.com/outpatient-treatment"
+  },
+  "https://www.sycamorespringshealth.com/resources/accepted-insurance/#price-list": {
+   "archived": "https://web.archive.org/web/20260718202834/https://www.sycamorespringshealth.com/resources/accepted-insurance/"
+  },
+  "https://www.sycamorespringshealth.com/resources/what-to-expect": {
+   "archived": "https://web.archive.org/web/20260818081604/https://www.sycamorespringshealth.com/resources/what-to-expect"
+  },
+  "https://www.sycamorespringshealth.com/substance-abuse-treatment": {
+   "archived": "https://web.archive.org/web/20260718212229/https://www.sycamorespringshealth.com/substance-abuse-treatment"
+  },
+  "https://www.sycamorespringshealth.com/suicidal-ideation-treatment": {
+   "archived": "https://web.archive.org/web/20260718203320/https://www.sycamorespringshealth.com/suicidal-ideation-treatment"
+  },
+  "https://www.theindianalawyer.com/articles/psychiatric-hospital-committed-medical-negligence-lawsuit-alleges": {
+   "archived": "https://web.archive.org/web/20260519190428/https://www.theindianalawyer.com/articles/psychiatric-hospital-committed-medical-negligence-lawsuit-alleges"
+  },
+  "https://www.wfyi.org/health/2025-09-30/interview-local-investigation-uncovers": {
+   "archived": "https://web.archive.org/web/20260610065608/https://www.wfyi.org/health/2025-09-30/interview-local-investigation-uncovers"
+  },
+  "https://www.wfyi.org/health/2025-11-20/emergency-detention-neuropsychiatric-hospitals-greenwood-indiana": {
+   "archived": "https://web.archive.org/web/20261003071856/https://www.wfyi.org/health/2025-11-20/emergency-detention-neuropsychiatric-hospitals-greenwood-indiana"
+  },
+  "https://www.wfyi.org/health/2026-09-21/indiana-psychiatric-hospital-neuropsychiatric-reform-allegations-continued": {
+   "archived": "https://web.archive.org/web/20261013192314/https://www.wfyi.org/health/2026-09-21/indiana-psychiatric-hospital-neuropsychiatric-reform-allegations-continued"
+  },
+  "https://www.wfyi.org/public-affairs/2026-01-13/indiana-senate-bill-131-psychiatric-ombudsman-indiana-legislation": {
+   "archived": "https://web.archive.org/web/20260923174324/https://www.wfyi.org/public-affairs/2026-01-13/indiana-senate-bill-131-psychiatric-ombudsman-indiana-legislation"
+  },
+  "https://www.wlfi.com/community/alpine-health-clinic-is-closing-its-doors-in-february/article_1c6af96c-74ab-11ec-a2da-0b7b8c0ee77a.html": {
+   "archived": "https://web.archive.org/web/20250824081717/https://www.wlfi.com/community/alpine-health-clinic-is-closing-its-doors-in-february/article_1c6af96c-74ab-11ec-a2da-0b7b8c0ee77a.html"
+  },
+  "https://www.wusf.org/health-news-florida/2020-12-15/about-the-data-committed-children-and-the-baker-act": {
+   "archived": "https://web.archive.org/web/20241009185336/https://www.wusf.org/health-news-florida/2020-12-15/about-the-data-committed-children-and-the-baker-act"
+  },
+  "https://www.zora.uzh.ch/entities/publication/2a3ff7c4-b059-4924-b8aa-0c38f525a4bf": {
+   "archived": "https://web.archive.org/web/20260207024344/https://www.zora.uzh.ch/entities/publication/2a3ff7c4-b059-4924-b8aa-0c38f525a4bf"
+  },
+  "https://www.zora.uzh.ch/entities/publication/e8655cd9-0299-471e-8228-cc222241fd91": {
+   "archived": "https://web.archive.org/web/20260207004752/https://www.zora.uzh.ch/entities/publication/e8655cd9-0299-471e-8228-cc222241fd91"
+  }
+ }
+}

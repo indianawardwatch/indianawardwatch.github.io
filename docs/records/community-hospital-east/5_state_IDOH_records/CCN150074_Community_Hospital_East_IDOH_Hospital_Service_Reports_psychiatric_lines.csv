@@ -1,0 +1,12 @@
+report_page_year,year,ccn,hospital,county,psychiatric_beds,psychiatric_discharges,psychiatric_patient_days,psychiatric_charges,substance_abuse_beds,substance_abuse_discharges,substance_abuse_patient_days,substance_abuse_charges,outpatient_mental_disorder_encounters,ccn_checked,ccn_as_typed_in_report,year_as_typed_in_report,read_by,blank_report,file
+2014,2014,150074,"COMMUNITY HOSPITAL OF INDIANA, INC. - EAST",Marion,103,3817,20556,34811316,0,0,0,0,1986,yes,,,text,,2014_Community_Hospital_East_150074_HSR.pdf
+2015,2015,150074,"COMMUNITY HOSPITAL OF INDIANA, INC. - EAST",Marion,103,4184,22170,41758993,0,0,0,0,1640,yes,,,text,,2015_Community_Hospital_East_150074_HSR.pdf
+2016,2016,150074,"COMMUNITY HOSPITAL OF INDIANA, INC. - EAST",Marion,103,4323,25638,46982085,0,0,0,0,0,yes,,,text,,2016_Community_Hospital_East_150074_HSR.pdf
+2017,2017,150074,COMMUNITY HOSPITAL EAST,Marion,103,5296,29272,56000715,0,0,0,0,0,yes,,,text,,2017_Community_Hospital_East_150074_HSR.pdf
+2018,2018,150074,COMMUNITY HOSPITAL EAST,Marion,103,5862,31690,61885102,0,0,0,0,0,yes,,,text,,2018-Community-Hospital-East-150074-HSR.pdf
+2019,2019,150074,COMMUNITY HOSPITAL EAST,Marion,116,6559,36879,75612731,0,0,0,0,0,yes,,,text,,2019-Community-Hospital-East-150074-HSR.pdf
+2020,2020,150074,COMMUNITY HOSPITAL EAST,Marion,129,6535,35645,75173232,0,0,0,0,0,yes,,,text,,2020-Community-East-150074-HSR.pdf
+2021,2021,150074,,Marion,129,7268,40150,86640193,,,,,0,yes,,,OCR,,2021-Community-East-150074-HSR.pdf
+2022,2022,150074,,Marion,129,6945,38170,91747757,0,0,0,0,0,yes,,,OCR,,2022-Community-East-150074-HSR.pdf
+2023,2023,150074,COMMUNITY HOSPITAL EAST,Marion,129,7090,38121,94619730,0,0,0,0,0,yes,,,text,,2023-COMMUNITY-HOSPITAL-EAST-150074-HSR.pdf
+2024,2024,150074,COMMUNITY HOSPITAL EAST,Marion,129,6940,36621,93812933,0,0,0,0,0,yes,,,text,,2024-Community-Hospital-East-Service-SF49476.pdf

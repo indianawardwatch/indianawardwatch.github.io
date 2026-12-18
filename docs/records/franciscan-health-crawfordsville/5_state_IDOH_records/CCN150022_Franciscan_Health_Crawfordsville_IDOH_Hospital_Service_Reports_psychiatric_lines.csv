@@ -1,0 +1,11 @@
+report_page_year,year,ccn,hospital,county,psychiatric_beds,psychiatric_discharges,psychiatric_patient_days,psychiatric_charges,substance_abuse_beds,substance_abuse_discharges,substance_abuse_patient_days,substance_abuse_charges,outpatient_mental_disorder_encounters,ccn_checked,ccn_as_typed_in_report,year_as_typed_in_report,read_by,blank_report,file
+2014,2014,150022,FRANCISCAN--ST. ELIZABETH HEALTH (CRAWFORDSVILLE),Montgomery,11,145,1709,2813534,0,0,0,0,581,yes,,,text,,2014_Franciscan_St_Elizabeth_Health_Crawfordsville_150022_HSR.pdf
+2015,2015,150022,FRANCISCAN--ST. ELIZABETH HEALTH (CRAWFORDSVILLE),Montgomery,11,151,1742,3040204,0,0,0,0,482,yes,,,text,,2015_Franciscan_St_Elizabeth_Health_Crawfordsville_150022_HSR.pdf
+2016,2016,150022,FRANCISCAN--ST. ELIZABETH HEALTH (CRAWFORDSVILLE),Montgomery,11,142,1955,3599869,0,0,0,0,0,yes,,,text,,2016_Franciscan_Health_Crawfordsville_150022_HSR.pdf
+2018,2018,150022,FRANCISCAN HEALTH CRAWFORDSVILLE,Montgomery,11,163,2286,4768218,0,0,0,0,0,yes,,,text,,2018-Franciscan-Crawfordsville-150022-HSR.pdf
+2019,2019,150022,FRANCISCAN HEALTH CRAWFORDSVILLE,Montgomery,11,157,1952,3904300,0,0,0,0,0,yes,,,text,,2019-Franciscan-Health-Crawfordsville-150022-HSR.pdf
+2020,2020,150022,FRANCISCAN HEALTH CRAWFORDSVILLE,Montgomery,11,118,1315,2910142,0,0,0,0,0,yes,,,text,,2020-Franciscan-Crawfordsville-150022-HSR.pdf
+2021,2021,150022,FRANCISCAN HEALTH CRAWFORDSVILLE,Montgomery,11,104,1631,3953544,0,0,0,0,0,yes,,,text,,2021-Franciscan-Health-Crawfordsville-150022-HSR.pdf
+2022,2022,150022,,Montgomery,1,80,1571,4084600,0,0,0,0,0,yes,,,OCR,,2022-Franciscan-Health-Crawfordsville-150022-HSR.pdf
+2023,2023,150022,FRANCISCAN HEALTH CRAWFORDSVILLE,Montgomery,11,75,1943,5262140,0,0,0,0,0,yes,,,text,,2023-FRANCISCAN-CRAWFORDSVILLE-150022-HSR.pdf
+2024,2024,150022,FRANCISCAN HEALTH CRAWFORDSVILLE,Montgomery,11,107,2084,5916476,0,0,0,0,0,yes,,,text,,2024-Franciscan-Health-Crawfordsville-Service-SF49476.pdf

@@ -1,0 +1,11 @@
+report_page_year,year,ccn,hospital,county,psychiatric_beds,psychiatric_discharges,psychiatric_patient_days,psychiatric_charges,substance_abuse_beds,substance_abuse_discharges,substance_abuse_patient_days,substance_abuse_charges,outpatient_mental_disorder_encounters,ccn_checked,ccn_as_typed_in_report,year_as_typed_in_report,read_by,blank_report,file
+2014,2014,150002,METHODIST HOSPITALS INC. (GARY),Lake,34,946,4572,0,0,0,0,0,0,yes,,,text,,2014_Methodist_Hospitals_150002_HSR.pdf
+2015,2015,150002,METHODIST HOSPITALS INC. (GARY),Lake,36,896,4830,0,0,0,0,0,0,yes,,,text,,2015_Methodist_Hospitals_150002_HSR.pdf
+2016,2016,150002,METHODIST HOSPITALS INC. (GARY),Lake,36,842,7272,8219738,0,0,0,0,0,yes,,,text,,2016_Methodist_Hospitals_150002_HSR.pdf
+2017,2017,150002,METHODIST HOSPITALS INC. (GARY),Lake,36,876,7060,0,0,0,0,0,0,yes,,,text,,2017_Methodist_Hospitals_150002_HSR.pdf
+2018,2018,150002,METHODIST HOSPITAL NORTHLAKE CAMPUS,Lake,36,907,8369,0,0,0,0,0,0,yes,,,text,,2018-Methodist-150002-HSR.pdf
+2019,2019,150002,METHODIST HOSPITAL NORTHLAKE CAMPUS,Lake,36,799,8794,0,0,0,0,0,0,yes,,,text,,2019-Methodist-Hospital-Northlake-Campus-150002-HSR.pdf
+2020,2020,150002,METHODIST HOSPITAL NORTHLAKE CAMPUS,Lake,34,693,7045,9794908,0,0,0,0,0,yes,,,text,,2020-Methodist-Hospital-Northlake-Campus-150002-HSR.pdf
+2021,2021,150002,METHODIST HOSPITAL NORTHLAKE CAMPUS,Lake,34,598,5659,7859797,0,0,0,0,0,yes,,,text,,2021-Methodist-Northlake-150002-HSR.pdf
+2022,2022,150002,,Lake,34,608,5504,15789034,0,0,0,0,0,yes,,,OCR,,2022-METHODIST-150002-HSR.pdf
+2023,2023,150002,,Lake,34,613,5491,15405771,0,0,0,0,,yes,,,OCR,,2023-METHODIST-150002-HSR.pdf

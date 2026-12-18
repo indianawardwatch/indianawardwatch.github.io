@@ -1,0 +1,12 @@
+report_page_year,year,ccn,hospital,county,psychiatric_beds,psychiatric_discharges,psychiatric_patient_days,psychiatric_charges,substance_abuse_beds,substance_abuse_discharges,substance_abuse_patient_days,substance_abuse_charges,outpatient_mental_disorder_encounters,ccn_checked,ccn_as_typed_in_report,year_as_typed_in_report,read_by,blank_report,file
+2014,2014,150100,ST. MARY'S MEDICAL CENTER (EVANSVILLE),Vanderburgh,14,495,2825,4163796,0,0,0,0,2923,yes,,,text,,2014_St_Marys_Medical_Center_Evansville_150100_HSR.pdf
+2015,2015,150100,ST. MARYS MEDICAL CENTER (EVANSVILLE),Vanderburgh,14,497,3460,5349820,0,0,0,0,3156,yes,,,text,,2015_St_Marys_Medical_Center_Evansville_150100_HSR.pdf
+2016,2016,150100,ST. MARYS MEDICAL CENTER (EVANSVILLE),Vanderburgh,14,560,3435,5326464,0,0,0,0,830,yes,,,text,,2016-St-Marys-Medical-Center-Evansville-150100-HSR.pdf
+2017,2017,150100,ST. VINCENT - EVANSVILLE,Vanderburgh,14,622,4345,7083980,0,0,0,0,0,yes,,,text,,2017_St_Vincent_Evansville_150100_HSR.pdf
+2018,2018,150100,ST. VINCENT EVANSVILLE HOSPITAL,Vanderburgh,14,627,3984,6881118,0,0,0,0,0,yes,,,text,,2018-St-Vincent-Evansville-Hospital-150100-HSR.pdf
+2019,2019,150100,ST. VINCENT EVANSVILLE HOSPITAL,Vanderburgh,14,593,4085,7469337,0,0,0,0,0,yes,,,text,,2019-St-Vincent-Evansville-Hospital-150100-HSR.pdf
+2020,2020,150100,ST. VINCENT EVANSVILLE HOSPITAL,Vanderburgh,14,604,3502,6762000,0,0,0,0,0,yes,,,text,,2020-St.-Vincent-Evansville-150100-HSR.pdf
+2021,2021,150100,ST. VINCENT EVANSVILLE HOSPITAL,Vanderburgh,14,529,3651,7131950,0,0,0,0,0,yes,,,text,,2021-St.-Vincent-Evansville-150100-HSR.pdf
+2022,2022,150100,,Vanderburgh,14,474,3250,6825000,0,0,0,0,0,yes,,,OCR,,2022-St.-Vincent-Evansville-150100-HSR.pdf
+2023,2023,150100,,Vanderburgh,20,485,3178,6874014,0,0,0,0,0,yes,,,OCR,,2023-St.-Vincent-Evansville-150100-HSR.pdf
+2024,2024,150100,,Vanderburgh,20,476,4041,9177111,0,0,0,0,,yes,,,OCR,,2024-ST-VINCENT-EVANSVILLE-150100-HSR.pdf

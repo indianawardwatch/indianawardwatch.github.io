@@ -1,0 +1,6 @@
+report_page_year,year,ccn,hospital,county,psychiatric_beds,psychiatric_discharges,psychiatric_patient_days,psychiatric_charges,substance_abuse_beds,substance_abuse_discharges,substance_abuse_patient_days,substance_abuse_charges,outpatient_mental_disorder_encounters,ccn_checked,ccn_as_typed_in_report,year_as_typed_in_report,read_by,blank_report,file
+2014,2014,150006,INDIANA UNIVERSITY HEALTH LA PORTE HOSPITAL,LaPorte,20,20,120,11802,0,0,0,0,1145,yes,,,text,,2014_Indiana_University_Health_LaPorte_Hospital_150006_HSR.pdf
+2017,2017,150006,LAPORTE HOSPITAL (IU),LaPorte,0,0,0,0,0,0,0,0,0,yes,015006,,text,,2017_Indiana_University_Health_Laporte_Hospital_150006_HSR.pdf
+2018,2018,150006,LAPORTE HOSPITAL,LaPorte,0,0,0,0,0,0,0,0,0,yes,015006,,text,,2018-Laporte-Hospital-150006-HSR.pdf
+2022,2022,150006,| 4 PORTE HOSPITAL,La Porte,0,0,0,0,0,0,0,0,0,yes,,,OCR,,2022-NORTHWEST-LAPORTE-150006-HSR.pdf
+2024,2024,150006,LAPORTE HOSPITAL,LaPorte,0,0,0,0,0,0,0,0,0,yes,,,text,,2024-Northwest-Health-LaPorte-Hospital-Service-SF49476.pdf

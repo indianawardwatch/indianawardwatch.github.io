@@ -1,0 +1,248 @@
+{
+ "_how_to_edit": "This one file holds everything on the complaint pages and the complaint section of Resources. 'intro' is the paragraph at the top of each hospital's complaint page. Each entry: category (section heading), applies (all, idoh, dmha, unlicensed = not DMHA-licensed, medicare, TJC, DNV, CARF), name, description, phone, email, url, note (shown in italics). Leave a field as \"\" to hide it (phone and online show a dash when empty). Notes can include links written as [link text](https://...).",
+ "intro": "Below are the complaint forms that apply to this hospital. You are not limited to one complaint; we recommend filing multiple complaints as applicable to your situation. All of the complaint and help forms below are intended for use by the general public.\n\n*Note that internal grievance processes at many private hospitals are handled by risk management teams and serve primarily to protect the hospital from liability. A written internal grievance triggers a requirement for a written response, but this should be used with caution &ndash; an attorney may want you to use specific wording.*\n\n*Strive to be as factual and concise as possible in complaints, and provide any documentation you have. Note dates, times, staff names, and voice-record interactions with staff where possible.*\n\n★*Starred resources are investigative agencies outside the health-regulatory chain. These agencies may not respond to all complaints, but have a track record of producing criminal charges, licensing actions, and fines for both individual practitioners and hospitals, and sometimes billing relief for patients.*",
+ "agencies": [
+  {
+   "id": "records",
+   "category": "Start here",
+   "applies": "all",
+   "name": "Request your medical records",
+   "description": "Request your complete designated record set (DRS) in writing from the hospital as soon as you are discharged. You have a legal right to it under HIPAA. ",
+   "phone": "",
+   "email": "",
+   "url": "",
+   "note": "In practice, expect the hospital to flag many of the most critical records, including nurse notes, names of frontline staff, and incident reports, as 'administrative' records in order to withhold them. Agencies below can independently obtain these records, as well as security footage. You may only be able to obtain these records yourself through discovery."
+  },
+  {
+   "id": "bill",
+   "category": "Start here",
+   "applies": "all",
+   "name": "Request an itemized bill",
+   "description": "Ask the hospital's billing office for a fully itemized bill listing every charge, with dates and billing codes, and check it against your records and insurance statements.",
+   "phone": "",
+   "email": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "id": "court",
+   "category": "Start here",
+   "applies": "all",
+   "name": "Obtain court paperwork",
+   "description": "Emergency detention, temporary commitment, and other mental health court records are kept by the county circuit court. Mental health case files are confidential; the person named in the case, or their attorney or guardian, can request copies from the clerk's office in person or in writing. Bring photo ID and the case number if you have it.",
+   "phone": "",
+   "email": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "id": "e911",
+   "category": "Ongoing abuse",
+   "applies": "all",
+   "name": "911",
+   "description": "Call 911 if someone is in immediate danger or a crime is in progress.",
+   "phone": "911",
+   "email": "",
+   "url": "",
+   "note": ""
+  },
+  {
+   "id": "aps",
+   "category": "Ongoing abuse",
+   "applies": "all",
+   "name": "Adult Protective Services",
+   "description": "For abuse, neglect or exploitation that is ongoing.",
+   "phone": "800-992-6978",
+   "email": "",
+   "url": "https://aps-govcloud.my.site.com/APSOnlineReport/s/",
+   "note": "Indiana law requires anyone who believes an endangered adult is being abused to report either to APS or 911."
+  },
+  {
+   "id": "idr",
+   "category": "Patient advocacy",
+   "applies": "all",
+   "name": "Indiana Disability Rights",
+   "description": "Indiana's federally mandated protection and advocacy agency. Free help with rights violations, abuse and neglect in psychiatric facilities.",
+   "phone": "800-622-4845",
+   "email": "",
+   "url": "https://www.in.gov/idr/for-help-fill-this-out/",
+   "note": "IDR's budget had been slashed repeatedly in recent years. If you are not a current patient, they will likely only refer you to complaint forms."
+  },
+  {
+   "id": "mhombud",
+   "category": "Patient advocacy",
+   "applies": "unlicensed",
+   "name": "Indiana Mental Health Ombudsman (DMHA)",
+   "description": "State-required ombudsman for mental health and addiction treatment (IC 12-27-9), restored in July 2025 under a DMHA contract with InteCare after being vacant since 2022. It focuses on unlicensed facilities; complaints about licensed hospitals are forwarded to FSSA. It can investigate and make recommendations, and refer matters to DMHA or IDR, but has no enforcement power of its own.",
+   "phone": "800-555-6424 (Mental Health Ombudsman); 800-901-1133 (DMHA Consumer Service Line)",
+   "email": "",
+   "url": "https://dmhafileacomplaint.in.gov/DMHAConsumerServiceLine/s/flow/DMHA_DMHA_CSL_Complaint_Public_Complaint_Submission",
+   "note": ""
+  },
+  {
+   "id": "idoh",
+   "category": "Regulatory complaints",
+   "applies": "idoh",
+   "name": "Indiana Department of Health (IDOH)",
+   "description": "Investigates complaints about the hospitals it licenses or certifies, including federal Medicare standards.",
+   "phone": "800-246-8909",
+   "email": "Complaints@health.in.gov",
+   "url": "https://redcap.isdh.in.gov/surveys/?s=DCXFFLMPPE",
+   "note": "IDOH conducts surveys for CMS. For deemed-accredited hospitals, expect your complaint to be forwarded to CMS and dismissed without survey."
+  },
+  {
+   "id": "dmha",
+   "category": "Regulatory complaints",
+   "applies": "dmha",
+   "name": "Indiana Division of Mental Health and Addiction (DMHA)",
+   "description": "Licenses this hospital as a private mental health institution. Takes complaints about services, treatment, rights and policies.",
+   "phone": "800-901-1133",
+   "email": "",
+   "url": "https://dmhafileacomplaint.in.gov/DMHAConsumerServiceLine/s/flow/DMHA_DMHA_CSL_Complaint_Public_Complaint_Submission",
+   "note": "In practice DMHA virtually never revokes psychiatric hospital licenses, but complaints still provide important paper trail and put pressure on DMHA for their own policies."
+  },
+  {
+   "id": "mfcu",
+   "category": "Regulatory complaints",
+   "applies": "all",
+   "name": "★ Indiana Attorney General – Medicaid Fraud Control Unit",
+   "description": "Investigates Medicaid fraud and patient abuse and neglect in facilities that accept Medicaid.",
+   "phone": "",
+   "email": "",
+   "url": "https://www.in.gov/attorneygeneral/about-the-office/medicaid-fraud-and-patient-abuse/",
+   "note": "AG investigations may result in licensing actions, fines, and criminal convictions, but not damages paid to patients."
+  },
+  {
+   "id": "emtala",
+   "category": "CMS complaints",
+   "applies": "medicare",
+   "name": "Emergency care (EMTALA) complaints",
+   "description": "File a complaint if you were turned away, not screened, or transferred improperly when seeking emergency care.",
+   "phone": "",
+   "email": "",
+   "url": "https://www.cms.gov/priorities/your-patient-rights/emergency-room-rights/complaint-form",
+   "note": ""
+  },
+  {
+   "id": "billing",
+   "category": "CMS complaints",
+   "applies": "all",
+   "name": "Medical billing complaints",
+   "description": "Surprise bills and other billing protections under the No Surprises Act.",
+   "phone": "800-985-3059 (No Surprises Help Desk)",
+   "email": "",
+   "url": "https://www.cms.gov/initiatives/your-patient-rights/medical-bill-rights/get-help/submit-complaint",
+   "note": ""
+  },
+  {
+   "id": "qio",
+   "category": "CMS complaints",
+   "applies": "medicare",
+   "name": "Medicare quality and discharge appeals (BFCC-QIO)",
+   "description": "For Medicare patients: quality-of-care complaints and fast appeals of a discharge decision.",
+   "phone": "888-524-9900",
+   "email": "",
+   "url": "https://www.cms.gov/bfcc",
+   "note": ""
+  },
+  {
+   "id": "ada",
+   "category": "Disability rights",
+   "applies": "all",
+   "name": "★ U.S. Department of Justice – ADA complaints",
+   "description": "Disability discrimination under the Americans with Disabilities Act.",
+   "phone": "800-514-0301 (ADA information line)",
+   "email": "",
+   "url": "https://www.ada.gov/file-a-complaint/",
+   "note": "ADA Title III prohibits safety policies and procedures (e.g. strip-search) applied on the basis of disability status rather than individualized risk assessment. Most mental health diagnoses are considered disabilities."
+  },
+  {
+   "id": "tjc",
+   "category": "Accreditation",
+   "applies": "TJC",
+   "name": "The Joint Commission",
+   "description": "Accredits this hospital. Accepts patient safety reports; you can report anonymously.",
+   "phone": "800-994-6610",
+   "email": "",
+   "url": "https://www.jointcommission.org/en-us/contact-us/report-a-patient-safety-event",
+   "note": ""
+  },
+  {
+   "id": "dnv",
+   "category": "Accreditation",
+   "applies": "DNV",
+   "name": "DNV Healthcare",
+   "description": "Accredits this hospital. Confirm the current complaint address on DNV's site.",
+   "phone": "",
+   "email": "",
+   "url": "https://www.dnv.us/supplychain/healthcare/",
+   "note": ""
+  },
+  {
+   "id": "carf",
+   "category": "Accreditation",
+   "applies": "CARF",
+   "name": "CARF International",
+   "description": "Accredits this program.",
+   "phone": "",
+   "email": "",
+   "url": "https://carf.org/",
+   "note": ""
+  },
+  {
+   "id": "agle",
+   "category": "Individual practitioners",
+   "applies": "all",
+   "name": "★ Indiana Attorney General – Licensing Enforcement",
+   "description": "Complaints against an individual licensed clinician (physician, nurse, therapist, EMT, social worker). Requires the person's name; not anonymous.",
+   "phone": "",
+   "email": "",
+   "url": "https://inoag.my.site.com/LE/s/",
+   "note": "You can look up a clinician's license, and any disciplinary history, at the [Indiana Professional Licensing Agency's free Search & Verify](https://mylicense.in.gov/EVerification/Search.aspx)."
+  },
+  {
+   "id": "aclu",
+   "category": "Civil rights",
+   "applies": "all",
+   "name": "ACLU of Indiana",
+   "description": "Takes requests for legal help when constitutional rights or civil liberties have been violated by a government entity, such as through a court-ordered detention. Requests must be in writing; submitting one does not guarantee representation.",
+   "phone": "317-635-4059 (general; legal requests in writing)",
+   "email": "intake@aclu-in.org",
+   "url": "https://www.aclu-in.org/?p=1776",
+   "note": ""
+  },
+  {
+   "id": "ocr",
+   "category": "Civil rights",
+   "applies": "all",
+   "name": "HHS Office for Civil Rights",
+   "description": "Enforces federal civil rights laws at hospitals that take Medicare or Medicaid: discrimination based on disability (Section 504 of the Rehabilitation Act; Section 1557 of the Affordable Care Act), race, color, national origin, age, sex or religion. Also enforces HIPAA, including privacy breaches and being denied access to your own records. Complaints are generally due within 180 days.",
+   "phone": "800-368-1019",
+   "email": "",
+   "url": "https://ocrportal.hhs.gov/ocr/smartscreen/main.jsf",
+   "note": "Expect long delays and no findings."
+  },
+  {
+   "id": "icrc",
+   "category": "Civil rights",
+   "applies": "all",
+   "name": "Indiana Civil Rights Commission",
+   "description": "Discrimination complaints under Indiana law.",
+   "phone": "",
+   "email": "",
+   "url": "https://www.in.gov/icrc/",
+   "note": ""
+  },
+  {
+   "id": "police",
+   "category": "Police (non-emergency)",
+   "applies": "all",
+   "name": "Report a crime to local law enforcement",
+   "description": "To report a past crime such as assault, sexual assault or theft that is not an emergency, contact the sheriff's office for the county the hospital is in, or the police department for the city.",
+   "phone": "",
+   "email": "",
+   "url": "",
+   "note": "Gather as much evidence as possible prior to filing and present a detailed and factual narrative to police."
+  }
+ ]
+}

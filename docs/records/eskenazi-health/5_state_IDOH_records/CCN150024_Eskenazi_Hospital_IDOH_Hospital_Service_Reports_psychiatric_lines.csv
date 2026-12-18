@@ -1,0 +1,10 @@
+report_page_year,year,ccn,hospital,county,psychiatric_beds,psychiatric_discharges,psychiatric_patient_days,psychiatric_charges,substance_abuse_beds,substance_abuse_discharges,substance_abuse_patient_days,substance_abuse_charges,outpatient_mental_disorder_encounters,ccn_checked,ccn_as_typed_in_report,year_as_typed_in_report,read_by,blank_report,file
+2014,2014,150024,ESKENAZI HEALTH CENTERS,Marion,20,777,7230,9660241,0,0,0,0,89235,yes,,,text,,2014_Eskenazi_Health_Centers_150024_HSR.pdf
+2015,2015,150024,ESKENAZI HEALTH CENTERS,Marion,0,0,0,0,0,0,0,0,71635,yes,,,text,,2015-Eskenazi-Health-Centers-150024-HSR.pdf
+2016,2016,150024,ESKENAZI HEALTH CENTERS,Marion,20,879,6924,12152318,0,0,0,0,0,yes,,,text,,2016_Eskenazi_Health_Centers_150024_HSR.pdf
+2018,2018,150024,ESKENAZI HOSPITAL,Marion,20,958,6904,13667536,0,0,0,0,0,yes,,,text,,2018-Eskenazi-Hospital-150024-HSR.pdf
+2020,2020,150024,ESKENAZI HOSPITAL,Marion,30,1135,10024,0,0,0,0,0,0,yes,711501,,text,,2020-Eskenazi-711501-HSR.pdf
+2021,2021,150024,ck ENAZI HOSPITAL,Marion,30,1147,9929,0,0,0,0,0,0,yes,,,OCR,,2021-Eskenazi-711501-HSR.pdf
+2022,2022,150024,ESKENAZI HOSPITAL,Marion,30,1172,10040,0,0,0,0,0,0,yes,711501,,text,,2022-Eskenazi-Hospital-150024-HSR.pdf
+2023,2023,150024,ESKENAZI HOSPITAL,Marion,40,1067,10014,0,0,0,0,0,0,yes,711501,,text,,2023-ESKENAZI-HOSPITAL-150024-HSR.pdf
+2024,2024,150024,ESKENAZI HOSPITAL,Marion,0,0,0,0,0,0,0,0,0,yes,,,text,,2024-Eskenazi-Hospital-Service-SF49476.pdf

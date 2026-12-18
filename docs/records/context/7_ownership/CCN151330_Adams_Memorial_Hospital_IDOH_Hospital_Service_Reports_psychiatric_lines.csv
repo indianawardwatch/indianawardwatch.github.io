@@ -1,0 +1,5 @@
+report_page_year,year,ccn,hospital,county,psychiatric_beds,psychiatric_discharges,psychiatric_patient_days,psychiatric_charges,substance_abuse_beds,substance_abuse_discharges,substance_abuse_patient_days,substance_abuse_charges,outpatient_mental_disorder_encounters,ccn_checked,ccn_as_typed_in_report,year_as_typed_in_report,read_by,blank_report,file
+2018,2018,151330,ADAMS MEMORIAL HOSPITAL,IN,10,245,1110,0,0,0,0,0,0,yes,,,text,,2018-Adams-Memorial-Hospital-151330-HSR.pdf
+2022,2022,151330,ADAMS MEMORIAL HOSPITAL,Adams,0,0,0,0,0,0,0,0,,yes,,,text,,2022-Adams-Memorial-Hospital-151330-HSR.pdf
+2023,2023,151330,41 4g MEMORIAL HOSPITAL,Adams,0,0,0,0,0,0,0,0,,yes,,,OCR,,2023-ADAMS-MEMORIAL-151330-HSR.pdf
+2024,2024,151330,ADAMS MEMORIAL HOSPITAL,Adams,0,0,0,0,0,0,0,0,0,yes,,,text,,Adams-Memorial-Hospital-Service-SF49476-2024.pdf

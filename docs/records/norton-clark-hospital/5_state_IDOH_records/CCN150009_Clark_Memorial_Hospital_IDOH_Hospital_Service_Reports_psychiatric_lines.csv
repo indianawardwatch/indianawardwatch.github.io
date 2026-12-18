@@ -1,0 +1,4 @@
+report_page_year,year,ccn,hospital,county,psychiatric_beds,psychiatric_discharges,psychiatric_patient_days,psychiatric_charges,substance_abuse_beds,substance_abuse_discharges,substance_abuse_patient_days,substance_abuse_charges,outpatient_mental_disorder_encounters,ccn_checked,ccn_as_typed_in_report,year_as_typed_in_report,read_by,blank_report,file
+2014,2014,150009,CLARK MEMORIAL HOSPITAL,Clark,20,256,2678,1546975,0,0,0,0,1157,yes,,,text,,2014_Clark_Memorial_Hospital_150009_HSR.pdf
+2022,2022,150009,CLARK MEMORIAL HOSPITAL,Clark,0,1339,7013,23368390,0,0,0,0,0,yes,,,text,,2022-Clark-Memorial-Hospital-150009-HSR.pdf
+2023,2023,150009,CLARK MEMORIAL HOSPITAL,Clark,0,1295,7663,27550773,0,0,0,0,0,yes,,,text,,2023-Clark-Memorial-Hospital-150009-HSR.pdf

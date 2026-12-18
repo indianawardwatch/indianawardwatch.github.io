@@ -1,0 +1,12 @@
+report_page_year,year,ccn,hospital,county,psychiatric_beds,psychiatric_discharges,psychiatric_patient_days,psychiatric_charges,substance_abuse_beds,substance_abuse_discharges,substance_abuse_patient_days,substance_abuse_charges,outpatient_mental_disorder_encounters,ccn_checked,ccn_as_typed_in_report,year_as_typed_in_report,read_by,blank_report,file
+2014,2014,150084,ST. VINCENT HOSPITAL & HEALTH SERVICES (INDIANAPOLIS),Marion,61,3112,15489,27440262,0,0,0,0,6274,yes,,,text,,2014_St_Vincent_Hospital_and_Health_Services_Indianapolis_150084_HSR.pdf
+2015,2015,150084,ST. VINCENT HOSPITAL & HEALTH SERVICES (INDIANAPOLIS),Marion,61,3138,15557,27459823,0,0,0,0,6530,yes,,,text,,2015_St_Vincent_Hospital_and_Health_Services_Indianapolis_150084_HSR.pdf
+2016,2016,150084,ST. VINCENT HOSPITAL & HEALTH SERVICES (INDIANAPOLIS),Marion,57,3213,16185,33349874,0,0,0,0,1487,yes,,,text,,2016-St-Vincent-Hospital-and-Health-Services-Indianapolis-150084-HSR.pdf
+2017,2017,150084,ST. VINCENT HOSPITAL & HEALTH SERVICES (INDIANAPOLIS),Marion,57,2595,15322,33293390,0,0,0,0,0,yes,,,text,,2017_St_Vincent_Hospital_and_Health_Services_Indianapolis_150084_HSR.pdf
+2018,2018,150084,ST VINCENT HOSPITAL & HEALTH SERVICES (INDIANAPOLIS),Marion,57,2505,14924,34594936,0,0,0,0,0,yes,,,text,,2018-St-Vincent-Hospital-and-Health-Services-Indianapolis-150084-HSR.pdf
+2019,2019,150084,ST VINCENT HOSPITAL & HEALTH SERVICES (INDIANAPOLIS),Marion,57,2733,16037,39417006,0,0,0,0,0,yes,,,text,,2019-St-Vincent-Hospital-and-Health-Services-150084-HSR.pdf
+2020,2020,150084,ST VINCENT HOSPITAL & HEALTH SERVICES (INDIANAPOLIS),Marion,11,627,2771,7462067,0,0,0,0,0,yes,,,text,,2020-St.-Vincent-Hopsital-150084-HSR.pdf
+2021,2021,150084,ST VINCENT HOSPITAL & HEALTH SERVICES (INDIANAPOLIS),Marian,11,628,2806,8039979,0,0,0,0,0,yes,,,text,,2021-St.-Vincent-Hospital-150084-HSR.pdf
+2022,2022,150084,,Marion,11,512,2906,8858705,0,0,0,0,0,yes,,,OCR,,2022-St.-Vincent-150084-HSR.pdf
+2023,2023,150084,,Marion,11,427,2820,9121760,0,0,0,0,0,yes,,,OCR,,2023-St.-Vincent-Hospital-150084-HSR.pdf
+2024,2024,150084,ST VINCENT HOSPITAL & HEALTH SERVICES (INDIANAPOLIS),Marion,11,506,2854,0,0,0,0,0,0,yes,,,OCR,,2024-ST-VINCENT-HOSPITAL-150084-HSR.pdf

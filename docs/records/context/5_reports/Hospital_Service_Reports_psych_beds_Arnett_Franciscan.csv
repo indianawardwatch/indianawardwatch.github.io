@@ -1,0 +1,9 @@
+Hospital,CCN,Year,Psych_setup_beds,Psych_discharges,Psych_patient_days,Substance_abuse_discharges,Total_ED_visits,Source
+IU Health Arnett,150173,2017,0,0,0,150,44687,IDOH Hospital Service Report (HSR)
+IU Health Arnett,150173,2018,0,0,0,203,43248,IDOH Hospital Service Report (HSR)
+IU Health Arnett,150173,2019,0,0,0,166,44441,IDOH Hospital Service Report (HSR)
+IU Health Arnett,150173,2020,0,0,0,192,40164,IDOH Hospital Service Report (HSR)
+IU Health Arnett,150173,2023,0,0,0,226,51234,IDOH Hospital Service Report (HSR)
+Franciscan Health Lafayette,150109,2018,14,248,1507,0,51253,IDOH Hospital Service Report (HSR)
+Franciscan Health Lafayette,150109,2019,0,0,0,0,50102,IDOH Hospital Service Report (HSR)
+Franciscan Health Lafayette,150109,2023,0,0,0,0,43824,IDOH Hospital Service Report (HSR)

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="description" content="Search the full text of public records on Indiana psychiatric hospitals: inspection reports, court filings, laws, and more.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Search records – Indiana Ward Watch</title>
+<link rel="icon" href="assets/logo.svg">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="pagefind/pagefind-ui.css">
+</head>
+<body>
+<header><div class="hwrap">
+  <a href="index.html"><img src="assets/logo.svg" alt="Indiana Ward Watch logo"></a>
+  <div class="brand">Indiana Ward Watch</div>
+  <nav><a href="index.html">Facilities</a><a href="facility.html?id=context">Statewide</a><a href="search.html">Search</a><a href="resources.html">Resources</a><a href="about.html">About</a></nav>
+</div></header>
+<main>
+<h1>Search records</h1>
+<p class="meta">Searches the text of every document on this site: inspection reports, court filings, laws and case law, reports, and review screenshots. Scanned documents were converted to text automatically, so some words may be misread. Results link to the page where the match appears.</p>
+<div id="search"></div>
+<noscript><p>Search needs JavaScript.</p></noscript>
+</main>
+<footer>Original content &copy; Indiana Ward Watch, <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener" target="_blank">CC BY 4.0</a> &middot; Code MIT &middot; <a href="about.html">About &amp; corrections</a> &middot; Last updated December 18, 2026</footer>
+<script src="pagefind/pagefind-ui.js"></script>
+<script>
+window.addEventListener('DOMContentLoaded', () => {
+  const ui = new PagefindUI({ element: '#search', showSubResults: false, showImages: false, resetStyles: false,
+    pageSize: 10, excerptLength: 30, translations: { placeholder: 'Search all records (e.g. restraint, strip search, Sycamore)' } });
+  const params = new URLSearchParams(location.search);
+  const q = params.get('q'), fac = params.get('facility');
+  if (fac) ui.triggerFilters({ facility: [fac] });
+  if (q) ui.triggerSearch(q);
+});
+</script>
+</body>
+</html>

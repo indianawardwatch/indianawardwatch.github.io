@@ -1,0 +1,21 @@
+{
+ "_how_to_edit": "Each Resources page is a markdown file in the static folder (next to this file). To add a page: write <slug>.md in static/, then add an entry below with the same slug. Pages are listed on the Resources page in this order. Write {{complaints}} on its own line in a page to insert the complaint agency profiles from agencies.json. Set \"pdf\": true to show a Download PDF link, then run: python3 make_pdfs.py (saves static/<slug>.pdf). An entry with \"href\" links straight to that page instead of a markdown file (used for the hold length calculator).",
+ "pages": [
+  {
+   "slug": "complaints-legal-help-advocacy",
+   "title": "Complaints, legal help, and advocacy",
+   "description": "For patients and their loved ones: What to do after a hospitalization; records, complaint agencies, legal help, news tip lines, and advocacy organizations."
+  },
+  {
+   "slug": "crisis-response-safety-protocol",
+   "title": "Crisis Response Safety Tips",
+   "description": "For patients and their loved ones: What to do before/during a hospitalization; generalized example of a safety plan from former patients. *Note: not legal or medical advice, and may not be appropriate for your particular situation.*"
+  },
+  {
+   "slug": "hold-calculator",
+   "title": "Hold length calculator",
+   "description": "Check the dates of an Indiana emergency detention against the 48-hour, 72-hour, and 14-day limits in Indiana Code 12-26-5-1. Runs in your browser; nothing is sent or saved.",
+   "href": "hold-calculator.html"
+  }
+ ]
+}

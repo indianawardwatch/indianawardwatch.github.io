@@ -1,0 +1,11 @@
+report_page_year,year,ccn,hospital,county,psychiatric_beds,psychiatric_discharges,psychiatric_patient_days,psychiatric_charges,substance_abuse_beds,substance_abuse_discharges,substance_abuse_patient_days,substance_abuse_charges,outpatient_mental_disorder_encounters,ccn_checked,ccn_as_typed_in_report,year_as_typed_in_report,read_by,blank_report,file
+2014,2014,150058,MEMORIAL HOSPITAL OF SOUTH BEND,St Joseph,88,3092,21589,20833355,0,0,0,0,3587,yes,,,text,,2014_Memorial_Hospital_of_South_Bend_150058_HSR.pdf
+2015,2015,150058,MEMORIAL HOSPITAL OF SOUTH BEND,St Joseph,88,3135,22176,21621610,0,0,0,0,2740,yes,,,text,,2015_Memorial_Hospital_of_South_Bend_150058_HSR.pdf
+2016,2016,150058,MEMORIAL HOSPITAL OF SOUTH BEND,St. Joseph,88,3017,18662,18755310,0,0,0,0,0,yes,,,text,,2016_Memorial_Hospital_of_South_Bend_150058_HSR.pdf
+2017,2017,150058,MEMORIAL HOSPITAL OF SOUTH BEND,St. Joseph,88,3080,18427,21190905,0,0,0,0,0,yes,,,text,,2017_Memorial_Hospital_of_South_Bend_150058_HSR.pdf
+2018,2018,150058,MEMORIAL HOSPITAL OF SOUTH BEND,St. Joseph,64,2550,15789,18709965,0,0,0,0,0,yes,,,text,,2018-Memorial-South-Bend-150058-HSR.pdf
+2019,2019,150058,MEMORIAL HOSPITAL OF SOUTH BEND,St. Joseph,63,2383,15393,18779460,0,0,0,0,0,yes,,,text,,2019-Memorial-Hospital-of-South-Bend-150058-HSR.pdf
+2020,2020,150058,MEMORIAL HOSPITAL OF SOUTH BEND,St. Joseph,50,2052,12799,16126500,0,0,0,0,0,yes,,,text,,2020-Memorial-Hospital-of-South-Bend-150058-HSR.pdf
+2021,2021,150058,MEMORIAL HOSPITAL OF SOUTH BEND,St Joseph,50,1813,11974,15446340,0,0,0,0,0,yes,,,text,,2021-Memorial-Hospital-South-Bend-150058-HSR.pdf
+2022,2022,150058,,St. Joseph,50,1850,12042,27034290,0,0,0,0,0,yes,,,OCR,,2022-Memorial-Hospital-South-Bend-150058-HSR.pdf
+2023,2023,150058,,St. Joseph,50,1605,9977,24144340,0,0,0,0,,yes,,,OCR,,2023-MEMORIAL-HOSPITAL-SOUTH-BEND-150058-HSR.pdf

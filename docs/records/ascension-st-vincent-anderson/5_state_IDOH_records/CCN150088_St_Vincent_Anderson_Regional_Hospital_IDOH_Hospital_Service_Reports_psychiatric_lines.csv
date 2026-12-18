@@ -1,0 +1,12 @@
+report_page_year,year,ccn,hospital,county,psychiatric_beds,psychiatric_discharges,psychiatric_patient_days,psychiatric_charges,substance_abuse_beds,substance_abuse_discharges,substance_abuse_patient_days,substance_abuse_charges,outpatient_mental_disorder_encounters,ccn_checked,ccn_as_typed_in_report,year_as_typed_in_report,read_by,blank_report,file
+2014,2014,150088,"ST. VINCENT ANDERSON REGIONAL HOSPITAL, INC.",Madison,17,1034,4548,8312,0,0,0,0,14040,yes,,,text,,2014_St_Vincent_Anderson_Regional_Hospital_150088_HSR.pdf
+2015,2015,150088,"ST. VINCENT ANDERSON REGIONAL HOSPITAL, INC.",Madison,19,1053,4520,10314787,0,0,0,0,12731,yes,,,text,,2015_St_Vincent_Anderson_Regional_Hospital_150088_HSR.pdf
+2016,2016,150088,"ST. VINCENT ANDERSON REGIONAL HOSPITAL, INC.",Madison,19,1110,4668,11190204,0,0,0,0,3323,yes,,,text,,2016-St-Vincent-Anderson-Regional-Hospital-150088-HSR.pdf
+2017,2017,150088,"ST. VINCENT ANDERSON REGIONAL HOSPITAL, INC.",Madison,19,1239,5402,13259161,0,0,0,0,0,yes,,,text,,2017_St_Vincent_Anderson_Regional_Hospital_150088_HSR.pdf
+2018,2018,150088,ST. VINCENT ANDERSON REGIONAL HOSPITAL,Madison,19,1077,7534,11436118,0,0,0,0,0,yes,,,text,,2018-St-Vincent-Anderson-Regional-Hospital-150088-HSR.pdf
+2019,2019,150088,ST. VINCENT ANDERSON REGIONAL HOSPITAL,Madison,19,1144,7934,13115592,0,0,0,0,0,yes,,,text,,2019-St-Vincent-Anderson-Regional-Hospital-150088-HSR.pdf
+2020,2020,150088,ST. VINCENT ANDERSON REGIONAL HOSPITAL,Madison,19,1144,7711,13772072,0,0,0,0,0,yes,,,text,,2020-St.-Vincent-Anderson-150088-HSR.pdf
+2021,2021,150088,ST. VINCENT ANDERSON REGIONAL HOSPITAL,Madison,19,1061,7830,14757500,0,0,0,0,0,yes,,,text,,2021-St.-Vincent-Anderson-150088-HSR.pdf
+2022,2022,150088,,Madison,20,989,7127,14539019,0,0,0,0,0,yes,,,OCR,,2022-St.-Vincent-Anderson-150088-HSR.pdf
+2023,2023,150088,ST. VINCENT ANDERSON REGIONAL HOSPITAL,Madison,39,1125,6627,14653416,0,0,0,0,0,yes,,,text,,2023-St.-Vincent-Anderson-150088-HSR.pdf
+2024,2024,150088,,Madison,39,1153,6566,14774136,0,0,0,0,0,yes,,,OCR,,2024-ST-VINCENT-ANDERSON-150088-HSR.pdf

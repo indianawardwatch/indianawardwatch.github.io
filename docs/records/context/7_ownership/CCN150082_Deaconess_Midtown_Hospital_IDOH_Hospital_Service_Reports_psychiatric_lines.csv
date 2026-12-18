@@ -1,0 +1,12 @@
+report_page_year,year,ccn,hospital,county,psychiatric_beds,psychiatric_discharges,psychiatric_patient_days,psychiatric_charges,substance_abuse_beds,substance_abuse_discharges,substance_abuse_patient_days,substance_abuse_charges,outpatient_mental_disorder_encounters,ccn_checked,ccn_as_typed_in_report,year_as_typed_in_report,read_by,blank_report,file
+2014,2014,150082,"DEACONESS HOSPITAL, INC.",Vanderburgh,16,564,4011,8451137,0,0,0,0,10152,yes,,,text,,2014_Deaconess_Hospital_150082_HSR.pdf
+2015,2015,150082,"DEACONESS HOSPITAL, INC.",Vanderburgh,16,624,3477,7698896,0,0,0,0,10128,yes,,,text,,2015_Deaconess_Hospital_150082_HSR.pdf
+2016,2016,150082,DEACONESS MIDTOWN HOSPITAL,Vanderburgh,16,556,3821,8458968,0,0,0,0,0,yes,,,text,,2016-Deaconess-Hospital-150082-HSR.pdf
+2017,2017,150082,DEACONESS MIDTOWN HOSPITAL,Vanderburgh,16,521,3528,8035969,0,0,0,0,0,yes,,,text,,2017-Deaconess-Hospital-150082-HSR.pdf
+2018,2018,150082,DEACONESS MIDTOWN HOSPITAL,Vanderburgh,16,422,3374,8000357,0,0,0,0,0,yes,,,text,,2018-Deaconess-Hospital-150082-HSR.pdf
+2019,2019,150082,DEACONESS MIDTOWN HOSPITAL,Vanderburgh,16,405,3518,8668860,0,0,0,0,0,yes,,,text,,2019-Deaconess-Hospital-150082-HSR.pdf
+2020,2020,150082,DEACONESS MIDTOWN HOSPITAL,Vanderburgh,0,295,1635,3953039,0,0,0,0,0,yes,,,text,,2020-Deaconess-Hospital-150082-HSR.pdf
+2021,2021,150082,DEACONESS MIDTOWN HOSPITAL,Vanderburgh,0,0,0,0,0,0,0,0,0,yes,,,text,,2021-Deaconess-Hospital-150082-HSR.pdf
+2022,2022,150082,DEACONESS MIDTOWN HOSPITAL,Vanderburgh,0,0,0,0,0,0,0,0,0,yes,,,text,,2022-Deaconess-Hospital-150082-HSR.pdf
+2023,2023,150082,DEACONESS MIDTOWN HOSPITAL,Vanderburgh,0,0,0,0,0,0,0,0,0,yes,,,text,,2023-Deaconess-Midtown-Hospital-150082-HSR.pdf
+2024,2024,150082,,Vanderburgh,0,0,0,0,0,0,0,0,0,yes,,,OCR,,2024-Deaconess-Midtown-Hospital-Service-SF49476.pdf

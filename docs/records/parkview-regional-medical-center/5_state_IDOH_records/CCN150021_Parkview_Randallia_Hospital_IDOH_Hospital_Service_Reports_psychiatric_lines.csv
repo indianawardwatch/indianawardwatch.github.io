@@ -1,0 +1,12 @@
+report_page_year,year,ccn,hospital,county,psychiatric_beds,psychiatric_discharges,psychiatric_patient_days,psychiatric_charges,substance_abuse_beds,substance_abuse_discharges,substance_abuse_patient_days,substance_abuse_charges,outpatient_mental_disorder_encounters,ccn_checked,ccn_as_typed_in_report,year_as_typed_in_report,read_by,blank_report,file
+2014,2014,150021,PARKVIEW HOSPITAL,ALLEN,123,4922,26925,336256250,0,0,0,0,5860,yes,,,text,,2014_Parkview_Hospital_Fort_Wayne_150021_HSR.pdf
+2015,2015,150021,PARKVIEW HOSPITAL,Allen,123,5295,27684,36542880,0,0,0,0,4298,yes,,,text,,2015_Parkview_Hospital_Fort_Wayne_150021_HSR.pdf
+2016,2016,150021,PARKVIEW HOSPITAL,Allen,123,5333,26294,36809760,0,0,0,0,0,yes,,,text,,2016_Parkview_Hospital_150021_HSR.pdf
+2017,2017,150021,PARKVIEW RANDALLIA HOSPITAL,Allen,123,5287,25880,37677584,0,0,0,0,0,yes,,,text,,2017_Parkview_Randallia_Hospital_150021_HSR.pdf
+2018,2018,150021,PARKVIEW RANDALLIA HOSPITAL,Allen,123,5240,26825,40237192,0,0,0,0,0,yes,,,text,,2018-Parkview-Randallia-Hospital-150021-HSR.pdf
+2019,2019,150021,PARKVIEW RANDALLIA HOSPITAL,Allen,123,5114,25952,40870425,0,0,0,0,0,yes,,,text,,2019-Parkview-Regional-Medical-Center-150021-HSR.pdf
+2020,2020,150021,PARKVIEW RANDALLIA HOSPITAL,Allen,109,4419,25583,42302353,0,0,0,0,0,yes,,,text,,2020-Parkview-Randallia-150021-HSR.pdf
+2021,2021,150021,PARKVIEW RANDALLIA HOSPITAL,Allen,109,5383,30017,58787028,0,0,0,0,0,yes,,,text,,2021-Parkview-Randallia-150021-HSR.pdf
+2022,2022,150021,b RK VIEW RANDALLIA HOSPITAL,Allen,108,5769,30573,66770074,0,0,0,0,0,yes,,,OCR,,2022-Parkview-Regional-Medical-Center-150021-HSR.pdf
+2023,2023,150021,PARKVIEW RANDALLIA HOSPITAL,Allen,108,5236,24425,59621435,0,0,0,0,0,yes,,,text,,2023-PARKVIEW-RANDALLIA-150021-HSR.pdf
+2024,2024,150021,PARKVIEW RANDALLIA HOSPITAL,Allen,89,4698,22930,59358126,0,0,0,0,0,yes,,,text,,2024-Parkview-Hospital-Randallia-Service-SF49476.pdf

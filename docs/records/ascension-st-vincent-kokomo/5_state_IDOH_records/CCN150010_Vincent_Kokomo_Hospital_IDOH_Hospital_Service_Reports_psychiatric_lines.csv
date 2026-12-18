@@ -1,0 +1,11 @@
+report_page_year,year,ccn,hospital,county,psychiatric_beds,psychiatric_discharges,psychiatric_patient_days,psychiatric_charges,substance_abuse_beds,substance_abuse_discharges,substance_abuse_patient_days,substance_abuse_charges,outpatient_mental_disorder_encounters,ccn_checked,ccn_as_typed_in_report,year_as_typed_in_report,read_by,blank_report,file
+2014,2014,150010,ST. JOSEPH HOSPITAL & HEALTH CENTER,Howard,8,327,1261,1607789,8,398,1518,1720315,20802,yes,,,text,,2014_St_Joseph_Hospital_and_Health_Center_Kokomo_150010_HSR.pdf
+2015,2015,150010,ST. JOSEPH HOSPITAL & HEALTH CENTER,Howard,8,327,1261,1607789,8,398,1518,1720315,18894,yes,,,text,,2015_St_Joseph_Hospital_and_Health_Center_Kokomo_150010_HSR.pdf
+2017,2017,150010,ST. JOSEPH HOSPITAL & HEALTH CENTER,Howard,8,330,1040,4007384,8,575,1677,2353486,0,yes,,,text,,2017_St_Joseph_Hospital_and_Health_Center_150010_HSR.pdf
+2018,2018,150010,ST. VINCENT KOKOMO HOSPITAL,Howard,8,282,887,1503938,8,335,1069,1590559,0,yes,,,text,,2018-St-Vincent-Kokomo-Hospital-150010-HSR.pdf
+2019,2019,150010,ST. VINCENT KOKOMO HOSPITAL,Howard,8,313,1086,1952890,8,178,541,847183,0,yes,,,text,,2019-St-Vincent-Kokomo-Hospital-150010-HSR.pdf
+2020,2020,150010,ST. VINCENT KOKOMO HOSPITAL,Howard,8,254,881,1658263,8,152,465,773732,0,yes,,,text,,2020-St.-Vincent-Kokomo-150010-HSR.pdf
+2021,2021,150010,ST. VINCENT KOKOMO HOSPITAL,Howard,8,197,559,1121216,8,175,447,790920,0,yes,,,text,,2021-St.-Vincent-Kokomo-150010-HSR.pdf
+2022,2022,150010,o7 VviNCENT KOKOMO HOSPITAL,Howard,8,176,617,1341310,8,156,470,861248,0,yes,,,OCR,,2022-St.-Vincent-Kokomo-150010-HSR.pdf
+2023,2023,150010,,Howard,9,232,1041,2398345,9,123,426,859854,0,yes,,,OCR,,2023-St.-Vincent-Kokomo-150010-HSR.pdf
+2024,2024,150010,¢+ VINCENT KOKOMO HOSPITAL,Howard,9,278,1019,2493332,9,123,379,810879,0,yes,,,OCR,,2024-ST-VINCENT-KOKOMO-150010-HSR.pdf

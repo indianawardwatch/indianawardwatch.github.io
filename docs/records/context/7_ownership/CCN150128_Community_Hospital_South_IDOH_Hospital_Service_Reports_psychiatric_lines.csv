@@ -1,0 +1,12 @@
+report_page_year,year,ccn,hospital,county,psychiatric_beds,psychiatric_discharges,psychiatric_patient_days,psychiatric_charges,substance_abuse_beds,substance_abuse_discharges,substance_abuse_patient_days,substance_abuse_charges,outpatient_mental_disorder_encounters,ccn_checked,ccn_as_typed_in_report,year_as_typed_in_report,read_by,blank_report,file
+2014,2014,150128,COMMUNITY HOSPITAL SOUTH,Marion,4,130,232,448002,0,0,0,0,1357,yes,,,text,,2014_Community_Hospital_South_150128_HSR.pdf
+2015,2015,150128,COMMUNITY HOSPITAL SOUTH,Marion,0,0,0,0,0,0,0,0,1261,yes,,,text,,2015_Community_Hospital_South_150128_HSR.pdf
+2016,2016,150128,COMMUNITY HOSPITAL SOUTH,Marion,0,0,0,0,0,0,0,0,0,yes,,,text,,2016_Community_Hospital_South_150128_HSR.pdf
+2017,2017,150128,COMMUNITY HOSPITAL SOUTH,Marion,0,0,0,0,0,0,0,0,0,yes,,,text,,2017_Community_Hospital_South_150128_HSR.pdf
+2018,2018,150128,COMMUNITY HOSPITAL SOUTH,Marion,0,0,0,0,0,0,0,0,0,yes,,,text,,2018-Community-Hospital-South-150128-HSR.pdf
+2019,2019,150128,COMMUNITY HOSPITAL SOUTH,Marion,0,0,0,0,0,0,0,0,0,yes,,,text,,2019-Community-Hospital-South-150128-HSR.pdf
+2020,2020,150128,COMMUNITY HOSPITAL SOUTH,Marion,0,0,0,0,0,0,0,0,0,yes,,,text,,2020-Community-South-150128-HSR.pdf
+2021,2021,150128,,Marion,0,0,0,0,,,,,0,yes,,,OCR,,2021-Community-South-150128-HSR.pdf
+2022,2022,150128,,Marion,0,0,0,0,0,0,0,0,0,yes,,,OCR,,2022-Community-South-150128-HSR.pdf
+2023,2023,150128,COMMUNITY HOSPITAL SOUTH,Marion,0,0,0,0,0,0,0,0,0,yes,,,text,,2023-COMMUNITY-HOSPITAL-SOUTH-150128-HSR.pdf
+2024,2024,150128,COMMUNITY HOSPITAL SOUTH,Marion,0,0,0,0,0,0,0,0,0,yes,,,text,,2024-Community-Hospital-South-Service-SF49476.pdf

@@ -1,0 +1,5 @@
+Deaths,Counties,N_counties,r,r2,Slope_deaths_per_100k_per_100_more_filings_per_100k,Slope_lo95,Slope_hi95,p
+Suicide,all shown,19,0.164,0.027,0.24,-0.51,1.0,0.503
+Suicide,excluding Vigo,18,-0.066,0.004,-0.14,-1.26,0.98,0.796
+Drug overdose,all shown,27,0.152,0.023,0.94,-1.59,3.47,0.45
+Drug overdose,excluding Vigo,26,0.333,0.111,2.7,-0.52,5.91,0.096

@@ -1,0 +1,823 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Hospital Directory by City</title>
+    <style>
+        body {
+            font-family: Verdana;
+            font-size: 12px;
+            margin: 20px;
+            width: 98%;
+            background-color: #f9f9f9;
+            color: #333;
+        }
+
+        h1, h2 {
+            color: #0056b3;
+        }
+
+        h1 {
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            font-size: 16px;
+            margin-top: 10px;
+        }
+
+        .basic-info-sub {
+            font-size: 14px;
+            color: #0056b3;
+            padding: 0px 10px 0px 0px;
+            border-radius: 5px;
+        }
+
+        .report-header {
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .report-header-line {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+            .report-header-line img {
+                max-height: 60px;
+                width: auto;
+            }
+
+            .report-header-line h1 {
+                margin: 0;
+                font-size: 22px;
+                color: #0056b3;
+            }
+
+        .section {
+            margin-bottom: 25px;
+        }
+
+        .section-title {
+            background-color: #1b5663;
+            color: white;
+            font-weight: bold;
+            font-size: 14px;
+            padding: 10px;
+            text-align: center;
+            text-transform: uppercase;            
+        }
+
+
+        table {
+            width: 98%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+        }
+
+        th {
+            /* background-color: #1b5663;
+            color: white; */
+            text-align: center;
+            padding: 10px;
+            font-size: 14px;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        td {
+            border: 1px solid #ccc;
+            padding: 10px;
+            vertical-align: top;
+        }
+
+        .label {
+            color: black;
+            font-weight: bold;
+            min-width: 200px;
+        }
+
+        .footer {
+            margin-top: 30px;
+            font-size: 11px;
+            text-align: center;
+            color: #0056b3;
+        }
+
+            .footer a {
+                color: #0056b3;
+                text- decoration: underline;
+            }
+
+        a {
+            color: #0056b3;
+            text-decoration: none;
+        }
+
+        .section-table {
+            /* width: 98%; */
+            border-collapse: collapse;
+            border: 1px solid #ccc;
+            margin-top: 20px;
+        }
+
+            .section-table th {
+               /*  background-color: #1b5663;
+                color: white; */
+                text-align: center;
+                font-weight: bold;
+                padding: 10px;
+            }
+
+            .section-table td {
+                border: 1px solid #ccc;
+                padding: 10px;
+                vertical-align: middle;
+            }
+
+        .asc-links {
+            background-color: #f9f9f9;
+            border: 1px solid #ddd;
+            padding: 1em;
+            margin-top: 2em;
+            font-family: Arial, sans-serif;
+        }
+
+            .asc-links h3 {
+                margin-top: 0;
+                font-size: 1.2em;
+                color: #333;
+            }
+
+            .asc-links ul {
+                list-style: none;
+                padding-left: 0;
+            }
+
+            .asc-links li {
+                margin-bottom: 0.5em;
+            }
+
+            .asc-links a {
+                color: #005fa3;
+                text-decoration: none;
+            }
+
+           .asc-links a:hover {
+                 text-decoration: underline;
+           }
+
+        .light-bordered-item {
+            border: 1px solid #ddd;
+            padding: 8px;
+            margin-bottom: 6px;
+            border-radius: 4px;
+        }
+
+        .county-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 0.75rem;
+            margin-top: 0.5rem;
+        }
+
+        .county-item {
+            display: flex;
+            align-items: center;
+            padding: 0.4rem 0.6rem;
+            font-weight: 500;
+        }
+
+        .county-arrow {
+            margin-right: 0.5rem;            
+            font-weight: bold;
+            font-size: 1rem;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="report-header">
+
+        <div class="report-header-line">
+            <img src="https://www.in.gov/health/images/20_ISDH-logo_Shield-4-color.png" alt="Indiana Department of Health Logo" />
+            <h1>Indiana Department of Health</h1>            
+        </div>
+        <hr style="border: 1px solid #ccc; margin-top: 10px;" />
+
+        <h2 style="text-align: center;">Indiana Department of Health</h2>
+        <h2 style="text-align: center;">CONSUMER REPORT</h2>
+            <h3 style="text-align: center;">HOSPITAL (HOS) CONSUMER REPORT</h3>
+        <p><span class="label">Posted to the Web on:</span> <span class="value">12/3/2026</span></p>
+    </div>
+
+    
+
+<div class="section-title">
+    HOSPITAL INFORMATION
+</div>
+<table>
+
+    <tr>
+        <td class="label">Name and address of licensed HHA</td>
+        <td>METHODIST HOSPITALS INC<br>600 RICHARD GORDON HATCHER BOULEVARD </td>
+    </tr>
+    <tr>
+        <td class="label">Name of administrator</td>
+        <td>MATTHEW DOYLE</td>
+    </tr>
+    <tr>
+        <td class="label">Type of Ownership</td>
+        <td>
+            Administrator
+        </td>
+    </tr>
+    <tr>
+        <td class="label">HOSPITAL license number</td>
+        <td>26-005002-1</td>
+    </tr>
+    <tr>
+        <td class="label">HOSPITAL license Name</td>
+        <td>The Methodist Hospitals Inc</td>
+    </tr>
+    <tr>
+        <td class="label">HOSPITAL license Id</td>
+        <td>350868133</td>
+    </tr>
+    <tr>
+        <td class="label">License expiration date</td>
+        <td>6/30/2028</td>
+    </tr>
+    <tr>
+        <td class="label">Type of HOSPITAL</td>
+        <td>Hospital SHORT TERM</td>
+    </tr>
+</table>
+
+
+<div class="section">
+    <div class="section-title">
+        NAMES AND ADDRESSES OF ADDITIONAL HOSPITALS, AGENCIES, AND SERVICES OPERATED UNDER THE HOSPITAL LICENSE
+    </div>
+
+    <div class="description">
+            <ul>
+                    <li>
+                        <strong>WOUND CARE CENTER</strong><br />
+                        303 E 89TH AVENUE<br />
+                        MERRILLVILLE,  46410
+                    </li>
+                    <li>
+                        <strong>METHODIST HOSPITALS OUTPATIENT THERAPY CENTER </strong><br />
+                        101 E 87TH AVE SUITE 3B<br />
+                        MERRILLVILLE,  46410
+                    </li>
+                    <li>
+                        <strong>METHODIST HOME CARE SERVICES</strong><br />
+                        303 E 89TH AVENUE, SUITE A, ROOM 117<br />
+                        MERRILLVILLE,  46410
+                    </li>
+                    <li>
+                        <strong>METHODIST HOSPITALS ONCOLOGY INFUSION CENTER</strong><br />
+                        200 EAST 89TH AVE SUITE 2A<br />
+                        MERRILLVILLE,  46410
+                    </li>
+                    <li>
+                        <strong>METHODIST NEUROLOGY CLINIC </strong><br />
+                        200 EAST 89TH STREET SUITE 2B<br />
+                        MERRILLVILLE,  46410
+                    </li>
+                    <li>
+                        <strong>ENDOSCOPY CENTER AT IMA</strong><br />
+                        8895 BROADWAY<br />
+                        MERRILLVILLE,  46410
+                    </li>
+                    <li>
+                        <strong>METHODIST DIAGNOSTIC CENTER</strong><br />
+                        101 E 87TH AVE<br />
+                        MERRILLVILLE,  46410
+                    </li>
+                    <li>
+                        <strong>PILLAR POINT</strong><br />
+                        753 E 81ST PLACE<br />
+                        MERRILLVILLE,  46410
+                    </li>
+                    <li>
+                        <strong>MIDLAKE CAMPUS</strong><br />
+                        2269 WEST 25TH AVE<br />
+                        GARY,  46407
+                    </li>
+                    <li>
+                        <strong>METHODIST HOSPITAL SOUTHLAKE CAMPUS</strong><br />
+                        8701 BROADWAY<br />
+                        MERRILLVILLE,  46410
+                    </li>
+            </ul>
+
+        <p>
+            The above section lists one hospital as the licensed hospital.  In addition to the
+            licensed hospital, there may be other hospitals, agencies, or services associated
+            with the licensed hospital under the hospital's license number or under a separate
+            license number.  Some of these hospitals or services may be located at sites
+            separate from the main hospital campus.  The following are
+            hospitals, agencies, and services associated with the main hospital.
+        </p>
+
+
+    </div>
+</div>
+
+<div class="section">
+    <div class="section-title">
+        SERVICES AVAILABLE
+    </div>
+    <p>
+        The following services are available at the licensed hospital listed above.  These
+        services include services provided directly by hospital staff and services that the
+        hospital provides through contracts with outside personnel.  The listed services
+        may or may not be available at the off-site (satellite) hospitals, agencies, or
+        services operated under the hospital license.
+    </p>
+    <div class="section-table-container">
+        <table class="section-table">
+            <thead>
+                <tr>
+                    <td>Service</td>
+                    <td>Available (Yes/No)</td>
+                </tr>
+            </thead>
+            <tbody>
+                    <tr>
+                        <td colspan="3" style="text-align: center; vertical-align: middle; padding: 1rem;">
+                            <span style="color: #6c757d; font-weight: 600;">Services data is not available</span>
+                        </td>
+                    </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+
+
+<div class="section">
+    <div class="section-title">
+        STATE LICENSURE SURVEYS
+    </div>
+    <div class="description">
+        <p>
+            The ISDH conducts a state licensure survey at each licensed residential facility
+            approximately once per year.  If state findings are cited on a survey, the
+            residential facility may be requested by the ISDH to complete a plan of
+            correction on how and when they will correct each state finding and who will be
+            responsible to ensure the corrections are made and will not reoccur in the future.
+            The plan of correction is generally submitted by the residential facility and
+            reviewed by the ISDH within fifteen (15) days of the survey.
+        </p>
+        <p>
+            To read an overview of the survey process, click <a href="https://www.in.gov/health/reports/QAMIS/ltccr/stlic.htm" target="_blank"><b><u>here</u></b></a>
+        </p>
+        <p>
+            The following is a summary of the three most recent state licensure surveys.
+            Accreditation surveys are not included in the table below.
+            To read an overview of the survey process, click here
+        </p>
+        <div class="section-table-container">
+            <table class="section-table">
+                <thead>
+                    <tr>
+                        <th></th>
+                        <th>Most Recent</th>
+                        <th>2nd Most Recent</th>
+                        <th>3rd Most Recent</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Number of Deficiencies</td>
+                                <td>8</td>
+                                <td>9</td>
+                                <td>N/A</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+    </div>
+
+
+    <div class="section">
+        <div class="section-title">
+            SUBSTANTIATED COMPLAINTS
+        </div>
+        <div class="description">
+            <p>
+                Any person may file a complaint with the ISDH about a HOSPITAL.  The ISDH
+                investigates all complaints.  If in the course of the investigation a violation of
+                state or federal rules or regulations is found by surveyors, the complaint is said
+                'to be substantiated with findings.'  If the surveyor verifies the facts of the
+                complaint but finds that no violation occurred of state rules or federal
+                regulations, the complaint is said to be 'substantiated without findings.'  If
+                deficiencies are cited on a complaint survey, the HOSPITAL may be requested by the
+                ISDH to complete a plan of correction on how and when they will correct each
+                deficiency and who will be responsible to ensure the corrections are made and will
+                not reoccur in the future.  The plan of correction is generally submitted by the
+                HOSPITAL and reviewed by the ISDH within fifteen (15) days of the survey.
+            </p>
+            <p>
+                The following is a summary of the number of substantiated complaint investigations
+                for the past three years.  This only indicates whether the complaint was
+                substantiated and does not indicate whether the hospital was found in compliance
+                with state rules or federal regulations.  The survey history section below will
+                show whether or not deficiencies were found on a specific complaint survey.
+            </p>
+            <div class="section-table-container">
+                <table class="section-table">
+                    <thead>
+                        <tr>
+                            <th>Current Year</th>
+                            <th>1/1/2025 to 12/31/2025 </th>
+                            <th>1/1/2024 to 12/31/2024 </th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                                <td>5</td>
+                                <td>10</td>
+                                <td>8</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </div>
+    </div>
+    <div class="section">
+        <div class="section-table-container">
+            <table class="section-table">
+                <thead>
+                    <tr class="section-title">
+                        <th colspan="3"> THIRD PARTY REIMBURSEMENT</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Accepts Medicare</td>
+                        <td>The HOSPITAL accepts Medicare reimbursement and meets the standards that the federal government has set for the provided services.</td>
+                        <td>Yes</td>
+                    </tr>
+                    <tr>
+                        <td>Accepts Medicaid</td>
+                        <td>The HOSPITAL accepts Medicaid reimbursement and meets the standards that the Indiana Office of Medicaid Policy and Planning has set for provided services.</td>
+                        <td>Yes</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">
+            HOSPITAL ACCREDITATION STATUS
+        </div>
+        <div class="description">
+            <p>
+                Indiana hospitals must be licensed by the ISDH.  While the ISDH does not
+                require hospitals to be accredited, many hospitals voluntarily apply for
+                accreditation from the Joint Commission on Accreditation of Healthcare
+                Organizations (JCAHO), the American Osteopathic Association (AOA), or
+                other accreditation organizations.  Accreditation surveys are performed
+                by the accreditation association once every three years.
+            </p>
+            <p>
+                In order for a hospital to participate in and receive payment from the Medicare
+                or Medicaid programs, it must be certified as complying with the CMS Conditions
+                of Participation.  The State survey process is the primary method for achieving
+                certification.  However, if a national accrediting organization, such as JCAHO,
+                has and enforces standards that meet the Federal Conditions of Participation,
+                CMS may grant the accreditation organization 'deeming' authority, and 'deem'
+                each accredited hospital as meeting the Medicare and Medicaid certification requirements.
+                The hospital would have 'deemed status' and would not be subject to additional Medicare
+                surveys by the State agency.  The following chart indicates if this hospital is
+                accredited and if the hospital accreditation is 'deemed' by CMS and ISDH.
+            </p>
+            <div class="section-table-container">
+                <table class="section-table">
+                    <thead>
+                        <tr>
+                            <th>Accreditation Organization</th>
+                            <th>Effective date of accreditation</th>
+                            <th>Expiration date of accreditation</th>
+                            <th>Deemed (Y/N)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                                <tr>
+                                    <td>The Joint Commission (TJC)</td>
+                                    <td>3/11/2023</td>
+                                    <td></td>
+                                    <td>Yes</td>
+                                </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">
+            SURVEY HISTORY
+        </div>
+        <div class="description">
+            <p>
+                The following is a list of state licensure, accreditation, complaint, and federal
+                surveys completed at the hospital in the past five years.
+                <br />
+                The survey report is not posted until the report has been provided to the facility
+                and their plan of correction submitted and approved, if required.
+                The survey report therefore will likely not be posted until four to six weeks after the exit date.
+                <br />
+                In the grid below click on an event ID that is underlined to see the survey report for that event.
+            </p>
+
+            <div class="section-table-container">
+                <table class="section-table">
+                    <thead>
+                        <tr>
+                            <th>Event ID</th>
+                            <th>Survey Type</th>
+                            <th>Exit Date</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005002-7TMM11.pdf" target="_blank" data-pdf-check>
+                                            7TMM11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>08/19/2026</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005002-ZW7W11.pdf" target="_blank" data-pdf-check>
+                                            ZW7W11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>08/11/2026</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005002-E24W11.pdf" target="_blank" data-pdf-check>
+                                            E24W11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>07/09/2026</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005002-J1C211.pdf" target="_blank" data-pdf-check>
+                                            J1C211
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>02/11/2026</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005002-4C9611.pdf" target="_blank" data-pdf-check>
+                                            4C9611
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>01/28/2026</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005002-RH0N11.pdf" target="_blank" data-pdf-check>
+                                            RH0N11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>11/20/2025</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005002-VNGI11.pdf" target="_blank" data-pdf-check>
+                                            VNGI11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>11/13/2025</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005002-R55M11.pdf" target="_blank" data-pdf-check>
+                                            R55M11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>10/14/2025</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005002-5NR711.pdf" target="_blank" data-pdf-check>
+                                            5NR711
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>09/10/2025</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005002-UPT811.pdf" target="_blank" data-pdf-check>
+                                            UPT811
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>08/18/2025</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005002-SHHT11.pdf" target="_blank" data-pdf-check>
+                                            SHHT11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>07/24/2025</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005002-27S111.pdf" target="_blank" data-pdf-check>
+                                            27S111
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>07/22/2025</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005002-D0JM11.pdf" target="_blank" data-pdf-check>
+                                            D0JM11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint, State Licensure</b></td>
+                                    <td>07/15/2025</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005002-5NWJ11.pdf" target="_blank" data-pdf-check>
+                                            5NWJ11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>04/17/2025</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005002-6SBQ12.pdf" target="_blank" data-pdf-check>
+                                            6SBQ12
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint, Revisit</b></td>
+                                    <td>01/23/2025</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005002-6SBQ11.pdf" target="_blank" data-pdf-check>
+                                            6SBQ11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>11/12/2024</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005002-D8SM11.pdf" target="_blank" data-pdf-check>
+                                            D8SM11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>11/04/2024</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005002-FS5S11.pdf" target="_blank" data-pdf-check>
+                                            FS5S11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>10/16/2024</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005002-RU7711.pdf" target="_blank" data-pdf-check>
+                                            RU7711
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>10/08/2024</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005002-CYWQ11.pdf" target="_blank" data-pdf-check>
+                                            CYWQ11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>05/31/2024</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005002-4JQD12.pdf" target="_blank" data-pdf-check>
+                                            4JQD12
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint, Revisit</b></td>
+                                    <td>03/19/2024</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005002-PWKW11.pdf" target="_blank" data-pdf-check>
+                                            PWKW11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>01/24/2024</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005002-4JQD11.pdf" target="_blank" data-pdf-check>
+                                            4JQD11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>01/11/2024</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005002-TS1H11.pdf" target="_blank" data-pdf-check>
+                                            TS1H11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>12/15/2023</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005002-JC3Z11.pdf" target="_blank" data-pdf-check>
+                                            JC3Z11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>04/26/2023</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005002-9WEZ11.pdf" target="_blank" data-pdf-check>
+                                            9WEZ11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>04/27/2022</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005002-ZK3L11.pdf" target="_blank" data-pdf-check>
+                                            ZK3L11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>04/21/2022</td>
+                                </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+    <div class="section">
+        <div class="section-title">
+            LINKS AND RESOURCES
+        </div>
+        <div class="description">
+            <ul>
+                <li><a href="choosing.htm">Choosing a hospital.</a></li>
+                <li><a href="stlic.htm">Click here for and overview of the hospital survey process.</a></li>
+                <li><a href="sptresou.htm">Links and resources.</a></li>
+                <li><a href="legal.htm">Click here to view the legal disclaimer for hospital reports.</a></li>
+            </ul>
+        </div>
+    </div>
+
+
+    <div class="footer">
+        <p>Indiana Department of Health</p>
+        <p><a href="https://www.in.gov/health">www.in.gov/health</a></p>
+    </div>
+</body>
+</html>
+

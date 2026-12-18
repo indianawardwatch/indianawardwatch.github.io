@@ -1,0 +1,309 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="0 0 300 300"
+   role="img"
+   aria-label="Indiana Ward Watch logo: a B52 syringe with blood streaks above a closed, strapped book, ringed by the motto In lucem proferantur"
+   version="1.1"
+   id="svg28"
+   sodipodi:docname="logo_circle_draft.svg"
+   inkscape:version="1.4.2 (ebf0e940, 2025-05-08)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:c2pa="http://c2pa.org/manifest">
+  <sodipodi:namedview
+     id="namedview28"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="1.2220033"
+     inkscape:rotation="1"
+     inkscape:cx="137.42231"
+     inkscape:cy="159.65498"
+     inkscape:window-width="1512"
+     inkscape:window-height="845"
+     inkscape:window-x="0"
+     inkscape:window-y="33"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="svg28" />
+  <defs
+     id="defs1">
+    <path
+       id="arcTop"
+       d="M21.5 150 A128.5 128.5 0 0 1 278.5 150" />
+    <path
+       id="arcBot"
+       d="M10.5 150 A139.5 139.5 0 0 0 289.5 150" />
+    <clipPath
+       id="disc">
+      <circle
+         cx="150"
+         cy="150"
+         r="118"
+         id="circle1" />
+    </clipPath>
+  </defs>
+  <!-- thin white ring with dark outlines -->
+  <circle
+     cx="150"
+     cy="150"
+     r="146"
+     fill="#f4f4f0"
+     stroke="#0d0d0d"
+     stroke-width="4"
+     id="circle2" />
+  <circle
+     cx="150"
+     cy="150"
+     r="122"
+     fill="#0d0d0d"
+     id="circle3" />
+  <circle
+     cx="150"
+     cy="150"
+     r="118"
+     fill="none"
+     stroke="#f4f4f0"
+     stroke-width="1.6"
+     id="circle4" />
+  <!-- ring text -->
+  <g
+     fill="#0d0d0d"
+     font-family="Georgia, 'Times New Roman', serif"
+     font-weight="700"
+     font-size="15"
+     letter-spacing="2.4"
+     text-anchor="middle"
+     id="g5">
+    <text
+       id="text4"><textPath
+         href="#arcTop"
+         xlink:href="#arcTop"
+         startOffset="50%"
+         id="textPath4">IN LUCEM PROFERANTUR</textPath></text>
+    <text
+       letter-spacing="6"
+       id="text5"><textPath
+         href="#arcBot"
+         xlink:href="#arcBot"
+         startOffset="50%"
+         id="textPath5">WARD WATCH</textPath></text>
+  </g>
+  <g
+     fill="#8e0b0b"
+     font-family="Georgia, 'Times New Roman', serif"
+     font-weight="700"
+     font-size="15"
+     text-anchor="middle"
+     id="g7">
+    <text
+       x="16"
+       y="155"
+       id="text6"
+       style="fill:#000000">§</text>
+    <text
+       x="284"
+       y="155"
+       id="text7"
+       style="fill:#000000">Ψ</text>
+  </g>
+  <g
+     clip-path="url(#disc)"
+     id="g28"
+     transform="translate(-1.5607332,0.74950547)">
+    <!-- closed book, strapped shut -->
+    <g
+       stroke="#f4f4f0"
+       stroke-linejoin="round"
+       stroke-linecap="round"
+       id="g13">
+      <!-- bottom cover, receding back (mostly hidden behind the pages) -->
+      <path
+         d="M 84,225 H 216 L 200,198 H 100 Z"
+         fill="#0d0d0d"
+         stroke-width="3"
+         id="bottom-cover-top" />
+      <path
+         d="m 84,225 h 132 v 6 H 84 Z"
+         fill="#0d0d0d"
+         stroke-width="3"
+         id="path7" />
+      <path
+         d="m 90,211 h 120 v 14 H 90 Z"
+         fill="#0d0d0d"
+         stroke-width="3"
+         id="path8" />
+      <path
+         d="m 95,215.5 h 110 m -110,5 h 110"
+         stroke-width="1.2"
+         fill="none"
+         id="path9" />
+      <path
+         d="m 84,205 h 132 v 6 H 84 Z"
+         fill="#0d0d0d"
+         stroke-width="3"
+         id="path10" />
+      <path
+         d="m 100,178 h 100 l 16,27 H 84 Z"
+         fill="#0d0d0d"
+         stroke-width="4"
+         id="path11" />
+      <path
+         d="m 118,178 -8,27 v 26"
+         fill="none"
+         stroke-width="8"
+         id="strap1-edge" />
+      <path
+         d="m 118,178 -8,27 v 26"
+         fill="none"
+         stroke-width="3.5"
+         stroke="#0d0d0d"
+         id="strap1-fill" />
+      <path
+         d="m 182,178 8,27 v 26"
+         fill="none"
+         stroke-width="8"
+         id="strap2-edge" />
+      <path
+         d="m 182,178 8,27 v 26"
+         fill="none"
+         stroke-width="3.5"
+         stroke="#0d0d0d"
+         id="strap2-fill" />
+    </g>
+    <!-- syringe + blood: unchanged from the current logo, only moved and scaled -->
+    <g
+       transform="matrix(0.78,0,0,0.78,71,24)"
+       id="g27">
+      <g
+         fill="#8e0b0b"
+         id="g19">
+        <g
+           transform="rotate(6,-70.649094,264.64909)"
+           id="g15">
+          <path
+             d="m 155.20251,30.624974 c -2.44085,12.529579 -9.47429,24.063219 -23.42547,36.70846 2.40616,-9.402968 8.27699,-19.882837 16.4383,-29.343635 z"
+             id="path14"
+             style="stroke-width:1.0952"
+             inkscape:transform-center-x="-0.42833682"
+             inkscape:transform-center-y="2.4662193" />
+          <path
+             d="m 152.93845,60.64277 c -2.44436,7.891249 -8.2111,14.468459 -17.46066,20.731139 3.44488,-6.786895 7.89025,-12.469435 13.49656,-18.047133 z"
+             id="path15"
+             style="stroke-width:1.08499" />
+          <ellipse
+             cx="160.40901"
+             cy="47.249695"
+             id="circle15"
+             rx="1.7877102"
+             ry="1.7793187"
+             transform="matrix(0.99999988,-4.9887572e-4,-5.0122172e-4,0.99999987,0,0)"
+             style="stroke-width:0.990841" />
+          <ellipse
+             cx="114.8167"
+             cy="66.805557"
+             id="circle15-8"
+             rx="1.7877102"
+             ry="1.7793187"
+             transform="matrix(0.99999988,-4.9887572e-4,-5.0122172e-4,0.99999987,0,0)"
+             style="stroke-width:0.990841" />
+        </g>
+        <path
+           d="M 129.85925,72.412395 C 102.18279,109.59748 49.122371,162.83997 6.9963411,193.52444 30.08227,160.65598 74.906451,112.9263 129.85925,72.412395 Z"
+           id="path16"
+           style="stroke-width:1.60047" />
+        <path
+           d="m 126.54917,98.721193 c -7.72794,10.830127 -17.93135,21.423927 -26.07325,25.750117 5.03592,-8.36526 13.61095,-18.09382 26.07325,-25.750117 z"
+           id="path17"
+           style="stroke-width:0.917731" />
+        <circle
+           cx="-1.9337339"
+           cy="199.97568"
+           r="2.4000001"
+           id="circle17" />
+        <circle
+           cx="5.6049981"
+           cy="206.47392"
+           r="1.4"
+           id="circle18" />
+        <circle
+           cx="-0.7241118"
+           cy="189.19771"
+           id="circle19"
+           r="1.2" />
+      </g>
+      <g
+         stroke="#f4f4f0"
+         stroke-linejoin="round"
+         stroke-linecap="round"
+         fill="none"
+         transform="rotate(-10,165.9,213.6)"
+         id="g26">
+        <g
+           transform="rotate(57.45,-8.9929367,70.177788)"
+           id="g25">
+          <rect
+             x="0"
+             y="-17"
+             width="7"
+             height="34"
+             rx="2"
+             stroke-width="4"
+             id="rect19" />
+          <path
+             d="M 7,0 H 27"
+             stroke-width="5"
+             id="path19" />
+          <path
+             d="m 27,-23 v 46 h 5 v -46 z"
+             stroke-width="4"
+             fill="#0d0d0d"
+             id="path20" />
+          <path
+             d="m 32,-20 h 78 l 12,15 V 5 L 110,20 H 32 Z"
+             stroke-width="4"
+             fill="#0d0d0d"
+             id="path21" />
+          <path
+             d="m 122,0 h 84"
+             stroke-width="3.2"
+             id="path22" />
+          <g
+             fill="#f4f4f0"
+             stroke="none"
+             font-family="'Arial Rounded MT Bold', 'Helvetica Neue', Arial, sans-serif"
+             font-weight="700"
+             font-size="24px"
+             text-anchor="middle"
+             id="g24">
+            <text
+               x="46"
+               y="0"
+               dy="8.5"
+               id="text22">B</text>
+            <text
+               x="73"
+               y="0"
+               dy="8.5"
+               id="text23">5</text>
+            <text
+               x="100"
+               y="0"
+               dy="8.5"
+               id="text24">2</text>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <metadata
+     id="metadata28">
+    <c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpiMmU2NTEzMi02NjUwLTRiMjAtYWYxYS1lOTEzNGZiZDViNmQAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaPqKhsjpDusQYrppbMwgAIcAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDoyMjcxNThlZS1jY2U0LTRiYmUtOTNlMS00OTNhYjRmMDQzZDBscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoMfMixumONiwVDR/LS3ngtgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggW1VG5UnUbNTj44kmBmBHCuL1HM0gW/aEJRLKqiD5YrCkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaFpmRHjBQ4vGTokvYvMtsPAAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIF20HFFo1qVSaBk15AfQPD1xqJW5Zmke559A2UnvIsfGZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSGjZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmIyZTY1MTMyLTY2NTAtNGIyMC1hZjFhLWU5MTM0ZmJkNWI2ZC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmY5MGRiNGMwLWEyZjktNDM0NS04YjNjLTUzMTRmNjMwZDg4NXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBbVUblSdRs1OPjiSYGYEcK4vUczSBb9oQlEsqqIPlisKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggjq9AvBa3TbBw0yL44z/WK+CoqJm3xEtBQ1SGpgAExCeiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggoMcv7f6Zgk/R2eo1E7kXb76fUpo/s2JdCBVse9Al7RV0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQEJ3VXqHVH6nRsbulpWCvUfHgwRHRyLhaLtQj7BNy1SXIBjhE4xE6Te2lgpkTNdSD+09r3+KL6UrcYLvhp5/WZ8=</c2pa:manifest>
+  </metadata>
+</svg>

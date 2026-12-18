@@ -1,0 +1,8 @@
+report_page_year,year,ccn,hospital,county,psychiatric_beds,psychiatric_discharges,psychiatric_patient_days,psychiatric_charges,substance_abuse_beds,substance_abuse_discharges,substance_abuse_patient_days,substance_abuse_charges,outpatient_mental_disorder_encounters,ccn_checked,ccn_as_typed_in_report,year_as_typed_in_report,read_by,blank_report,file
+2014,2014,150047,ST. JOSEPH HOSPITAL (FORT WAYNE),Allen,44,1330,9527,23784915,0,0,0,0,3248,yes,,,text,,2014_St_Joseph_Hospital_Fort_Wayne_150047_HSR.pdf
+2015,2015,150047,ST. JOSEPH HOSPITAL (FORT WAYNE),Allen,44,1263,9151,25463580,0,0,0,0,0,yes,,,text,,2015_St_Joseph_Hospital_Fort_Wayne_150047_HSR.pdf
+2016,2016,150047,ST. JOSEPH HOSPITAL (FORT WAYNE),Allen,44,1535,10340,26739184,0,0,0,0,0,yes,,,text,,2016_St_Joseph_Hospital_Fort_Wayne_150047_HSR.pdf
+2017,2017,150047,ST. JOSEPH HOSPITAL (FORT WAYNE),Allen,47,1734,10650,27015416,0,0,0,0,0,yes,,,text,,2017_St_Joseph_Hospital_Fort_Wayne_150047_HSR.pdf
+2022,2022,150047,ST. JOSEPH HOSPITAL (FORT WAYNE),Allen,0,0,0,0,0,0,0,0,0,yes,,,text,,2022-St-Joseph-Hospital-Fort-Wayne-150047-HSR.pdf
+2023,2023,150047,ST. JOSEPH HOSPITAL (FORT WAYNE),Allen,0,0,0,0,0,0,0,0,0,yes,,,text,,2023-St-Joseph-Hospital-Fort-Wayne-150047-HSR.pdf
+2024,2024,150047,ST. JOSEPH HOSPITAL (FORT WAYNE),Allen,0,0,0,0,0,0,0,0,0,yes,,,text,,2024-Lutheran-Hospital-Service-SF49476.pdf

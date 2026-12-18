@@ -1,0 +1,11 @@
+report_page_year,year,ccn,hospital,county,psychiatric_beds,psychiatric_discharges,psychiatric_patient_days,psychiatric_charges,substance_abuse_beds,substance_abuse_discharges,substance_abuse_patient_days,substance_abuse_charges,outpatient_mental_disorder_encounters,ccn_checked,ccn_as_typed_in_report,year_as_typed_in_report,read_by,blank_report,file
+2014,2014,150090,FRANCISCAN--ST. MARGARET HEALTH (DYER),Lake,0,0,0,0,4,136,441,598510,2912,yes,,,text,,2014_Franciscan_St_Margaret_Health_Dyer_150090_HSR.pdf
+2015,2015,150090,FRANCISCAN--ST. MARGARET HEALTH (DYER),Lake,0,0,0,0,4,191,680,958609,2051,yes,,,text,,2015_Franciscan_St_Margaret_Health_Dyer_150090_HSR.pdf
+2016,2016,150090,FRANCISCAN HEALTH DYER,Lake,0,0,0,0,4,210,721,1079148,0,yes,,,text,,2016_Franciscan_Health_Dyer_150090_HSR.pdf
+2017,2017,150090,FRANCISCAN HEALTH DYER,Lake,0,0,0,0,4,193,716,1149196,0,yes,,,text,,2017_Franciscan_Health_Dyer_150090_HSR.pdf
+2019,2019,150090,FRANCISCAN HEALTH DYER,Lake,0,0,0,0,4,202,589,1170329,0,yes,,,text,,2019-Franciscan-Health-Dyer-150090-HSR.pdf
+2020,2020,150090,FRANCISCAN HEALTH DYER,Lake,0,0,0,0,4,200,560,1190001,0,yes,,,text,,2020-Franciscan-Health-Dyer-150090-HSR.pdf
+2021,2021,150090,FRANCISCAN HEALTH DYER,Lake,42,31,9672,8745811,4,198,585,1318216,0,yes,,,text,,2021-Franciscan-Health-Dyer-150090-HSR.pdf
+2022,2022,150090,FRANCISCAN HEALTH DYER,Lake,42,25,9393,9862629,4,176,577,1380300,0,yes,,,text,,2022-Franciscan-Health-Dyer-150090-HSR.pdf
+2023,2023,150090,-p ANCISCAN HEALTH DYER,Lake,88,1394,16070,24939608,4,182,499,1266091,0,yes,,,OCR,,2023-FRANCISCAN-DYER-150090-HSR.pdf
+2024,2023,150090,FRANCISCAN HEALTH DYER,Lake,87,1481,15249,28596350,4,182,476,1245499,,yes,,,text,,2024-Franciscan-Health-Dyer-Service-SF49476.pdf

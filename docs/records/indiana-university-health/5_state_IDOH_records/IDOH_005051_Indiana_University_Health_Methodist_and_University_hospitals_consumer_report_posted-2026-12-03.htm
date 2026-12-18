@@ -1,0 +1,1700 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Hospital Directory by City</title>
+    <style>
+        body {
+            font-family: Verdana;
+            font-size: 12px;
+            margin: 20px;
+            width: 98%;
+            background-color: #f9f9f9;
+            color: #333;
+        }
+
+        h1, h2 {
+            color: #0056b3;
+        }
+
+        h1 {
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            font-size: 16px;
+            margin-top: 10px;
+        }
+
+        .basic-info-sub {
+            font-size: 14px;
+            color: #0056b3;
+            padding: 0px 10px 0px 0px;
+            border-radius: 5px;
+        }
+
+        .report-header {
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .report-header-line {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+            .report-header-line img {
+                max-height: 60px;
+                width: auto;
+            }
+
+            .report-header-line h1 {
+                margin: 0;
+                font-size: 22px;
+                color: #0056b3;
+            }
+
+        .section {
+            margin-bottom: 25px;
+        }
+
+        .section-title {
+            background-color: #1b5663;
+            color: white;
+            font-weight: bold;
+            font-size: 14px;
+            padding: 10px;
+            text-align: center;
+            text-transform: uppercase;            
+        }
+
+
+        table {
+            width: 98%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+        }
+
+        th {
+            /* background-color: #1b5663;
+            color: white; */
+            text-align: center;
+            padding: 10px;
+            font-size: 14px;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        td {
+            border: 1px solid #ccc;
+            padding: 10px;
+            vertical-align: top;
+        }
+
+        .label {
+            color: black;
+            font-weight: bold;
+            min-width: 200px;
+        }
+
+        .footer {
+            margin-top: 30px;
+            font-size: 11px;
+            text-align: center;
+            color: #0056b3;
+        }
+
+            .footer a {
+                color: #0056b3;
+                text- decoration: underline;
+            }
+
+        a {
+            color: #0056b3;
+            text-decoration: none;
+        }
+
+        .section-table {
+            /* width: 98%; */
+            border-collapse: collapse;
+            border: 1px solid #ccc;
+            margin-top: 20px;
+        }
+
+            .section-table th {
+               /*  background-color: #1b5663;
+                color: white; */
+                text-align: center;
+                font-weight: bold;
+                padding: 10px;
+            }
+
+            .section-table td {
+                border: 1px solid #ccc;
+                padding: 10px;
+                vertical-align: middle;
+            }
+
+        .asc-links {
+            background-color: #f9f9f9;
+            border: 1px solid #ddd;
+            padding: 1em;
+            margin-top: 2em;
+            font-family: Arial, sans-serif;
+        }
+
+            .asc-links h3 {
+                margin-top: 0;
+                font-size: 1.2em;
+                color: #333;
+            }
+
+            .asc-links ul {
+                list-style: none;
+                padding-left: 0;
+            }
+
+            .asc-links li {
+                margin-bottom: 0.5em;
+            }
+
+            .asc-links a {
+                color: #005fa3;
+                text-decoration: none;
+            }
+
+           .asc-links a:hover {
+                 text-decoration: underline;
+           }
+
+        .light-bordered-item {
+            border: 1px solid #ddd;
+            padding: 8px;
+            margin-bottom: 6px;
+            border-radius: 4px;
+        }
+
+        .county-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 0.75rem;
+            margin-top: 0.5rem;
+        }
+
+        .county-item {
+            display: flex;
+            align-items: center;
+            padding: 0.4rem 0.6rem;
+            font-weight: 500;
+        }
+
+        .county-arrow {
+            margin-right: 0.5rem;            
+            font-weight: bold;
+            font-size: 1rem;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="report-header">
+
+        <div class="report-header-line">
+            <img src="https://www.in.gov/health/images/20_ISDH-logo_Shield-4-color.png" alt="Indiana Department of Health Logo" />
+            <h1>Indiana Department of Health</h1>            
+        </div>
+        <hr style="border: 1px solid #ccc; margin-top: 10px;" />
+
+        <h2 style="text-align: center;">Indiana Department of Health</h2>
+        <h2 style="text-align: center;">CONSUMER REPORT</h2>
+            <h3 style="text-align: center;">HOSPITAL (HOS) CONSUMER REPORT</h3>
+        <p><span class="label">Posted to the Web on:</span> <span class="value">12/3/2026</span></p>
+    </div>
+
+    
+
+<div class="section-title">
+    HOSPITAL INFORMATION
+</div>
+<table>
+
+    <tr>
+        <td class="label">Name and address of licensed HHA</td>
+        <td>INDIANA UNIVERSITY HEALTH<br>1701 N SENATE BLVD</td>
+    </tr>
+    <tr>
+        <td class="label">Name of administrator</td>
+        <td>DENNIS MURPHY</td>
+    </tr>
+    <tr>
+        <td class="label">Type of Ownership</td>
+        <td>
+            Administrator
+        </td>
+    </tr>
+    <tr>
+        <td class="label">HOSPITAL license number</td>
+        <td>25-005051-1</td>
+    </tr>
+    <tr>
+        <td class="label">HOSPITAL license Name</td>
+        <td>INDIANA UNIVERSITY HEALTH INC</td>
+    </tr>
+    <tr>
+        <td class="label">HOSPITAL license Id</td>
+        <td>351955872</td>
+    </tr>
+    <tr>
+        <td class="label">License expiration date</td>
+        <td>12/31/2026</td>
+    </tr>
+    <tr>
+        <td class="label">Type of HOSPITAL</td>
+        <td>Hospital SHORT TERM</td>
+    </tr>
+</table>
+
+
+<div class="section">
+    <div class="section-title">
+        NAMES AND ADDRESSES OF ADDITIONAL HOSPITALS, AGENCIES, AND SERVICES OPERATED UNDER THE HOSPITAL LICENSE
+    </div>
+
+    <div class="description">
+            <ul>
+                    <li>
+                        <strong>IU Health Center of Life for Thoracic Transplant (COLT) Clinic</strong><br />
+                        1801 N Senate Blvd Suite 240 <br />
+                        Indianapolis,  46202
+                    </li>
+                    <li>
+                        <strong>IU HEALTH CENTRAL INDIANA CANCER CENTER NORTH</strong><br />
+                        10212 LANTERN RD<br />
+                        FISHERS,  46038
+                    </li>
+                    <li>
+                        <strong>IU HEALTH CENTRAL INDIANA CANCER CENTER EAST</strong><br />
+                        6845 RAMA DR<br />
+                        INDIANAPOLIS,  46219
+                    </li>
+                    <li>
+                        <strong>INDIANA UNIVERSITY HEALTH FISHERS MEDICAL CENTER O</strong><br />
+                        13100 E 136TH ST STE 2100<br />
+                        FISHERS,  46037
+                    </li>
+                    <li>
+                        <strong>INDIANA UNIVERSITY HEALTH FISHERS MED CTR CARDIAC </strong><br />
+                        13100 E 136TH ST<br />
+                        FISHERS,  46037
+                    </li>
+                    <li>
+                        <strong>INDIANA UNIVERSITY HEALTH FISHERS MED CTR SLEEP LA</strong><br />
+                        13100  E 136TH ST<br />
+                        FISHERS,  46037
+                    </li>
+                    <li>
+                        <strong>CARDIOVASCULAR TESTING AT IU HEALTH METHODIST HOSP</strong><br />
+                        MPC 2, SUITE 3100  1801 N SENATE BOULEVARD<br />
+                        INDIANAPOLIS,  46202
+                    </li>
+                    <li>
+                        <strong>RILEY HOSPITAL FOR CHILDREN AT IU HEALTH SIMON FAM</strong><br />
+                        705 RILEY HOSPITAL DRIVE<br />
+                        INDIANAPOLIS,  46201
+                    </li>
+                    <li>
+                        <strong>INDIANA UNIVERSITY HEALTH  SLEEP DISORDERS CENTER</strong><br />
+                        714 N SENATE<br />
+                        INDIANAPOLIS,  46202
+                    </li>
+                    <li>
+                        <strong>INDIANA UNIVERSITY HEALTH SLEEP DISORDERS CENTER A</strong><br />
+                        1411 W COUNTY LINE RD STE C<br />
+                        GREENWOOD,  46142
+                    </li>
+                    <li>
+                        <strong>RILEY HOSPITAL HEMATOLOGY/ONCOLOGY AT INDIANA UNIV</strong><br />
+                        11700 N MERIDIAN STREET SUITE 240B<br />
+                        CARMEL,  46032
+                    </li>
+                    <li>
+                        <strong>PULMONARY REHABILITATION  METHODIST MEDICAL TOWER</strong><br />
+                        1633 N CAPITAL AVE, SUITE 102<br />
+                        INDIANAPOLIS,  46202
+                    </li>
+                    <li>
+                        <strong>IU MELVIN AND BREN SIMON CANCER CENTER</strong><br />
+                        1030 W MICHIGAN ST<br />
+                        INDIANAPOLIS,  46202
+                    </li>
+                    <li>
+                        <strong>CHARIS CENTER</strong><br />
+                        6640 INTECH BLVD STE 195<br />
+                        INDIANAPOLIS,  46278
+                    </li>
+                    <li>
+                        <strong>INDIANA UNIVERSITY HEALTH  PATHOLOGY LABORATORY</strong><br />
+                        350 W 11TH ST<br />
+                        INDIANAPOLIS,  46202
+                    </li>
+                    <li>
+                        <strong>SPRING MILL OFFICE BUILDING LABORATORY</strong><br />
+                        10300 N ILLINOIS STREET<br />
+                        INDIANAPOLIS,  46290
+                    </li>
+                    <li>
+                        <strong>METHODIST MEDICAL TOWER</strong><br />
+                        1633 N CAPITAL AVE<br />
+                        INDIANAPOLIS,  46202
+                    </li>
+                    <li>
+                        <strong>INDIANA UNIVERSITY HEALTH METHODIST MEDICAL PLAZA</strong><br />
+                        8830 S MERIDIAN ST<br />
+                        INDIANAPOLIS,  46217
+                    </li>
+                    <li>
+                        <strong>INDIANA UNIVERSITY HEALTH METHODIST MEDICAL PLAZA</strong><br />
+                        151 PENNSYLVANIA PKWY<br />
+                        INDIANAPOLIS,  46280
+                    </li>
+                    <li>
+                        <strong>INDIANA UNIVERSITY HEALTH METHODIST MEDICAL PLAZA</strong><br />
+                        9660 E WASHINGTON<br />
+                        INDIANAPOLIS,  46229
+                    </li>
+                    <li>
+                        <strong>INDIANA UNIVERSITY HEALTH METHODIST MEDICAL PLAZA</strong><br />
+                        6850 PARKDALE PL<br />
+                        INDIANAPOLIS,  46254
+                    </li>
+                    <li>
+                        <strong>INDIANA UNIVERSITY HEALTH  BROWNSBURG</strong><br />
+                        1375 N GREEN ST STE 200<br />
+                        BROWNSBURG,  46112
+                    </li>
+                    <li>
+                        <strong>INDIANA CANCER PAVILLION</strong><br />
+                        535 N BARNHILL DR<br />
+                        INDIANAPOLIS,  46202
+                    </li>
+                    <li>
+                        <strong>RILEY HOSPITAL FOR CHILDREN AT INDIANA UNIVERSITY</strong><br />
+                        705 RILEY HOSPITAL DR<br />
+                        INDIANAPOLIS,  46202
+                    </li>
+                    <li>
+                        <strong>INDIANA UNIVERSITY HEALTH UNIVERSITY HOSPITAL AND</strong><br />
+                        550 N UNIVERSITY BLVD<br />
+                        INDIANAPOLIS,  46202
+                    </li>
+                    <li>
+                        <strong>INDIANA UNIVERSITY HEALTH NORTH REHABILITATION </strong><br />
+                        14645 HAZEL DELL ROAD STE 110<br />
+                        NOBLESVILLE,  46062
+                    </li>
+                    <li>
+                        <strong>INDIANA UNIVERSITY HEALTH GREYHOUND COURT OUTPATIE</strong><br />
+                        14828 GREYHOUND CT SUITE 150 <br />
+                        CARMEL,  46032
+                    </li>
+                    <li>
+                        <strong>INDIANA UNIVERSITY HEALTH NEUROREHABILITATION AND</strong><br />
+                        201 PENNSYLVANIA PARKWAY, SUITE 110<br />
+                        CARMEL,  46280
+                    </li>
+                    <li>
+                        <strong>INDIANA UNIVERSITY HEALTH PHYSICAL THERAPY AND REH</strong><br />
+                        201 PENNSYLVANIA PARKWAY SUITE 110<br />
+                        CARMEL,  46280
+                    </li>
+                    <li>
+                        <strong>RILEY CHILDREN&#x27;S HEALTH REHABILITATION SERVCIES IN</strong><br />
+                        3660 GUION ROAD SUITE 100<br />
+                        INDIANAPOLIS,  46222
+                    </li>
+                    <li>
+                        <strong>IU HEALTH PHYSICAL THERAPY &amp; REHABILITATION</strong><br />
+                        7411 N KEYSTONE AVE SUITE B<br />
+                        INDIANAPOLIS,  46240
+                    </li>
+                    <li>
+                        <strong>MATERNAL FETAL MEDICINE CLINIC</strong><br />
+                        705 RILEY HOSPITAL DRIVE SUITE 4300<br />
+                        INDIANAPOLIS,  46202
+                    </li>
+                    <li>
+                        <strong>INDIANA UNIVERSITY HEALTH  NORTH REHAB SER</strong><br />
+                        14645 HAZEL DELL ROAD SUITE 110<br />
+                        NOBLESVILLE,  46062
+                    </li>
+                    <li>
+                        <strong>IUH NORTH REHAB NORTH KEYSTONE </strong><br />
+                        2476 EAST 116TH STREET<br />
+                        CARMEL,  46032
+                    </li>
+                    <li>
+                        <strong>IU HEALTH ZIONSVILLE PT</strong><br />
+                        6866 W STONEGATE DR SUITE 106<br />
+                        ZIONSVILLE,  46077
+                    </li>
+                    <li>
+                        <strong>IU HEALTH PRE-ADMISSION TESTING</strong><br />
+                        1801 N SENATE AVE SUITE 315<br />
+                        INDIANAPOLIS,  46202
+                    </li>
+                    <li>
+                        <strong>IU HEALTH PT &amp; RADIOLOGY AT ARTISTRY II</strong><br />
+                        404 E WASHINGTON ST, SUITE B<br />
+                        INDIANAPOLIS,  46204
+                    </li>
+                    <li>
+                        <strong>INDIANA UNIVERSITY HEALTH MORGAN</strong><br />
+                        2209 JOHN R WOODEN DRIVE<br />
+                        MARTINSVILLE,  46151
+                    </li>
+                    <li>
+                        <strong>IU HEALTH BRAIN TUMOR CLINIC AND INFUSION SUITE</strong><br />
+                        355 WEST 16TH STREET SUITE 5400<br />
+                        INDIANAPOLIS,  46202
+                    </li>
+                    <li>
+                        <strong>IU HEALTH ORTHOPEDIC RADIOLOGY AND REHABILITATION</strong><br />
+                        1801 NORTH SENATE STE 510 METHODIST PROFESSIONAL C<br />
+                        INDIANAPOLIS,  46202
+                    </li>
+                    <li>
+                        <strong>IU HEALTH METHODIST LIFECARE PROGRAM</strong><br />
+                        1633 NORTH CAPITAL AVE STE 300 METHODIST MEDICAL T<br />
+                        INDIANAPOLIS,  46202
+                    </li>
+                    <li>
+                        <strong>REDCREST HOSPICE LLC</strong><br />
+                        950 N MERIDIAN ST, SUITE 400<br />
+                        INDIANAPOLIS,  46204
+                    </li>
+                    <li>
+                        <strong>RILEY HOSPITAL RENAL SERVICES</strong><br />
+                        705 RILEY HOSPITAL DRIVE ROC STE 1240<br />
+                        INDIANAPOLIS,  46202
+                    </li>
+                    <li>
+                        <strong>INDIANA UNIVERSITY HEALTH TRANSPLANT</strong><br />
+                        1701 NORTH SENATE BLVD<br />
+                        INDIANAPOLIS,  46206
+                    </li>
+                    <li>
+                        <strong>NEUROPHYSIOLOGY  IU HEALTH NEUROSCIENCE CENTER</strong><br />
+                        355 WEST 16TH STREET, SUITE 2100<br />
+                        INDIANAPOLIS,  46202
+                    </li>
+                    <li>
+                        <strong>NEUROREHABILITATION AND ROBOTICS IU HEALTH NEUROSC</strong><br />
+                        355 WEST 16TH STREET, SUITE 1078<br />
+                        INDIANAPOLIS,  46202
+                    </li>
+                    <li>
+                        <strong>NEUROSCIENCE RADIOLOGY (IU HEALTH NEUROSCIENCE CEN</strong><br />
+                        355 WEST 16TH STREET SUITE 0400<br />
+                        INDIANAPOLIS,  46202
+                    </li>
+                    <li>
+                        <strong>IU HEALTH RADIOLOGY AT MOORESVILLE</strong><br />
+                        820 SAMUEL MOORE PARKWAY<br />
+                        MOORESVILLE,  46158
+                    </li>
+                    <li>
+                        <strong>Redcrest Home Health LLC</strong><br />
+                        50 East 91st Street, Suite 213<br />
+                        INDIANAPOLIS,  46204
+                    </li>
+                    <li>
+                        <strong>IU HEALTH OPHTHALMOLOGY CENTER AT GLICK EYE INSTIT</strong><br />
+                        1160 W MICHIGAN AVE<br />
+                        INDIANAPOLIS,  46202
+                    </li>
+                    <li>
+                        <strong>IU HEALTH FISHERS HOSPITAL</strong><br />
+                        13000 E 136TH STREET<br />
+                        FISHERS,  46037
+                    </li>
+                    <li>
+                        <strong>RILEY OUTPATIENT CENTER UROLOGY EXPANSION</strong><br />
+                        705 RILEY HOSPITAL DRIVE, SUITE 1210<br />
+                        INDIANAPOLIS,  46202
+                    </li>
+                    <li>
+                        <strong>INDIANA UNIVERSITY HEALTH TRANSPLANT</strong><br />
+                        1701 NORTH SENATE BLVD<br />
+                        INDIANAPOLIS,  46206
+                    </li>
+                    <li>
+                        <strong>IU Health Center of Life for Thoracic Transplant (COLT) Clinic</strong><br />
+                        1801 N Senate Blvd Suite 240 <br />
+                        Indianapolis,  46202
+                    </li>
+                    <li>
+                        <strong>IU HEALTH JOE &amp; SHELLY SCHWARZ CANCER CENTER</strong><br />
+                        11645 NORTH ILLINOIS STREET <br />
+                        CARMEL,  46032
+                    </li>
+                    <li>
+                        <strong>IU HEALTH WEST HOSPITAL </strong><br />
+                        1111 N RONALD REAGAN PARKWAY<br />
+                        AVON,  46123
+                    </li>
+                    <li>
+                        <strong>INDIANA UNIVERSITY HEALTH NORTH HOSPITAL</strong><br />
+                        11700 N MERIDIAN STREET <br />
+                        CARMEL,  46032
+                    </li>
+                    <li>
+                        <strong>IU HEALTH WEST REHAB SERVICES</strong><br />
+                        1115 RONALD REAGAN PKWY STE G29<br />
+                        AVON,  46123
+                    </li>
+                    <li>
+                        <strong>IU HEALTH WEST CARDIAC PULMONARY REHAB</strong><br />
+                        1115 RONALD REAGAN PKWY STE MG 100<br />
+                        AVON,  46123
+                    </li>
+                    <li>
+                        <strong>IU HEALTH WEST ADDICTION TREATMENT</strong><br />
+                        1115 RONALD REAGAN PKWY SUITE 364<br />
+                        AVON,  46123
+                    </li>
+                    <li>
+                        <strong>IU HEALTH WEST HOSPITAL IMAGING</strong><br />
+                        1115 RONALD REAGAN PKWY<br />
+                        AVON,  46123
+                    </li>
+                    <li>
+                        <strong>IU HEALTH WEST SLEEP DISORDERS CTR</strong><br />
+                        1115 RONALD REAGAN PKWY SUITE 305<br />
+                        AVON,  46123
+                    </li>
+                    <li>
+                        <strong>RILEY OUTPATIENT CENTER NEUROLOGY</strong><br />
+                        705 RILEY DRIVE SUITE 1340<br />
+                        INDIANAPOLIS,  46202
+                    </li>
+            </ul>
+
+        <p>
+            The above section lists one hospital as the licensed hospital.  In addition to the
+            licensed hospital, there may be other hospitals, agencies, or services associated
+            with the licensed hospital under the hospital's license number or under a separate
+            license number.  Some of these hospitals or services may be located at sites
+            separate from the main hospital campus.  The following are
+            hospitals, agencies, and services associated with the main hospital.
+        </p>
+
+
+    </div>
+</div>
+
+<div class="section">
+    <div class="section-title">
+        SERVICES AVAILABLE
+    </div>
+    <p>
+        The following services are available at the licensed hospital listed above.  These
+        services include services provided directly by hospital staff and services that the
+        hospital provides through contracts with outside personnel.  The listed services
+        may or may not be available at the off-site (satellite) hospitals, agencies, or
+        services operated under the hospital license.
+    </p>
+    <div class="section-table-container">
+        <table class="section-table">
+            <thead>
+                <tr>
+                    <td>Service</td>
+                    <td>Available (Yes/No)</td>
+                </tr>
+            </thead>
+            <tbody>
+                    <tr>
+                        <td colspan="3" style="text-align: center; vertical-align: middle; padding: 1rem;">
+                            <span style="color: #6c757d; font-weight: 600;">Services data is not available</span>
+                        </td>
+                    </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+
+
+<div class="section">
+    <div class="section-title">
+        STATE LICENSURE SURVEYS
+    </div>
+    <div class="description">
+        <p>
+            The ISDH conducts a state licensure survey at each licensed residential facility
+            approximately once per year.  If state findings are cited on a survey, the
+            residential facility may be requested by the ISDH to complete a plan of
+            correction on how and when they will correct each state finding and who will be
+            responsible to ensure the corrections are made and will not reoccur in the future.
+            The plan of correction is generally submitted by the residential facility and
+            reviewed by the ISDH within fifteen (15) days of the survey.
+        </p>
+        <p>
+            To read an overview of the survey process, click <a href="https://www.in.gov/health/reports/QAMIS/ltccr/stlic.htm" target="_blank"><b><u>here</u></b></a>
+        </p>
+        <p>
+            The following is a summary of the three most recent state licensure surveys.
+            Accreditation surveys are not included in the table below.
+            To read an overview of the survey process, click here
+        </p>
+        <div class="section-table-container">
+            <table class="section-table">
+                <thead>
+                    <tr>
+                        <th></th>
+                        <th>Most Recent</th>
+                        <th>2nd Most Recent</th>
+                        <th>3rd Most Recent</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Number of Deficiencies</td>
+                                <td>56</td>
+                                <td>40</td>
+                                <td>59</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+    </div>
+
+
+    <div class="section">
+        <div class="section-title">
+            SUBSTANTIATED COMPLAINTS
+        </div>
+        <div class="description">
+            <p>
+                Any person may file a complaint with the ISDH about a HOSPITAL.  The ISDH
+                investigates all complaints.  If in the course of the investigation a violation of
+                state or federal rules or regulations is found by surveyors, the complaint is said
+                'to be substantiated with findings.'  If the surveyor verifies the facts of the
+                complaint but finds that no violation occurred of state rules or federal
+                regulations, the complaint is said to be 'substantiated without findings.'  If
+                deficiencies are cited on a complaint survey, the HOSPITAL may be requested by the
+                ISDH to complete a plan of correction on how and when they will correct each
+                deficiency and who will be responsible to ensure the corrections are made and will
+                not reoccur in the future.  The plan of correction is generally submitted by the
+                HOSPITAL and reviewed by the ISDH within fifteen (15) days of the survey.
+            </p>
+            <p>
+                The following is a summary of the number of substantiated complaint investigations
+                for the past three years.  This only indicates whether the complaint was
+                substantiated and does not indicate whether the hospital was found in compliance
+                with state rules or federal regulations.  The survey history section below will
+                show whether or not deficiencies were found on a specific complaint survey.
+            </p>
+            <div class="section-table-container">
+                <table class="section-table">
+                    <thead>
+                        <tr>
+                            <th>Current Year</th>
+                            <th>1/1/2025 to 12/31/2025 </th>
+                            <th>1/1/2024 to 12/31/2024 </th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                                <td>29</td>
+                                <td>16</td>
+                                <td>33</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </div>
+    </div>
+    <div class="section">
+        <div class="section-table-container">
+            <table class="section-table">
+                <thead>
+                    <tr class="section-title">
+                        <th colspan="3"> THIRD PARTY REIMBURSEMENT</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Accepts Medicare</td>
+                        <td>The HOSPITAL accepts Medicare reimbursement and meets the standards that the federal government has set for the provided services.</td>
+                        <td>Yes</td>
+                    </tr>
+                    <tr>
+                        <td>Accepts Medicaid</td>
+                        <td>The HOSPITAL accepts Medicaid reimbursement and meets the standards that the Indiana Office of Medicaid Policy and Planning has set for provided services.</td>
+                        <td>Yes</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">
+            HOSPITAL ACCREDITATION STATUS
+        </div>
+        <div class="description">
+            <p>
+                Indiana hospitals must be licensed by the ISDH.  While the ISDH does not
+                require hospitals to be accredited, many hospitals voluntarily apply for
+                accreditation from the Joint Commission on Accreditation of Healthcare
+                Organizations (JCAHO), the American Osteopathic Association (AOA), or
+                other accreditation organizations.  Accreditation surveys are performed
+                by the accreditation association once every three years.
+            </p>
+            <p>
+                In order for a hospital to participate in and receive payment from the Medicare
+                or Medicaid programs, it must be certified as complying with the CMS Conditions
+                of Participation.  The State survey process is the primary method for achieving
+                certification.  However, if a national accrediting organization, such as JCAHO,
+                has and enforces standards that meet the Federal Conditions of Participation,
+                CMS may grant the accreditation organization 'deeming' authority, and 'deem'
+                each accredited hospital as meeting the Medicare and Medicaid certification requirements.
+                The hospital would have 'deemed status' and would not be subject to additional Medicare
+                surveys by the State agency.  The following chart indicates if this hospital is
+                accredited and if the hospital accreditation is 'deemed' by CMS and ISDH.
+            </p>
+            <div class="section-table-container">
+                <table class="section-table">
+                    <thead>
+                        <tr>
+                            <th>Accreditation Organization</th>
+                            <th>Effective date of accreditation</th>
+                            <th>Expiration date of accreditation</th>
+                            <th>Deemed (Y/N)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                                <tr>
+                                    <td>The Joint Commission (TJC)</td>
+                                    <td>6/21/2024</td>
+                                    <td></td>
+                                    <td>Yes</td>
+                                </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">
+            SURVEY HISTORY
+        </div>
+        <div class="description">
+            <p>
+                The following is a list of state licensure, accreditation, complaint, and federal
+                surveys completed at the hospital in the past five years.
+                <br />
+                The survey report is not posted until the report has been provided to the facility
+                and their plan of correction submitted and approved, if required.
+                The survey report therefore will likely not be posted until four to six weeks after the exit date.
+                <br />
+                In the grid below click on an event ID that is underlined to see the survey report for that event.
+            </p>
+
+            <div class="section-table-container">
+                <table class="section-table">
+                    <thead>
+                        <tr>
+                            <th>Event ID</th>
+                            <th>Survey Type</th>
+                            <th>Exit Date</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-4AAE83-H1.pdf" target="_blank" data-pdf-check>
+                                            4AAE83-H1
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>11/05/2026</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-438A23-H1.pdf" target="_blank" data-pdf-check>
+                                            438A23-H1
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>10/23/2026</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-4383D7-H1.pdf" target="_blank" data-pdf-check>
+                                            4383D7-H1
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>10/13/2026</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-438020-H1.pdf" target="_blank" data-pdf-check>
+                                            438020-H1
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>10/09/2026</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-3C5ED5-H1.pdf" target="_blank" data-pdf-check>
+                                            3C5ED5-H1
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>09/29/2026</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-ZJST-H2.pdf" target="_blank" data-pdf-check>
+                                            ZJST-H2
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint, Revisit</b></td>
+                                    <td>09/23/2026</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-1M4C11.pdf" target="_blank" data-pdf-check>
+                                            1M4C11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>09/14/2026</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-LQDH11.pdf" target="_blank" data-pdf-check>
+                                            LQDH11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>09/11/2026</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-8L2R12.pdf" target="_blank" data-pdf-check>
+                                            8L2R12
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint, Revisit</b></td>
+                                    <td>09/08/2026</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-KOME11.pdf" target="_blank" data-pdf-check>
+                                            KOME11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>09/04/2026</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-LRWV12.pdf" target="_blank" data-pdf-check>
+                                            LRWV12
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint, Revisit</b></td>
+                                    <td>09/03/2026</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-V0HR11.pdf" target="_blank" data-pdf-check>
+                                            V0HR11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>08/26/2026</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-EUT811.pdf" target="_blank" data-pdf-check>
+                                            EUT811
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>08/25/2026</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-ZJST11.pdf" target="_blank" data-pdf-check>
+                                            ZJST11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>08/11/2026</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-F5Y411.pdf" target="_blank" data-pdf-check>
+                                            F5Y411
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>08/06/2026</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-7B2W11.pdf" target="_blank" data-pdf-check>
+                                            7B2W11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>08/06/2026</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-POKF11.pdf" target="_blank" data-pdf-check>
+                                            POKF11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>07/31/2026</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-LRWV11.pdf" target="_blank" data-pdf-check>
+                                            LRWV11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>07/17/2026</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-8L2R11.pdf" target="_blank" data-pdf-check>
+                                            8L2R11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>07/13/2026</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-JPF911.pdf" target="_blank" data-pdf-check>
+                                            JPF911
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>07/13/2026</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-YLC511.pdf" target="_blank" data-pdf-check>
+                                            YLC511
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>07/02/2026</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-9MLT11.pdf" target="_blank" data-pdf-check>
+                                            9MLT11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>06/18/2026</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-PS5L11.pdf" target="_blank" data-pdf-check>
+                                            PS5L11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>05/07/2026</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-4EFY11.pdf" target="_blank" data-pdf-check>
+                                            4EFY11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>05/01/2026</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-61KM11.pdf" target="_blank" data-pdf-check>
+                                            61KM11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>04/08/2026</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-4JPH11.pdf" target="_blank" data-pdf-check>
+                                            4JPH11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>03/31/2026</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-4K3X11.pdf" target="_blank" data-pdf-check>
+                                            4K3X11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>03/10/2026</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-KF9K11.pdf" target="_blank" data-pdf-check>
+                                            KF9K11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>03/06/2026</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-6H2N11.pdf" target="_blank" data-pdf-check>
+                                            6H2N11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>12/17/2025</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-U7VT11.pdf" target="_blank" data-pdf-check>
+                                            U7VT11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>11/25/2025</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-JEKI11.pdf" target="_blank" data-pdf-check>
+                                            JEKI11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>07/31/2025</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-1O0N11.pdf" target="_blank" data-pdf-check>
+                                            1O0N11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>07/17/2025</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-U1L812.pdf" target="_blank" data-pdf-check>
+                                            U1L812
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint, Revisit</b></td>
+                                    <td>06/30/2025</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-529O11.pdf" target="_blank" data-pdf-check>
+                                            529O11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>05/16/2025</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-3JY011.pdf" target="_blank" data-pdf-check>
+                                            3JY011
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>05/15/2025</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-U1L811.pdf" target="_blank" data-pdf-check>
+                                            U1L811
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>05/13/2025</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-X5EH11.pdf" target="_blank" data-pdf-check>
+                                            X5EH11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>03/21/2025</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-4FFF11.pdf" target="_blank" data-pdf-check>
+                                            4FFF11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>03/19/2025</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-U0LH11.pdf" target="_blank" data-pdf-check>
+                                            U0LH11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>03/10/2025</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-81H611.pdf" target="_blank" data-pdf-check>
+                                            81H611
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint, State Licensure</b></td>
+                                    <td>02/24/2025</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-M71Q11.pdf" target="_blank" data-pdf-check>
+                                            M71Q11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>02/07/2025</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-QJUH12.pdf" target="_blank" data-pdf-check>
+                                            QJUH12
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint, Revisit</b></td>
+                                    <td>02/04/2025</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-6DT211.pdf" target="_blank" data-pdf-check>
+                                            6DT211
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>02/03/2025</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-MHJH11.pdf" target="_blank" data-pdf-check>
+                                            MHJH11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>01/14/2025</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-9WKC11.pdf" target="_blank" data-pdf-check>
+                                            9WKC11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>12/09/2024</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-QJUH11.pdf" target="_blank" data-pdf-check>
+                                            QJUH11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>12/09/2024</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-NQ5K11.pdf" target="_blank" data-pdf-check>
+                                            NQ5K11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>12/03/2024</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-N8ER11.pdf" target="_blank" data-pdf-check>
+                                            N8ER11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>11/27/2024</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-30U912.pdf" target="_blank" data-pdf-check>
+                                            30U912
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint, Revisit</b></td>
+                                    <td>11/12/2024</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-7Q3011.pdf" target="_blank" data-pdf-check>
+                                            7Q3011
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>10/21/2024</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-RZ3611.pdf" target="_blank" data-pdf-check>
+                                            RZ3611
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>10/17/2024</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-MJQ711.pdf" target="_blank" data-pdf-check>
+                                            MJQ711
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>10/09/2024</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-HFY711.pdf" target="_blank" data-pdf-check>
+                                            HFY711
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>10/07/2024</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-30U911.pdf" target="_blank" data-pdf-check>
+                                            30U911
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>09/27/2024</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-U03011.pdf" target="_blank" data-pdf-check>
+                                            U03011
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>09/04/2024</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-FB8811.pdf" target="_blank" data-pdf-check>
+                                            FB8811
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>08/26/2024</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-JUJ911.pdf" target="_blank" data-pdf-check>
+                                            JUJ911
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>08/22/2024</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-DCRP11.pdf" target="_blank" data-pdf-check>
+                                            DCRP11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>08/21/2024</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-Z4CI11.pdf" target="_blank" data-pdf-check>
+                                            Z4CI11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>08/15/2024</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-RPFE11.pdf" target="_blank" data-pdf-check>
+                                            RPFE11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>08/15/2024</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-79IT11.pdf" target="_blank" data-pdf-check>
+                                            79IT11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>08/14/2024</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-ZSTX12.pdf" target="_blank" data-pdf-check>
+                                            ZSTX12
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint, Revisit</b></td>
+                                    <td>08/09/2024</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-1IYI11.pdf" target="_blank" data-pdf-check>
+                                            1IYI11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>07/31/2024</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-2E8G11.pdf" target="_blank" data-pdf-check>
+                                            2E8G11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>07/22/2024</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-ZSTX11.pdf" target="_blank" data-pdf-check>
+                                            ZSTX11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>07/08/2024</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-WUJ011.pdf" target="_blank" data-pdf-check>
+                                            WUJ011
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>07/02/2024</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-D7PH11.pdf" target="_blank" data-pdf-check>
+                                            D7PH11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>06/12/2024</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-065C11.pdf" target="_blank" data-pdf-check>
+                                            065C11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>06/07/2024</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-D1NX11.pdf" target="_blank" data-pdf-check>
+                                            D1NX11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>04/25/2024</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-TYOO11.pdf" target="_blank" data-pdf-check>
+                                            TYOO11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>04/15/2024</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-440911.pdf" target="_blank" data-pdf-check>
+                                            440911
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>03/20/2024</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-P17W11.pdf" target="_blank" data-pdf-check>
+                                            P17W11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint, State Licensure</b></td>
+                                    <td>03/12/2024</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-NNX111.pdf" target="_blank" data-pdf-check>
+                                            NNX111
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>03/11/2024</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-PLHN11.pdf" target="_blank" data-pdf-check>
+                                            PLHN11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>02/27/2024</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-6UXQ11.pdf" target="_blank" data-pdf-check>
+                                            6UXQ11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>02/22/2024</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-9B5111.pdf" target="_blank" data-pdf-check>
+                                            9B5111
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>01/17/2024</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-XH3H11.pdf" target="_blank" data-pdf-check>
+                                            XH3H11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>01/03/2024</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-XL3O11.pdf" target="_blank" data-pdf-check>
+                                            XL3O11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>12/28/2023</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-FWVH11.pdf" target="_blank" data-pdf-check>
+                                            FWVH11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>12/04/2023</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-PH4711.pdf" target="_blank" data-pdf-check>
+                                            PH4711
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>11/01/2023</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-RXZY11.pdf" target="_blank" data-pdf-check>
+                                            RXZY11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>09/18/2023</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-CC4N11.pdf" target="_blank" data-pdf-check>
+                                            CC4N11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>09/06/2023</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-SMGS11.pdf" target="_blank" data-pdf-check>
+                                            SMGS11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>08/29/2023</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-8PU811.pdf" target="_blank" data-pdf-check>
+                                            8PU811
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>06/22/2023</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-2H1M11.pdf" target="_blank" data-pdf-check>
+                                            2H1M11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>03/20/2023</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-ICMX11.pdf" target="_blank" data-pdf-check>
+                                            ICMX11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>01/30/2023</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-JK4F11.pdf" target="_blank" data-pdf-check>
+                                            JK4F11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>01/23/2023</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-SIZ911.pdf" target="_blank" data-pdf-check>
+                                            SIZ911
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>01/18/2023</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-G18U11.pdf" target="_blank" data-pdf-check>
+                                            G18U11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>12/13/2022</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-5MOU11.pdf" target="_blank" data-pdf-check>
+                                            5MOU11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>11/03/2022</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-ZHNI11.pdf" target="_blank" data-pdf-check>
+                                            ZHNI11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>09/08/2022</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-DRS011.pdf" target="_blank" data-pdf-check>
+                                            DRS011
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>07/21/2022</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-HR9Q11.pdf" target="_blank" data-pdf-check>
+                                            HR9Q11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>04/11/2022</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-D7ZU11.pdf" target="_blank" data-pdf-check>
+                                            D7ZU11
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>01/12/2022</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <a href="../Final2567/Hos/005051-T0W011.pdf" target="_blank" data-pdf-check>
+                                            T0W011
+                                        </a>
+                                    </td>
+                                    <td style="text-align: center;"><b>Complaint, Licensure Complaint</b></td>
+                                    <td>01/10/2022</td>
+                                </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+    <div class="section">
+        <div class="section-title">
+            LINKS AND RESOURCES
+        </div>
+        <div class="description">
+            <ul>
+                <li><a href="choosing.htm">Choosing a hospital.</a></li>
+                <li><a href="stlic.htm">Click here for and overview of the hospital survey process.</a></li>
+                <li><a href="sptresou.htm">Links and resources.</a></li>
+                <li><a href="legal.htm">Click here to view the legal disclaimer for hospital reports.</a></li>
+            </ul>
+        </div>
+    </div>
+
+
+    <div class="footer">
+        <p>Indiana Department of Health</p>
+        <p><a href="https://www.in.gov/health">www.in.gov/health</a></p>
+    </div>
+</body>
+</html>
+

@@ -1,0 +1,11 @@
+report_page_year,year,ccn,hospital,county,psychiatric_beds,psychiatric_discharges,psychiatric_patient_days,psychiatric_charges,substance_abuse_beds,substance_abuse_discharges,substance_abuse_patient_days,substance_abuse_charges,outpatient_mental_disorder_encounters,ccn_checked,ccn_as_typed_in_report,year_as_typed_in_report,read_by,blank_report,file
+2014,2014,150037,HANCOCK REGIONAL HOSPITAL,Hancock,10,218,2643,3071930,0,0,0,0,1045,yes,,,text,,2014_Hancock_Regional_Hospital_150037_HSR.pdf
+2015,2015,150037,HANCOCK REGIONAL HOSPITAL,Hancock,10,271,2610,3203178,0,0,0,0,820,yes,,,text,,2015_Hancock_Regional_Hospital_150037_HSR.pdf
+2016,2016,150037,HANCOCK REGIONAL HOSPITAL,Hancock,10,231,3030,3793506,0,0,0,0,0,yes,,,text,,2016_Hancock_Regional_Hospital_150037_HSR.pdf
+2017,2017,150037,HANCOCK REGIONAL HOSPITAL,Indiana,10,224,2741,3565111,0,0,0,0,0,yes,,,text,,2017_Hancock_Regional_Hospital_150037_HSR.pdf
+2018,2018,150037,HANCOCK REGIONAL HOSPITAL,Hancock,10,246,2466,3246524,0,0,0,0,0,yes,,,text,,2018-Hancock-Regional-Hospital-150037-HSR.pdf
+2019,2019,150037,HANCOCK REGIONAL HOSPITAL,Indiana,10,227,2508,3245573,0,0,0,0,0,yes,,,text,,2019-Hancock-Regional-Hospital-150037-HSR.pdf
+2020,2020,150037,HANCOCK REGIONAL HOSPITAL,Hancock,10,64,0,805374,0,0,0,0,0,yes,,,text,,2020-Hancock-Regional-150037HSR.pdf
+2021,2021,150037,HANCOCK REGIONAL HOSPITAL,Indiana,,,,,0,0,0,0,0,yes,,,text,,2021-Hancock-Regional-Hospital-150037-HSR.pdf
+2022,2022,150037,by 4 NCOCK REGIONAL HOSPITAL,Indiana,0,0,0,0,0,0,0,0,0,yes,,,OCR,,2022-Hancock-Regional-150037-HSR.pdf
+2023,2023,150037,HANCOCK REGIONAL HOSPITAL,Indiana,0,0,0,0,0,0,0,0,0,yes,,,text,,2023-HANCOCK-REGIONAL-150037-HSR.pdf

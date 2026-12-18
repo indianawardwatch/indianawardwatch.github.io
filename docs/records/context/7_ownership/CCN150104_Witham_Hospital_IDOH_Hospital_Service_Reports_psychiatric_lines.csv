@@ -1,0 +1,12 @@
+report_page_year,year,ccn,hospital,county,psychiatric_beds,psychiatric_discharges,psychiatric_patient_days,psychiatric_charges,substance_abuse_beds,substance_abuse_discharges,substance_abuse_patient_days,substance_abuse_charges,outpatient_mental_disorder_encounters,ccn_checked,ccn_as_typed_in_report,year_as_typed_in_report,read_by,blank_report,file
+2014,2014,150104,WITHAM HEALTH SERVICES,Boone,10,254,2987,2974630,0,0,0,0,865,yes,,,text,,2014_Witham_Health_Services_150104_HSR.pdf
+2015,2015,150104,WITHAM HEALTH SERVICES,Boone,10,250,2827,1435255,0,0,0,0,790,yes,,,text,,2015_Witham_Health_Services_150104_HSR.pdf
+2016,2016,150104,WITHAM HEALTH SERVICES,Boone,10,227,2755,4652711,0,0,0,0,0,yes,,,text,,2016_Witham_Health_Services_150104_HSR.pdf
+2017,2017,150104,WITHAM HEALTH SERVICES,Boone,10,233,2890,5206306,0,0,0,0,0,yes,,,text,,2017_Witham_Health_Services_150104_HSR.pdf
+2018,2018,150104,WITHAM HOSPITAL,Boone,10,230,3133,5774326,0,0,0,0,0,yes,,,text,,2018-Witham-150104-HSR.pdf
+2019,2019,150104,WITHAM HOSPITAL,Boone,10,234,3211,6054456,0,0,0,0,0,yes,155819,,text,,2019-Witham-Hospital-155819-HSR.pdf
+2020,2020,150104,WITHAM HOSPITAL,Boone,10,128,1400,0,0,0,0,0,0,yes,,,text,,2020-Witham-150104-HSR.pdf
+2021,2022,150104,WITHAM HOSPITAL,Boone,10,175,2112,4150164,0,0,0,0,2361,yes,,,text,,2021-Witham-150104-HSR.pdf
+2022,2022,150104,,Boone,10,208,2153,4702976,0,0,0,0,0,yes,,,OCR,,2022-Witham-Hospital-150104-HSR.pdf
+2023,2023,150104,WITHAM HOSPITAL,Boone,10,200,2280,4721998,0,0,0,0,,yes,,,text,,2023-WITHAM-HEALTH-150104-HSR.pdf
+2024,2024,150104,WITHAM HOSPITAL,Indiana,10,207,2277,4551189,0,0,0,0,0,yes,,,text,,2024-Witham-Hospital-Service-SF49476.pdf

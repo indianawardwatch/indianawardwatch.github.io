@@ -1,0 +1,12 @@
+report_page_year,year,ccn,hospital,county,psychiatric_beds,psychiatric_discharges,psychiatric_patient_days,psychiatric_charges,substance_abuse_beds,substance_abuse_discharges,substance_abuse_patient_days,substance_abuse_charges,outpatient_mental_disorder_encounters,ccn_checked,ccn_as_typed_in_report,year_as_typed_in_report,read_by,blank_report,file
+2014,2014,150042,GOOD SAMARITAN HOSPITAL,Knox,22,851,4552,78492338,0,0,0,0,1620,yes,,,text,,2014_Good_Samaritan_Hospital_150042_HSR.pdf
+2015,2015,150042,GOOD SAMARITAN HOSPITAL,Knox,22,833,4230,8196208,0,0,0,0,1512,yes,,,text,,2015-Good-Samaritan-Hospital-150042-HSR.pdf
+2016,2016,150042,GOOD SAMARITAN HOSPITAL,Knox,22,601,2963,5409122,0,0,0,0,0,yes,,,text,,2016_Good_Samaritan_Hospital_150042_HSR.pdf
+2017,2017,150042,GOOD SAMARITAN HOSPITAL,Knox,22,808,4366,7799876,0,0,0,0,0,yes,,,text,,2017_Good_Samaritan_Hospital_150042_HSR.pdf
+2018,2018,150042,GOOD SAMARITAN HOSPITAL,Knox,20,824,4410,8090436,0,0,0,0,0,yes,,,text,,2018-Good-Samaritan-150042-HSR.pdf
+2019,2019,150042,GOOD SAMARITAN HOSPITAL,Knox,22,830,4504,8454153,0,0,0,0,,yes,,,text,,2019-Good-Samaritan-Hospital-150042-HSR.pdf
+2020,2020,150042,GOOD SAMARITAN HOSPITAL,Knox,20,792,4639,8659750,0,0,0,0,0,yes,,,text,,2020-Good-Samaritan-Hospital-150042-HSR.pdf
+2021,2021,150042,GOOD SAMARITAN HOSPITAL,Knox,20,913,4801,8414196,0,0,0,0,0,yes,,,text,,2021-Good-Samaritan-Hospital-150042-HSR.pdf
+2022,2022,150042,oop SAMARITAN HOSPITAL,Knox,20,817,4252,8195018,0,0,0,0,0,yes,,,OCR,,2022-Good-Samaritan-Hospital-150042-HSR.pdf
+2023,2023,150042,GOOD SAMARITAN HOSPITAL,Knox,20,818,4323,8509281,0,0,0,0,0,yes,,,text,,2023-GOOD-SAMARITAN-150042-HSR.pdf
+2024,2024,150042,GOOD SAMARITAN HOSPITAL,Indiana,20,841,5021,10822678,0,0,0,0,0,yes,,,text,,2024-Good-Samaritan-Hospital-Service-SF49476.pdf

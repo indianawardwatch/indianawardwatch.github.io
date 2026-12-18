@@ -1,0 +1,12 @@
+report_page_year,year,ccn,hospital,county,psychiatric_beds,psychiatric_discharges,psychiatric_patient_days,psychiatric_charges,substance_abuse_beds,substance_abuse_discharges,substance_abuse_patient_days,substance_abuse_charges,outpatient_mental_disorder_encounters,ccn_checked,ccn_as_typed_in_report,year_as_typed_in_report,read_by,blank_report,file
+2014,2014,150015,ST. ANTHONY MEMORIAL,LaPorte,18,480,2876,3438776,0,0,0,0,1451,yes,,,text,,2014_Franciscan_St_Anthony_Health_Michigan_City_150015_HSR.pdf
+2015,2015,150015,ST. ANTHONY MEMORIAL,LaPorte,18,481,2846,3611019,0,0,0,0,1126,yes,,,text,,2015_Franciscan_St_Anthony_Health_Michigan_City_150015_HSR.pdf
+2016,2016,150015,ST. ANTHONY MEMORIAL,LaPorte,18,437,3164,4264328,0,0,0,0,0,yes,,,text,,2016_Franciscan_Health_Michigan_City_150015_HSR.pdf
+2017,2017,150015,ST. ANTHONY MEMORIAL,LaPorte,18,464,3176,4543893,0,0,0,0,0,yes,,,text,,2017_St_Anthony_Memorial_150015_HSR.pdf
+2018,2018,150015,ST. ANTHONY MEMORIAL,Laporte,18,471,2647,4152003,0,0,0,0,0,yes,,,text,,2018-Franciscan-Michigan-City-150015-HSR.pdf
+2019,2019,150015,ST. ANTHONY MEMORIAL,LaPorte,14,553,3376,5420725,0,0,0,0,0,yes,,,text,,2019-Franciscan-Health-Michigan-City-150015-HSR.pdf
+2020,2020,150015,ST. ANTHONY MEMORIAL,LaPorte,14,551,3358,5768439,0,0,0,0,0,yes,,,text,,2020-St.-Anthony-150015-HSR.pdf
+2021,2021,150015,FRANCISCAN HEALTH MICHIGAN CITY,Laporte,14,528,3466,6270488,0,0,0,0,0,yes,,,text,,2021-Franciscan-Health-Michigan-City-150015-HSR.pdf
+2022,2022,150015,,Laporte,14,418,2701,5199372,0,0,0,0,0,yes,,,OCR,,2022-Franciscan-Health-Michigan-City-150015-HSR.pdf
+2023,2023,150015,FRANCISCAN HEALTH MICHIGAN CITY,Laporte,14,445,3104,6328493,0,0,0,0,0,yes,,,text,,2023-FRANCISCAN-MICHIGAN-CITY-150015-HSR.pdf
+2024,2024,150015,FRANCISCAN HEALTH MICHIGAN CITY,LaPorte,14,411,3159,6637761,0,0,0,0,0,yes,,,text,,2024-Franciscan-Health-Michigan-City-Service-SF49476.pdf

@@ -1,0 +1,12 @@
+report_page_year,year,ccn,hospital,county,psychiatric_beds,psychiatric_discharges,psychiatric_patient_days,psychiatric_charges,substance_abuse_beds,substance_abuse_discharges,substance_abuse_patient_days,substance_abuse_charges,outpatient_mental_disorder_encounters,ccn_checked,ccn_as_typed_in_report,year_as_typed_in_report,read_by,blank_report,file
+2014,2014,150089,INDIANA UNIVERSITY HEALTH BALL MEMORIAL HOSPITAL,Delaware,16,271,4759,10591825,0,1120,6884,19420293,7399,yes,,,text,,2014_Indiana_University_Health_Ball_Memorial_Hospital_150089_HSR.pdf
+2015,2015,150089,INDIANA UNIVERSITY HEALTH BALL MEMORIAL HOSPITAL,Delaware,0,775,4932,11334712,0,1191,9296,25621048,17962,yes,,,text,,2015_Indiana_University_Health_Ball_Memorial_Hospital_150089_HSR.pdf
+2016,2016,150089,INDIANA UNIVERSITY HEALTH BALL MEMORIAL HOSPITAL,Delaware,0,748,4510,10821500,0,856,4658,38807858,12938,yes,,,text,,2016_Indiana_University_Health_Ball_Memorial_Hospital_150089_HSR.pdf
+2017,2017,150089,INDIANA UNIVERSITY HEALTH BALL MEMORIAL HOSPITAL,Delaware,0,648,4065,10218775,0,832,4622,40642028,13428,yes,,,text,,2017_Indiana_University_Health_Ball_Memorial_Hospital_150089_HSR.pdf
+2018,2018,150089,INDIANA UNIVERSITY HEALTH BALL MEMORIAL HOSPITAL,Delaware,0,648,4514,9920660,0,875,5045,38465024,15728,yes,,,text,,2018-Indiana-University-Health-Ball-Memorial-Hospital-150089-HSR.pdf
+2019,2019,150089,INDIANA UNIVERSITY HEALTH BALL MEMORIAL HOSPITAL,Delaware,0,745,3841,8484710,0,700,3638,33049525,17813,yes,,,text,,2019-IU-Health-Ball-Memorial-Hospital-150089-HSR.pdf
+2020,2020,150089,INDIANA UNIVERSITY HEALTH BALL MEMORIAL HOSPITAL,Delaware,0,679,3695,8185170,0,776,4165,35441332,15289,yes,,2002,text,,2020-IU-Health-Ball-150080-HSR.pdf
+2021,2021,150089,,Delaware,0,584,4152,10173703,0,824,4433,42623012,18344,yes,,,OCR,,2021-IU-Health-Ball-Memorial-150089-HSR.pdf
+2022,2022,150089,,Delaware,0,597,4506,12659347,0,803,5038,48204675,17664,yes,,,OCR,,2022-IU-Health-Ball-150089-HSR.pdf
+2023,2023,150089,INDIANA UNIVERSITY HEALTH BALL MEMORIAL HOSPITAL,Delaware,0,675,3769,9964788,0,782,4624,46417727,22584,yes,,,text,,2023-IU-BALL-MEMORIAL-150089-HSR.pdf
+2024,2024,150089,INDIANA UNIVERSITY HEALTH BALL MEMORIAL HOSPITAL,Delaware,0,643,3646,9929326,0,753,4484,49627922,27323,yes,,,text,,2024-Indiana-University-Health-Ball-Memorial-Hospital-Service-SF49476.pdf

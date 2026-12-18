@@ -1,0 +1,15 @@
+.DS_Store
+**/.DS_Store
+dataset_path.txt
+_to_delete/
+backup.sh
+/pagefind/
+publish.sh
+preview.sh
+
+# local tests and their fixtures (not published)
+tests/
+__pycache__/
+
+# analysis plan and private notes (scripts are public: analyze_openings.py, make_analysis_figures.py)
+analysis/

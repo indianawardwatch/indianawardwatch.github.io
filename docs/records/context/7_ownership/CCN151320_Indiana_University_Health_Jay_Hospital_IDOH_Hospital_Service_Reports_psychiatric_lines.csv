@@ -1,0 +1,9 @@
+report_page_year,year,ccn,hospital,county,psychiatric_beds,psychiatric_discharges,psychiatric_patient_days,psychiatric_charges,substance_abuse_beds,substance_abuse_discharges,substance_abuse_patient_days,substance_abuse_charges,outpatient_mental_disorder_encounters,ccn_checked,ccn_as_typed_in_report,year_as_typed_in_report,read_by,blank_report,file
+2015,2015,151320,JAY COUNTY HOSPITAL,Jay,10,155,1943,2323067,0,0,0,0,0,yes,,,text,,2015_Jay_County_Hospital_151320_HSR.pdf
+2018,2018,151320,INDIANA UNIVERSITY HEALTH JAY HOSPITAL,Jay,10,0,0,0,0,11,33,211248,1441,yes,,,text,,2018-Indiana-University-Health-Jay-Hospital-151320-HSR.pdf
+2019,2019,151320,INDIANA UNIVERSITY HEALTH JAY HOSPITAL,Jay,10,0,0,0,0,10,26,211085,1771,yes,,,text,,2019-IU-Health-Jay-Hospital-151320-HSR.pdf
+2020,2020,151320,INDIANA UNIVERSITY HEALTH JAY HOSPITAL,Jay,1,0,0,0,0,11,30,205419,1175,yes,,,text,,2020-IU-Health-Jay-151320-HSR.pdf
+2021,2021,151320,,Jay,0,0,0,0,0,13,50,289405,1397,yes,,,OCR,,2021-IU-Health-Jay-151320-HSR.pdf
+2022,2022,151320,,Jay,0,0,0,0,0,12,45,333738,1490,yes,,,OCR,,2022-IU-Health-Jay-151320-HSR.pdf
+2023,2023,151320,INDIANA UNIVERSITY HEALTH JAY HOSPITAL,Jay,0,0,0,0,0,9,29,175392,1922,yes,,,text,,2023-IU-JAY-151320-HSR.pdf
+2024,2024,151320,INDIANA UNIVERSITY HEALTH JAY HOSPITAL,Jay,0,0,0,0,0,5,19,131446,4169,yes,,,text,,2024-Indiana-University-Health-Jay-Hospital-Service-SF49476.pdf

@@ -1,0 +1,12 @@
+report_page_year,year,ccn,hospital,county,psychiatric_beds,psychiatric_discharges,psychiatric_patient_days,psychiatric_charges,substance_abuse_beds,substance_abuse_discharges,substance_abuse_patient_days,substance_abuse_charges,outpatient_mental_disorder_encounters,ccn_checked,ccn_as_typed_in_report,year_as_typed_in_report,read_by,blank_report,file
+2014,2014,150007,COMMUNITY HOWARD REGIONAL HEALTH,Howard,12,467,2861,3700469,0,0,0,0,5232,yes,,,text,,2014_Community_Howard_Regional_Health_150007_HSR.pdf
+2015,2015,150007,COMMUNITY HOWARD REGIONAL HEALTH,Howard,12,471,2729,3586716,0,0,0,0,1103,yes,,,text,,2015_Community_Howard_Regional_Health_150007_HSR.pdf
+2016,2016,150007,COMMUNITY HOWARD REGIONAL HEALTH,IN,12,294,1960,3219539,0,0,0,0,0,yes,,,text,,2016_Community_Howard_Regional_Health_150007_HSR.pdf
+2017,2017,150007,COMMUNITY HOWARD REGIONAL HEALTH,Howard,12,603,2857,5121517,0,0,0,0,0,yes,,,text,,2017_Community_Howard_Regional_Health_150007_HSR.pdf
+2018,2018,150007,COMMUNITY HOWARD REGIONAL HEALTH,Howard,12,683,3196,5862970,0,0,0,0,0,yes,,,text,,2018-Community-Howard-Regional-Health-150007-HSR.pdf
+2019,2019,150007,COMMUNITY HOWARD REGIONAL HEALTH,Howard,12,601,3529,6791076,0,0,0,0,0,yes,,,text,,2019-Community-Howard-Regional-Health-150007-HSR.pdf
+2020,2020,150007,COMMUNITY HOWARD REGIONAL HEALTH,Howard,12,509,3056,6063104,0,0,0,0,0,yes,,,text,,2020-Community-Howard-Regional-150007-HSR.pdf
+2021,2021,150007,,Howard,12,502,3398,6910184,,,,,0,yes,,,OCR,,2021-Community-Howard-Regional-150007-HSR.pdf
+2022,2022,150007,,Howard,12,592,2723,6132732,0,0,0,0,0,yes,,,OCR,,2022-Community-Howard-Regional-150007-HSR.pdf
+2023,2023,150007,COMMUNITY HOWARD REGIONAL HEALTH,Howard,12,582,3330,7738815,0,0,0,0,0,yes,,,text,,2023-COMMUNITY-HOWARD-REGIONAL-150007-HSR.pdf
+2024,2024,150007,COMMUNITY HOWARD REGIONAL HEALTH,Howard,12,550,3531,8495250,0,0,0,0,0,yes,,,text,,2024-Community-Hospital-Howard-Regional-Health-Service-SF49476.pdf

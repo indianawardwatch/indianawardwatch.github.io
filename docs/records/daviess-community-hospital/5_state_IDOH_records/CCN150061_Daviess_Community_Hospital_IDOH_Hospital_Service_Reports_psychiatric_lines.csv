@@ -1,0 +1,11 @@
+report_page_year,year,ccn,hospital,county,psychiatric_beds,psychiatric_discharges,psychiatric_patient_days,psychiatric_charges,substance_abuse_beds,substance_abuse_discharges,substance_abuse_patient_days,substance_abuse_charges,outpatient_mental_disorder_encounters,ccn_checked,ccn_as_typed_in_report,year_as_typed_in_report,read_by,blank_report,file
+2014,2014,150061,DAVIESS COMMUNITY HOSPITAL,DAVIESS,20,422,5874,8007149,0,0,0,0,0,yes,,,text,,2014_Daviess_Community_Hospital_150061_HSR.pdf
+2015,2015,150061,DAVIESS COMMUNITY HOSPITAL,DAVIESS,20,423,6088,10050890,0,0,0,0,0,yes,,,text,,2015_Daviess_Community_Hospital_150061_HSR.pdf
+2017,2017,150061,DAVIESS COMMUNITY HOSPITAL,DAVIESS,20,343,6010,10568771,0,0,0,0,0,yes,,,text,,2017_Daviess_Community_Hospital_150061_HSR.pdf
+2018,2018,150061,DAVIESS COMMUNITY HOSPITAL,DAVIESS,20,319,6030,10607723,0,0,0,0,0,yes,,,text,,2018-Daviess-Community-Hospital-150061-HSR.pdf
+2019,2019,150061,DAVIESS COMMUNITY HOSPITAL,DAVIESS,20,338,5962,10597023,0,0,0,0,0,yes,,,text,,2019-Daviess-Community-Hospital-150061-HSR.pdf
+2020,2020,150061,5 4 viESs COMMUNITY HOSPITAL,Daviess,20,329,5489,9951206,0,0,0,0,0,yes,,,OCR,,2020-Daviess-Community-Hospital-150061-HSR.pdf
+2021,2021,150061,5 4 viESs COMMUNITY HOSPITAL,Daviess,20,236,3881,7149979,0,0,0,0,0,yes,,,OCR,,2021-Daviess-Community-Hospital-150061-HSR.pdf
+2022,2022,150061,1 4 vtESs COMMUNITY HOSPITAL,Daviess,20,232,3845,0,0,0,0,0,0,yes,,,OCR,,2022-Daviess-Community-Hospital-150061-HSR.pdf
+2023,2023,150061,DAVIESS COMMUNITY HOSPITAL,Daviess,20,184,3867,0,0,0,0,0,0,yes,,,text,,2023-Daviess-Community-150061-HSR.pdf
+2024,2024,150061,DAVIESS COMMUNITY HOSPITAL,Daviess,20,52,921,0,0,0,0,0,0,yes,,,text,,2024-Daviess-Community-Hospital-Service-SF49476.pdf

@@ -1,0 +1,11 @@
+report_page_year,year,ccn,hospital,county,psychiatric_beds,psychiatric_discharges,psychiatric_patient_days,psychiatric_charges,substance_abuse_beds,substance_abuse_discharges,substance_abuse_patient_days,substance_abuse_charges,outpatient_mental_disorder_encounters,ccn_checked,ccn_as_typed_in_report,year_as_typed_in_report,read_by,blank_report,file
+2014,2014,150109,FRANCISCAN--ST. ELIZABETH HEALTH (LAFAYETTE EAST),Tippecanoe,15,461,2403,4214344,0,0,0,0,1503,yes,,,text,,2014_Franciscan_St_Elizabeth_Health_Lafayette_East_150109_HSR.pdf
+2015,2015,150109,FRANCISCAN--ST. ELIZABETH HEALTH (LAFAYETTE EAST),Tippecanoe,14,439,2103,3872735,0,0,0,0,2149,yes,,,text,,2015_Franciscan_St_Elizabeth_Health_Lafayette_East_150109_HSR.pdf
+2016,2016,150109,FRANCISCAN--ST. ELIZABETH HEALTH (LAFAYETTE EAST),Tippecanoe,14,401,2387,4387250,0,0,0,0,0,yes,,,text,,2016_Franciscan_Health_Lafayette_East_150109_HSR.pdf
+2018,2018,150109,FRANCISCAN HEALTH LAFAYETTE,Tippecanoe,14,248,1507,2214030,0,0,0,0,0,yes,,,text,,2018-Franciscan-Lafayette-150109-HSR.pdf
+2020,2018,150109,FRANCISCAN HEALTH LAFAYETTE,Tippecanoe,14,248,1507,2214030,0,0,0,0,0,yes,,,text,,Franciscan-Lafayette-150109-HSR.pdf
+2019,2019,150109,FRANCISCAN HEALTH LAFAYETTE,Tippecanoe,0,0,0,0,0,0,0,0,0,yes,,,text,,2019-Franciscan-Health-Lafayette-150109-HSR.pdf
+2021,2021,150109,FRANCISCAN HEALTH LAFAYETTE,Tippecanoe,0,0,0,0,0,0,0,0,0,yes,,,text,,2021-Franciscan-Health-Lafayette-150109-HSR.pdf
+2022,2022,150109,eR ANCISCAN HEALTH LAFAYETTE,Tippecanoe,0,0,0,0,0,0,0,0,0,yes,,,OCR,,2022-Franciscan-Health-Lafayette-150109-HSR.pdf
+2023,2023,150109,FRANCISCAN HEALTH LAFAYETTE,Tippecanoe,0,0,0,0,0,0,0,0,0,yes,,,text,,2023-FRANCISCAN-LAFAYETTE-150109-HSR.pdf
+2024,2024,150109,FRANCISCAN HEALTH LAFAYETTE,Tippecanoe,0,0,0,0,0,0,0,0,0,yes,,,text,,2024-Franciscan-Health-Lafayette-Service-SF49476.pdf
